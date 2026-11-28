@@ -1,0 +1,80 @@
+Silicon Wars video prompt — "Anime vs Realism" split-face drawing timelapse
+
+Format: vertical 9:16, 10 seconds, overhead art-process timelapse.
+Modelled on Yanime's Facebook reel "Drawing maomao in anime vs realism
+style pt.2" (https://www.facebook.com/reel/27927449516928099): one sheet of
+paper, ONE face split down the middle — left half already finished in anime
+style, right half starting as bare pencil and painted into realism on
+camera. Accepted TSMC version generated 2026-11-28 (take 5).
+
+Production rules learned across takes 1–5 (all four are load-bearing):
+1. ONE face split in half, NOT two side-by-side portraits (take 1's error).
+2. The anime half is finished AND fully coloured in the first frame —
+   say "solid flat skin fill, no white paper showing". "Flat pale skin"
+   alone makes the model leave the face uncoloured (take 4's error).
+3. The masking tape goes on BEFORE painting to guard the finished half
+   and comes off ONLY at the end, as the reveal (take 2 peeled it first).
+4. Glasses (or any face-spanning accessory) must exist on BOTH halves —
+   pencil outline on the realism half, painted in by the end (take 2's
+   realism half lost TSMC's glasses).
+
+Reference input: the character's character_sheet.png, passed as the image
+entry before the text entry.
+
+[THE PROMPT — TSMC, as used for the accepted take]
+
+Vertical 9:16 timelapse art-process video, shot straight overhead looking
+down at one sheet of white watercolor paper centered on a wooden table. On
+the sheet is ONE single portrait of ONE woman's face, drawn large and
+centered, split vertically down its middle. The woman is the one from the
+reference image: ash-silver chin-length bob with blunt bangs, amber eyes,
+thin round silver glasses, a wafer-die hairpin with a wine-red tassel,
+pearl-white grid-pattern tunic with wine-red trim. CRITICAL STARTING STATE,
+visible in the very first frame: the LEFT HALF of her face is ALREADY 100%
+FINISHED as a flat-color anime illustration and EVERY part of it is fully
+colored in — her left hair is a solid flat silver-gray fill, her left eye
+is fully colored amber, and her left cheek, forehead, nose-half, lips-half,
+chin and neck are filled edge to edge with one solid uniform light
+peachy-cream skin tone, the way a finished anime drawing is colored with
+markers: flat, opaque, even color with bold clean black outlines and NO
+white paper showing anywhere on the left half. This finished colored left
+half NEVER changes and looks identical in the first frame and the last
+frame. The RIGHT HALF of the same face starts as only a faint pencil
+outline with no color at all. A vertical strip of masking tape runs down
+the exact center line of the face, over her forehead, nose and lips,
+protecting the finished anime half; the tape STAYS in place during the
+entire painting process and is removed only at the very end. Her thin round
+silver glasses span the WHOLE face the whole time: the left lens is
+finished over the colored anime half, the right lens exists first as pencil
+outline and is later painted realistically in silver with a subtle glass
+reflection, so the glasses are complete across both halves in the final
+image. The word ANIME is hand-lettered and underlined above the left side
+of the sheet and REALISM above the right side. The video speeds through
+ONLY the right half being painted, in fast motion-blurred timelapse,
+cutting between the wide overhead view of the whole split face and tight
+overhead close-ups of the right half only: a green mechanical pencil
+refining the right eye and lashes, a wide flat paintbrush laying skin-tone
+watercolor washes over the right cheek, jaw and neck, the right eye filling
+in with a realistically shaded amber iris, a fine pointed brush adding
+freckles and skin texture on the right cheek only. Only when the right half
+is completely finished do two hands enter and peel the masking tape off the
+center line. The video ends on the wide overhead shot of the finished sheet
+with a STARK contrast: ONE face, left half a fully colored flat anime
+illustration with solid peachy skin fill, right half painterly realism with
+shaded freckled skin, one complete pair of round glasses across both
+halves, no tape, no hands, both ANIME and REALISM labels visible at the
+top. Bright even daylight, crisp paper texture.
+
+[REUSE]
+
+For another character, keep the whole prompt and swap only the identity
+sentence ("The woman is the one from the reference image: ...") for that
+character's anchors from her continuity.yaml, and pass her
+character_sheet.png as the image entry. Keep the four production rules
+above verbatim — each one is a take that failed without it.
+
+Known remaining gap in the accepted take: the anime half's colour is a
+pale watercolor tint rather than the reel's saturated marker-flat fill,
+and the hair stays one continuous watercolor mass across both halves
+instead of splitting styles. The face split, tape timing, glasses and
+colour fill are all correct.
