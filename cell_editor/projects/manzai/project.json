@@ -13,10 +13,42 @@
     "viewportHeight": 754
   },
   "plates": [
-    { "key": "plate_empty", "name": "Evening (夕方)", "filter": { "b": 1.0, "s": 1.0, "h": 0 } },
-    { "key": "plate_rain", "name": "Rainy Night (雨の夜)", "filter": { "b": 0.62, "s": 0.78, "h": -14 } },
-    { "key": "plate_snow", "name": "Snow Morning (雪の朝)", "filter": { "b": 1.0, "s": 0.74, "h": -10 } },
-    { "key": "plate_spring", "name": "Spring Noon (春の昼)", "filter": { "b": 1.07, "s": 0.96, "h": 0 } }
+    {
+      "key": "plate_empty",
+      "name": "Evening (夕方)",
+      "filter": {
+        "b": 1.0,
+        "s": 1.0,
+        "h": 0
+      }
+    },
+    {
+      "key": "plate_rain",
+      "name": "Rainy Night (雨の夜)",
+      "filter": {
+        "b": 0.62,
+        "s": 0.78,
+        "h": -14
+      }
+    },
+    {
+      "key": "plate_snow",
+      "name": "Snow Morning (雪の朝)",
+      "filter": {
+        "b": 1.0,
+        "s": 0.74,
+        "h": -10
+      }
+    },
+    {
+      "key": "plate_spring",
+      "name": "Spring Noon (春の昼)",
+      "filter": {
+        "b": 1.07,
+        "s": 0.96,
+        "h": 0
+      }
+    }
   ],
   "screen": {
     "enabled": true,
@@ -28,17 +60,24 @@
     {
       "id": "client",
       "slot": 1,
-      "label": "Client Cel",
+      "label": "TSMC Cel",
       "sheetEnv": "envR",
       "sheetMouth": "mR",
       "sheetPose": "pR",
       "waveColor": "#e0a35b",
       "celPrefix": "c_",
       "hueMaskPrefix": "h_",
-      "hueLabel": "Hoodie Hue",
-      "anchor": [1430, 900],
+      "hueLabel": "Sash Hue",
+      "anchor": [
+        1430,
+        900
+      ],
       "behindProps": [
-        { "id": "chair", "key": "chair", "label": "Client Chair" }
+        {
+          "id": "chair",
+          "key": "chair",
+          "label": "Client Chair"
+        }
       ],
       "attachedProps": [],
       "poses": {
@@ -53,7 +92,7 @@
     {
       "id": "editor",
       "slot": 0,
-      "label": "Editor Cel",
+      "label": "ASML Cel",
       "sublabel": "With chair & desk",
       "sheetEnv": "envS",
       "sheetMouth": "mS",
@@ -61,9 +100,15 @@
       "waveColor": "#8fb7d6",
       "celPrefix": "c_",
       "hueMaskPrefix": null,
-      "anchor": [500, 900],
+      "anchor": [
+        500,
+        900
+      ],
       "behindProps": [],
-      "attachedProps": ["chairS", "desk"],
+      "attachedProps": [
+        "chairS",
+        "desk"
+      ],
       "poses": {
         "keyS": "Base",
         "S_polite2": "Greeting",
@@ -72,7 +117,11 @@
         "S_tsk": "Tsukkomi",
         "S_tsk2": "Tsukkomi 2"
       },
-      "defaultOpenPoses": ["S_tsk", "S_turn", "S_tsk2"]
+      "defaultOpenPoses": [
+        "S_tsk",
+        "S_turn",
+        "S_tsk2"
+      ]
     }
   ],
   "stamps": [
@@ -81,28 +130,81 @@
       "key": "cat",
       "label": "Cat (1 Cel)",
       "hint": "Drag onto stage or click to add",
-      "defaultPos": [855, 220],
+      "defaultPos": [
+        855,
+        220
+      ],
       "maxCount": 12
     }
   ],
   "photography": {
-    "bloom": { "enabled": true, "blurPx": 5, "brightness": 0.85, "contrast": 1.9, "alpha": 0.2 },
-    "vignette": { "enabled": true, "innerRatio": 0.45, "outerRatio": 0.95, "color": "rgba(20,8,0,0.3)" }
+    "bloom": {
+      "enabled": true,
+      "blurPx": 5,
+      "brightness": 0.85,
+      "contrast": 1.9,
+      "alpha": 0.2
+    },
+    "vignette": {
+      "enabled": true,
+      "innerRatio": 0.45,
+      "outerRatio": 0.95,
+      "color": "rgba(20,8,0,0.3)"
+    }
   },
   "lines": [
-    [0.3, "本日はどういった動画を？"],
-    [2.252, "テロップ おっきくして"],
-    [4.098, "はい 大きくしました"],
-    [5.261, "あ でかすぎ"],
-    [6.876, "はい 小さくしました"],
-    [8.187, "あ さっきの方がよかった"],
-    [10.627, "…戻しました"],
-    [11.661, "うーん 最初のやつ見せて"],
-    [14.5, "最初のやつ これです"],
-    [16.259, "あ これこれ！これがよかった！"],
-    [18.852, "それ一回も触ってへんやつやん！"],
-    [21.4, "あ あと猫入れといて"],
-    [24.302, "…はい 入れました"]
+    [
+      0.3,
+      "本日はどういった動画を？"
+    ],
+    [
+      2.252,
+      "テロップ おっきくして"
+    ],
+    [
+      4.098,
+      "はい 大きくしました"
+    ],
+    [
+      5.261,
+      "あ でかすぎ"
+    ],
+    [
+      6.876,
+      "はい 小さくしました"
+    ],
+    [
+      8.187,
+      "あ さっきの方がよかった"
+    ],
+    [
+      10.627,
+      "…戻しました"
+    ],
+    [
+      11.661,
+      "うーん 最初のやつ見せて"
+    ],
+    [
+      14.5,
+      "最初のやつ これです"
+    ],
+    [
+      16.259,
+      "あ これこれ！これがよかった！"
+    ],
+    [
+      18.852,
+      "それ一回も触ってへんやつやん！"
+    ],
+    [
+      21.4,
+      "あ あと猫入れといて"
+    ],
+    [
+      24.302,
+      "…はい 入れました"
+    ]
   ],
   "lineEnd": 26.3,
   "credits": "Voice: Gemini TTS (Editor) · ElevenLabs (Client) | Lip-sync: 1-frame RMS envelope | Animation: 2s (2コマ打ち, 12 drawings/sec on 24fps)"
