@@ -20,7 +20,7 @@ Instead of fighting temporal flickering in AI video generators, this pipeline us
 | [`site/`](site/index.html) | Faithful offline mirror of the original Claude artifact (HTML, `xs.json`, `sheet.json`, `voice.mp3`, and all 90 `.webp` cels) |
 | [`app/`](app/index.html) | Reusable data-driven **Cel Animation Studio** web app (project loader, 3D explode view, X-sheet scrubber, ±2f stepping, PNG snapshot, WebM recorder) |
 | [`projects/manzai/`](projects/manzai/project.json) | Declarative `project.json` manifest loading `site/` inside `app/` |
-| [`tools/`](tools/) | Python CLI pipeline: `pack_cels.py`, `build_xsheet.py`, `render_screen.py`, `render_video.py`, `sample_script.json` |
+| [`tools/`](tools/) | Python CLI pipeline: `pack_cels.py`, `build_xsheet.py`, `render_screen.py`, `render_video.py`, `sample_script.json`, plus the recast/QA set: `pack_to_reference.py`, `measure_cels.py`, `match_palette.py`, `fix_variants.py`, `build_hue_masks.py`, `measure_frame_jitter.py` |
 | [`skill/`](skill/SKILL.md) | Agent skill (`SKILL.md` + schema & prompt references) for producing new cel-animated anime scenes |
 | [`REVERSE_ENGINEERING.md`](REVERSE_ENGINEERING.md) | Full technical teardown of the original artifact's architecture, asset budget, timing, and shaders |
 | [`WORKFLOW.md`](WORKFLOW.md) | Step-by-step production playbook for creating new anime episodes (including *Silicon Wars* scenes) |
@@ -44,3 +44,28 @@ To render an offline H.264 MP4 (with bloom, vignette, and audio) from any projec
   --project cell_editor/projects/manzai/project.json `
   --output tmp/manzai_render.mp4
 ```
+
+## Recasting an Existing Scene (replace the characters, keep the scene)
+
+The `tools/` recast set swaps new characters into an existing scene's cels
+in place — same filenames, same timeline — while holding the registration
+and palette discipline that keeps limited animation stable. The manzai
+scene's TSMC/ASML recast was produced this way:
+
+1. `pack_to_reference.py --init-targets` — snapshot the original cels'
+   offsets/sizes as packing targets; then pack each generated green-screen
+   pose onto its reference cel's exact window (`--like <base>` for variants,
+   which forces the base's exact packed window).
+2. `match_palette.py` — gain-match every cel to the character's key pose
+   (generators return some poses in a darker/warmer grade; unmatched, the
+   character's colors step mid-sequence).
+3. `fix_variants.py` — rebuild mouth/blink variants as true face-only edits
+   (base alpha imposed; RGB transplanted only inside the mouth/eye mask
+   recovered from the original cels' variant diffs). AI editors re-render
+   the whole figure when asked for a mouth swap; unmeasured, that reads as
+   constant jitter.
+4. `build_hue_masks.py` — re-extract `h_*` garment masks from the final cels.
+5. QA gates: `measure_cels.py` (seat-line registration, per-cel palette
+   deviation, variant diff share) before install, and
+   `measure_frame_jitter.py` on the rendered MP4 after (a pure mouth swap
+   should change ~0.1% of the frame, not ~5%).

@@ -89,6 +89,37 @@ This outputs `xs.json`, `sheet.json`, `project.json`, and mixed `voice.mp3`.
     --output cell_editor/projects/<episode_id>/final.mp4
   ```
 
+### 7. Recast an Existing Scene (Replace Characters, Keep the Scene)
+
+To swap new characters into an existing scene's cels in place (same
+filenames, timeline, plates and audio), use the recast tool set in
+`cell_editor/tools/`. Order matters:
+
+1. **Pack onto the reference windows** — `pack_to_reference.py --init-targets`
+   snapshots the original cels' offsets/sizes; pack each generated
+   green-screen pose onto its reference cel's exact bbox, and every
+   mouth/blink variant with `--like <base>` so it ships in the base's exact
+   packed window. (The packer also degreens generator-baked green in hair;
+   skip that assumption if a design legitimately contains green.)
+2. **Match palettes** — `match_palette.py` per character toward the key
+   pose. Generators grade some poses darker/warmer; check first with
+   `measure_cels.py` (hair/white band mean per cel; >~6 RGB from the key
+   pose will visibly step on screen).
+3. **Fix the variants** — `fix_variants.py`. An AI editor asked to "change
+   only the mouth" re-renders the whole figure (measured: 20-40% of pixels
+   differ, silhouette wanders), which reads as constant jitter and color
+   shift on every lip-sync swap. The fix imposes the base's alpha and
+   transplants RGB only inside the mouth/eye mask recovered from a
+   reference set whose variants are truly face-only (e.g. the original
+   cels in git history).
+4. **Rebuild hue masks** — `build_hue_masks.py` from the final cels.
+5. **Verify numerically, not by eye** — `measure_cels.py`: seat line
+   (alpha bottom + offset) within ~1-2 px across each transition chain,
+   variant alpha XOR = 0 and differing pixels <~1% (face only). After
+   rendering, `measure_frame_jitter.py`: a pure mouth-swap frame pair
+   should change ~0.1% of the frame; ~5% means the variants are still
+   re-renders.
+
 ## References
 - [`references/data_schemas.md`](references/data_schemas.md) — Exact JSON schemas for `project.json`, `xs.json`, `sheet.json`, and `script.json`.
 - [`references/prompt_recipes.md`](references/prompt_recipes.md) — Image-generation prompts for plates, key poses, mouth swaps, and in-betweens.
