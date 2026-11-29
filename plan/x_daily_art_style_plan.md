@@ -11,15 +11,15 @@ Daily posting schedule featuring one art style per day across **Microsoft**, **A
 - **Suggested Post Copy:**
   `Day [N]: [Style Name] — Microsoft, ARM, TSMC & Broadcom #what_if_ai_companies_are_anime_girls`
 - **Coverage:** 22 styles exist across all 4 characters in `website/artwork/`. (`doa-era-3d` exists for Microsoft, ARM, and Broadcom, but not TSMC, so it is omitted from the 4-character rotation.)
-- **Progress:** 1 / 22 posted.
+- **Progress:** 3 / 22 posted.
 
 ## Randomized Posting Order & Tracker
 
 | Day | Status | Art Style | Microsoft | ARM | TSMC | Broadcom | Posted Date | X Post URL |
 |---:|:---:|---|---|---|---|---|---|---|
 | 1 | [x] Posted | Woodblock Print | website/artwork/microsoft-styles/images/woodblock-studies.png | website/artwork/arm-styles/assets/woodblock-inspired-print-v01.jpg | website/artwork/tsmc-styles/art/woodblock/1.webp | website/artwork/broadcom-styles/images/woodblock-inspired-print-v01.webp | 2026-11-26 | https://x.com/horaceorg/status/2126195554036404725 |
-| 2 | [ ] Pending | Paper Collage | website/artwork/microsoft-styles/images/collage-studies.png | website/artwork/arm-styles/assets/paper-collage-v01.jpg | website/artwork/tsmc-styles/art/paper-collage/1.webp | website/artwork/broadcom-styles/images/paper-collage-v01.webp | — | — |
-| 3 | [ ] Pending | SNES 16-bit Era | website/artwork/microsoft-styles/images/game-snes-studies.png | website/artwork/arm-styles/assets/snes-era-v01.jpg | website/artwork/tsmc-styles/art/snes-16bit/1.webp | website/artwork/broadcom-styles/images/snes-era.webp | — | — |
+| 2 | [x] Posted | Paper Collage | website/artwork/microsoft-styles/images/collage-studies.png | website/artwork/arm-styles/assets/paper-collage-v01.jpg | website/artwork/tsmc-styles/art/paper-collage/1.webp | website/artwork/broadcom-styles/images/paper-collage-v01.webp | 2026-11-28 | https://x.com/horaceorg/status/2126579809539215577 |
+| 3 | [x] Posted | SNES 16-bit Era | website/artwork/microsoft-styles/images/game-snes-studies.png | website/artwork/arm-styles/assets/snes-era-v01.jpg | website/artwork/tsmc-styles/art/snes-16bit/1.webp | website/artwork/broadcom-styles/images/snes-era.webp | 2026-11-29 | https://x.com/horaceorg/status/2126912250183291357 |
 | 4 | [ ] Pending | Gouache | website/artwork/microsoft-styles/images/gouache-studies.png | website/artwork/arm-styles/assets/gouache-v01.jpg | website/artwork/tsmc-styles/art/gouache/1.webp | website/artwork/broadcom-styles/images/gouache-v01.webp | — | — |
 | 5 | [ ] Pending | Byzantine Mosaic | website/artwork/microsoft-styles/images/byzantine-mosaic-studies.png | website/artwork/arm-styles/assets/byzantine-mosaic-v01.jpg | website/artwork/tsmc-styles/art/byzantine-mosaic/1.webp | website/artwork/broadcom-styles/images/byzantine-mosaic-v01.webp | — | — |
 | 6 | [ ] Pending | Oil Painting | website/artwork/microsoft-styles/images/oil-studies.png | website/artwork/arm-styles/assets/oil-painting-v01.jpg | website/artwork/tsmc-styles/art/oil-painting/1.webp | website/artwork/broadcom-styles/images/oil-painting-v01.webp | — | — |
