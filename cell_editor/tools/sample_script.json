@@ -1,0 +1,74 @@
+{
+  "id": "silicon-wars-benchmark-skit",
+  "title": "Silicon Wars: Benchmark Desk",
+  "subtitle": "Two-character limited cel anime (24fps, 2s cadence) with voice-driven lip-sync and live monitor swaps.",
+  "fps": 24,
+  "dur": 12.0,
+  "holdTwos": true,
+  "canvas": {
+    "width": 1672,
+    "height": 941,
+    "viewportWidth": 1340,
+    "viewportHeight": 754
+  },
+  "plates": [
+    { "key": "plate_lab_dusk", "name": "Lab Dusk", "filter": { "b": 1.0, "s": 1.0, "h": 0 } },
+    { "key": "plate_lab_night", "name": "Lab Night", "filter": { "b": 0.65, "s": 0.80, "h": -12 } }
+  ],
+  "defaultScreen": "screen_bench_a",
+  "screenCues": [
+    { "t": 4.0, "key": "screen_bench_b" },
+    { "t": 8.5, "key": "screen_bench_a" }
+  ],
+  "characters": [
+    {
+      "id": "intel",
+      "label": "Intel",
+      "sublabel": "Left desk",
+      "audio": "audio/intel.wav",
+      "defaultPose": "keyI",
+      "celPrefix": "c_",
+      "waveColor": "#5b9bd5",
+      "anchor": [480, 900],
+      "poses": {
+        "keyI": "Base",
+        "I_smug": "Smug",
+        "I_shock": "Shock"
+      },
+      "defaultOpenPoses": ["I_shock"],
+      "poseCues": [
+        { "t": 0.0, "pose": "keyI" },
+        { "t": 3.5, "pose": "I_smug", "inbetweens": ["ib_Ismug_50"], "inbetweenHold": 2 },
+        { "t": 8.0, "pose": "I_shock", "inbetweens": ["ib_Ishock_33", "ib_Ishock_67"], "inbetweenHold": 2 }
+      ]
+    },
+    {
+      "id": "amd",
+      "label": "AMD",
+      "sublabel": "Right seat",
+      "audio": "audio/amd.wav",
+      "defaultPose": "keyA",
+      "celPrefix": "c_",
+      "hueMaskPrefix": "h_",
+      "hueLabel": "Jacket Hue",
+      "waveColor": "#e0665b",
+      "anchor": [1380, 900],
+      "poses": {
+        "keyA": "Base",
+        "A_point": "Point",
+        "A_grin": "Grin"
+      },
+      "defaultOpenPoses": [],
+      "poseCues": [
+        { "t": 0.0, "pose": "keyA" },
+        { "t": 4.2, "pose": "A_point", "inbetweens": ["ib_Apoint_50"], "inbetweenHold": 2 },
+        { "t": 9.0, "pose": "A_grin", "inbetweens": ["ib_Agrin_50"], "inbetweenHold": 2 }
+      ]
+    }
+  ],
+  "lines": [
+    { "speaker": "intel", "start": 0.4, "end": 3.2, "text": "Single-thread crown is still mine." },
+    { "speaker": "amd", "start": 4.0, "end": 7.6, "text": "Look at the multi-core chart behind you!" },
+    { "speaker": "intel", "start": 8.2, "end": 11.2, "text": "Wait—who doubled the core count?!" }
+  ]
+}

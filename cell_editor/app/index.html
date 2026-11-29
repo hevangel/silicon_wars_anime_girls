@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cel Animation Studio — Multiplane Compositor &amp; X-Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="hdr-top">
+      <div>
+        <h1 id="projTitle">Cel Animation Studio</h1>
+        <p id="projSub">Loading project…</p>
+      </div>
+      <div class="hdr-actions">
+        <label class="proj-pick" title="Load a project.json by URL">
+          <span>Project</span>
+          <input type="text" id="projPath" value="../projects/manzai/project.json" spellcheck="false">
+          <button class="btn" id="projLoad" type="button">Load</button>
+        </label>
+        <button class="btn" id="snapBtn" type="button" title="Save current flattened frame as PNG">PNG Frame</button>
+        <button class="btn" id="recBtn" type="button" title="Record playback to WebM video">Record WebM</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="stage" aria-label="Viewport and X-Sheet">
+    <div id="vw">
+      <div id="in">
+        <div id="stack"></div>
+        <div id="post">
+          <canvas id="glow"></canvas>
+          <canvas id="vig"></canvas>
+        </div>
+        <div id="cap"></div>
+      </div>
+      <div id="hint">Drag to orbit 3D cel stack</div>
+      <button id="big" type="button" hidden aria-label="Play with audio">
+        <span><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>Play with Audio</span>
+      </button>
+      <div id="load"><div class="load-box"><div id="loadMsg">Loading cels…</div><div class="track"><div id="bar"></div></div></div></div>
+    </div>
+
+    <div class="transport">
+      <button class="btn primary" id="pp" type="button">
+        <svg viewBox="0 0 24 24" id="ppI"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>
+        <span id="ppT">Play</span>
+      </button>
+      <button class="btn icon-btn" id="stepBack" type="button" title="Step back 2 frames (-2f)">-2f</button>
+      <button class="btn icon-btn" id="stepFwd" type="button" title="Step forward 2 frames (+2f)">+2f</button>
+      <span id="tc">00:00:00</span>
+      <span id="frameInfo" class="muted-mono">f000</span>
+      <span class="sp"></span>
+      <label class="tog"><input type="checkbox" id="bloomOn" checked>Bloom</label>
+      <label class="tog"><input type="checkbox" id="capOn" checked>Subtitles</label>
+    </div>
+
+    <div class="xs">
+      <h2>X-Sheet (タイムシート)<small>Voice envelope → mouth shape → drawing cadence (1f = 1/24s). Click or drag to scrub.</small></h2>
+      <canvas id="sheet" aria-label="X-sheet timeline scrubber"></canvas>
+    </div>
+  </section>
+
+  <aside class="insp" aria-label="Layer and Compositing Controls">
+    <div class="sec">
+      <h3>Layers</h3>
+      <div class="layers" id="layers"></div>
+      <div class="ctl">
+        <div class="row"><label for="explode">3D Explode View</label><span class="val" id="v_explode">0.00</span></div>
+        <input type="range" id="explode" min="0" max="1" step="0.01" value="0">
+      </div>
+    </div>
+
+    <div class="sec" id="bgSec">
+      <h3>Background Plate &amp; Lighting</h3>
+      <div class="thumbs" id="thumbs"></div>
+      <p class="note">Foreground cel colors adapt automatically via photography filters.</p>
+    </div>
+
+    <div id="charControls"></div>
+
+    <div class="sec" id="stampSec" hidden>
+      <h3>Props / Stamps</h3>
+      <div id="stampList"></div>
+      <div class="mini">
+        <button class="btn" id="stampClear" type="button" hidden>Clear Stamps</button>
+        <button class="btn" id="reset" type="button">Reset All</button>
+      </div>
+    </div>
+  </aside>
+
+  <p class="foot" id="credits"></p>
+</div>
+<div id="ghost"></div>
+<script src="studio.js"></script>
+</body>
+</html>
