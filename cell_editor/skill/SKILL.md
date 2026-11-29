@@ -108,14 +108,23 @@ filenames, timeline, plates and audio), use the recast tool set in
 3. **Fix the variants** — `fix_variants.py`. An AI editor asked to "change
    only the mouth" re-renders the whole figure (measured: 20-40% of pixels
    differ, silhouette wanders), which reads as constant jitter and color
-   shift on every lip-sync swap. The fix imposes the base's alpha and
-   transplants RGB only inside the mouth/eye mask recovered from a
-   reference set whose variants are truly face-only (e.g. the original
-   cels in git history).
+   shift on every lip-sync swap. The fix transplants RGB and alpha only
+   inside the mouth/eye mask recovered from a reference set whose
+   variants are truly face-only (e.g. the original cels in git history).
+   Alpha must blend with the variant, not be imposed from the base: a
+   closed-mouth variant's jaw is smaller than the open-mouth base's, and
+   imposed alpha leaves the base's mouth interior as a dark blob on the
+   chin. The reference mask is also only approximately placed for a new
+   character — verify EVERY variant's face crop at full resolution
+   before shipping (a misplaced mask pasted a second mouth onto the
+   chin in one recast, at a "healthy" diff %); re-localize from the new
+   pair's own diff where the guide misses.
 4. **Rebuild hue masks** — `build_hue_masks.py` from the final cels.
-5. **Verify numerically, not by eye** — `measure_cels.py`: seat line
+5. **Verify numerically AND by eye** — `measure_cels.py`: seat line
    (alpha bottom + offset) within ~1-2 px across each transition chain,
-   variant alpha XOR = 0 and differing pixels <~1% (face only). After
+   variant alpha identical to base outside the edit region and differing
+   pixels <~1% (face only); then read every variant's face crop at full
+   resolution — numbers do not catch a misplaced mouth. After
    rendering, `measure_frame_jitter.py`: a pure mouth-swap frame pair
    should change ~0.1% of the frame; ~5% means the variants are still
    re-renders.

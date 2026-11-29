@@ -60,10 +60,12 @@ scene's TSMC/ASML recast was produced this way:
    (generators return some poses in a darker/warmer grade; unmatched, the
    character's colors step mid-sequence).
 3. `fix_variants.py` — rebuild mouth/blink variants as true face-only edits
-   (base alpha imposed; RGB transplanted only inside the mouth/eye mask
-   recovered from the original cels' variant diffs). AI editors re-render
-   the whole figure when asked for a mouth swap; unmeasured, that reads as
-   constant jitter.
+   (RGB and alpha transplanted only inside the mouth/eye mask recovered
+   from the original cels' variant diffs; alpha blends so a closed jaw
+   shrinks the silhouette instead of leaving a jaw remnant). AI editors
+   re-render the whole figure when asked for a mouth swap; unmeasured,
+   that reads as constant jitter. Verify each variant's face crop — the
+   recovered mask can sit off the new character's feature.
 4. `build_hue_masks.py` — re-extract `h_*` garment masks from the final cels.
 5. QA gates: `measure_cels.py` (seat-line registration, per-cel palette
    deviation, variant diff share) before install, and

@@ -9,15 +9,32 @@ pixels, so every lip-sync swap shimmered (jitter) and re-graded the
 character (color shift). This tool imposes the discipline the
 architecture requires (SKILL.md rule 3):
 
-  * the variant's alpha is REPLACED by its base pose's alpha, and
-  * the variant's RGB is kept ONLY inside the mouth/eye edit region;
-    everywhere else the base's RGB is used verbatim.
+  * inside the mouth/eye edit region, the variant's RGB AND alpha are
+    blended in; everywhere else the base is used verbatim.
+
+Alpha must blend, not be imposed from the base: a variant whose feature
+changes the silhouette (an open jaw protrudes past a closed one) leaves
+a "jaw remnant" if the base's alpha is kept — the base's mouth interior
+shows as a dark blob hanging off the chin (seen on tsk2 m_closed /
+m_half in the TSMC/ASML recast). Where the variant is transparent, the
+output must become transparent too.
 
 The edit region comes from a REFERENCE cel set whose variants are known
 face-only (e.g. the original studio cels, extractable from git history):
 mask = pixels that differ between the reference variant and reference
 base, dilated and feathered, mapped through canvas coordinates so a
 1-2 px size/offset difference between reference and new cels is handled.
+
+WARNING — the reference mask is only approximately right for a recast.
+The new character's anatomy sits a few px off the original's, and on
+some poses the mask lands off the feature entirely (in the TSMC/ASML
+recast the delight mask sat ~40 px low, pasting a second mouth onto the
+chin, and the toobig mask missed a mouth that only opened a few px).
+VERIFY EVERY VARIANT'S FACE CROP AT FULL RESOLUTION before shipping;
+where the guide mask misses, localize the edit from the new pair's own
+diff (blurred-diff peak inside the guide window) or place the region by
+hand from the variant's face crop. Diff statistics alone do not catch a
+misplaced mouth — the misplaced delight patch had a "healthy" diff %.
 
 Prerequisite: variants must already be packed in their base's exact
 window (pack_to_reference.py --like) and palette-matched
@@ -81,7 +98,7 @@ def main():
         m = np.asarray(mfull.crop((nx, ny, nx + w, ny + h))).astype(np.float32) / 255.0
         out = nb.copy()
         out[..., :3] = nb[..., :3] * (1 - m[..., None]) + nv[..., :3] * m[..., None]
-        out[..., 3] = nb[..., 3]
+        out[..., 3] = nb[..., 3] * (1 - m) + nv[..., 3] * m
         Image.fromarray(out.astype(np.uint8), 'RGBA').save(assets / f'{var}.webp', 'WEBP', quality=92, method=6)
 
         dd = np.abs(nb.astype(int)[..., :3] - out.astype(int)[..., :3]).sum(axis=2)
