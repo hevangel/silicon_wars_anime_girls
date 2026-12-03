@@ -2,8 +2,9 @@ import { CHAPTERS, VARIANT_LABELS } from "./data/chapters.js";
 import { STYLES_1 } from "./data/styles-1.js";
 import { STYLES_2 } from "./data/styles-2.js";
 import { STYLES_3 } from "./data/styles-3.js";
+import { STYLES_4 } from "./data/styles-4.js";
 
-const ALL_STYLES = [...STYLES_1, ...STYLES_2, ...STYLES_3];
+const ALL_STYLES = [...STYLES_1, ...STYLES_2, ...STYLES_3, ...STYLES_4];
 const STYLE_MAP = new Map(ALL_STYLES.map((s) => [s.id, s]));
 const CHAPTER_MAP = new Map(CHAPTERS.map((c) => [c.id, c]));
 
