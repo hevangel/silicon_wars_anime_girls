@@ -43,7 +43,7 @@
    "title": "Narrative staging scene",
    "src": "art/controls/c04.webp",
    "thumb": "art/controls/tc04.webp",
-   "alt": "Control C04, narrative staging: TSMC standing left of a café table holding a sealed cream envelope, cup and protective case on the table, closed door at frame right.",
+   "alt": "Control C04, narrative staging: TSMC standing left of a café table, a sealed cream envelope resting on the table, cup and protective case on the table, closed door at frame right.",
    "w": 1200,
    "h": 900
   },
@@ -1540,7 +1540,7 @@
        "alt": "TSMC — Look outside: eyes toward window",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C00 as primary composition reference. Keep café geometry and cup position fixed. Depict Look outside: eyes toward window. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l05-g03-v03",
@@ -2535,7 +2535,7 @@
        "alt": "TSMC — Support: TSMC offers a reassuring hand on companion shoulder",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Same two identities, chairs and table; expressions and posture may change. Depict Support: TSMC offers a reassuring hand on companion shoulder. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Preserve the canonical ASML secondary character using characters/asml/character_sheet.png; TSMC remains the main subject.",
        "w": 1200,
-       "h": 905
+       "h": 900
       }
      ]
     },
@@ -2571,7 +2571,7 @@
        "alt": "TSMC — Rivalry: both lean forward competitively with focused gazes",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. No violence or props beyond agreed café items. Depict Rivalry: both lean forward competitively with focused gazes. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Preserve the canonical ASML secondary character using characters/asml/character_sheet.png; TSMC remains the main subject.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l09-g02-v02",
@@ -2659,7 +2659,7 @@
        "alt": "TSMC — Deference: TSMC listens respectfully as companion explains",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Keep camera eye level; use behavior rather than scale. Depict Deference: TSMC listens respectfully as companion explains. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Preserve the canonical ASML secondary character using characters/asml/character_sheet.png; TSMC remains the main subject.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l09-g03-v03",
@@ -2761,8 +2761,7 @@
        "alt": "TSMC — Distant: chairs pulled apart with empty space between them",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Use a fixed wider crop with movable chairs and identical table. Depict Distant: chairs pulled apart with empty space between them. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Preserve the canonical ASML secondary character using characters/asml/character_sheet.png; TSMC remains the main subject. Use the same approved wide group crop for every distance plate; preserve furniture except chair positions.",
        "w": 1200,
-       "h": 800,
-       "note": "Accepted with deviation: rendered 1920x1280 (3:2) vs the group 4:3 family; distance cue unambiguous and L10 permits framing variance."
+       "h": 900
       }
      ]
     },
@@ -2824,7 +2823,7 @@
        "alt": "TSMC — Back to back: both turn away",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Keep both chairs at the same distance from each other. Depict Back to back: both turn away. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Preserve the canonical ASML secondary character using characters/asml/character_sheet.png; TSMC remains the main subject.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l10-g02-v04",
@@ -2837,7 +2836,7 @@
        "alt": "TSMC — Unequal orientation: TSMC faces partner while partner turns aside",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Keep both chairs at the same distance from each other. Depict Unequal orientation: TSMC faces partner while partner turns aside. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Preserve the canonical ASML secondary character using characters/asml/character_sheet.png; TSMC remains the main subject.",
        "w": 1200,
-       "h": 905
+       "h": 900
       }
      ]
     },
@@ -2874,7 +2873,7 @@
        "alt": "TSMC — Mutual gaze: both look at each other",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Same wafer on tabletop and same seating. Depict Mutual gaze: both look at each other. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Preserve the canonical ASML secondary character using characters/asml/character_sheet.png; TSMC remains the main subject.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l10-g03-v02",
@@ -2913,7 +2912,7 @@
        "alt": "TSMC — Disengagement: both look away in opposite directions",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Same wafer on tabletop and same seating. Depict Disengagement: both look away in opposite directions. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Preserve the canonical ASML secondary character using characters/asml/character_sheet.png; TSMC remains the main subject.",
        "w": 1200,
-       "h": 905
+       "h": 900
       }
      ]
     }
@@ -3582,7 +3581,7 @@
        "alt": "TSMC — Expectant: watching an empty seat with untouched cup",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C00 as primary composition reference. Keep original daylight and camera; vary story evidence only. Depict Expectant: watching an empty seat with untouched cup. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group.",
        "w": 1200,
-       "h": 900
+       "h": 905
       },
       {
        "job": "l13-g01-v06",
@@ -3953,7 +3952,7 @@
        "alt": "TSMC — Scales: hold balanced scales to suggest judgment or fairness",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C05 as primary composition reference. Same character posture and simple stage; one symbolic object. Depict Scales: hold balanced scales to suggest judgment or fairness. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l15-g01-v03",
@@ -3966,7 +3965,7 @@
        "alt": "TSMC — Key: hold key beside closed box to suggest access",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C05 as primary composition reference. Same character posture and simple stage; one symbolic object. Depict Key: hold key beside closed box to suggest access. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l15-g01-v04",
@@ -4599,7 +4598,7 @@
        "alt": "TSMC — Decision: holds wafer and looks toward closed door",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C04 as primary composition reference. Same envelope, room, costume and fixed wide camera. Depict Decision: holds wafer and looks toward closed door. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l17-g01-v07",
@@ -4613,7 +4612,7 @@
        "alt": "TSMC — Resolution: places wafer safely in a box",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C04 as primary composition reference. Same envelope, room, costume and fixed wide camera. Depict Resolution: places wafer safely in a box. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l17-g01-v08",
@@ -4627,7 +4626,7 @@
        "alt": "TSMC — Aftermath: sits quietly beside closed box",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C04 as primary composition reference. Same envelope, room, costume and fixed wide camera. Depict Aftermath: sits quietly beside closed box. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group.",
        "w": 1200,
-       "h": 905
+       "h": 900
       }
      ]
     },
@@ -4784,7 +4783,7 @@
        "alt": "TSMC — Peak: cup falls and tea arcs down",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C00 as primary composition reference. Fixed camera and identical cup; no lettering. Depict Peak: cup falls and tea arcs down. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Her glasses stay on her face where they belong; the only pendant at her chest is the loupe on its chain.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l18-g01-v04",
@@ -4864,7 +4863,7 @@
        "alt": "TSMC — Peak: lifts iridescent wafer from envelope",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C04 as primary composition reference. Fixed camera and same envelope. Depict Peak: lifts iridescent wafer from envelope. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l18-g02-v04",
@@ -4916,7 +4915,7 @@
        "alt": "TSMC — A1: TSMC writes a note while companion looks away",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Same two characters and props; preserve screen positions. Depict A1: TSMC writes a note while companion looks away. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Preserve the canonical ASML secondary character using characters/asml/character_sheet.png; TSMC remains the main subject.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l18-g03-v02",
@@ -5076,7 +5075,7 @@
        "alt": "TSMC — Reaction: close-up TSMC with restrained shock",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Camera may cut between approved eye-line matched medium shots. Depict Reaction: close-up TSMC with restrained shock. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Preserve the canonical ASML secondary character using characters/asml/character_sheet.png; TSMC remains the main subject. Use a medium close-up of TSMC while preserving screen direction and lighting; the permitted cut overrides the usual framing lock.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l18-g05-v03",
@@ -5180,7 +5179,7 @@
        "alt": "TSMC — Fantasy: small luminous seedling emerges impossibly",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C04 as primary composition reference. Keep neutral digital painting and daylight; change plot cues, not rendering. Depict Fantasy: small luminous seedling emerges impossibly. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l19-g01-v05",
@@ -5308,7 +5307,7 @@
        "alt": "TSMC — Ruler: TSMC coordinates symbolic chip pieces on a tabletop",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C05 as primary composition reference. Same outfit, camera and style; demonstrate role through action and prop. Depict Ruler: TSMC coordinates symbolic chip pieces on a tabletop. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. Match the control framing exactly: full standing figure head to toe including boots and a band of floor on the plain warm-gray studio stage, 4:3 landscape. Never a waist-up or bust crop, never a different setting or background.",
        "w": 1200,
-       "h": 905
+       "h": 900
       }
      ]
     }
@@ -5372,7 +5371,7 @@
        "alt": "TSMC — Body only: TSMC leans toward entrance with neutral face",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C00 as primary composition reference. Target anticipation; each solution changes a different channel. Depict Body only: TSMC leans toward entrance with neutral face. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l20-g01-v03",
@@ -5528,8 +5527,7 @@
        "alt": "TSMC — Resolution: both exchange wafer and smile with relief",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C04 as primary composition reference. Same café and fixed screen direction; multi-variable capstone. Depict Resolution: both exchange wafer and smile with relief. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut. For sequence frames, preserve the same characters, props and spatial continuity across the group. If the scene includes the companion, preserve canon ASML from characters/asml/character_sheet.png. Do not add her to frames that do not call for her.",
        "w": 1200,
-       "h": 800,
-       "note": "Accepted with deviation: rendered 1920x1280 (3:2) vs the group 4:3 family; L20 is the multi-variable capstone and the resolution beat reads unambiguously."
+       "h": 900
       }
      ]
     }
@@ -5892,7 +5890,7 @@
        "alt": "TSMC — Vulnerability — the looming presence: ASML stands close beside the seated TSMC, who looks up at her; ASML's posture is stiff and unsmiling, no contact",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Keep the café staging and both identities; change only the blocking and expressions. Depict Vulnerability — the looming presence: ASML stands close beside the seated TSMC, who looks up at her; ASML's posture is stiff and unsmiling, no contact. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut.",
        "w": 1200,
-       "h": 905
+       "h": 900
       },
       {
        "job": "l21-g05-v04",
@@ -6292,7 +6290,7 @@
        "cue": "Reused plate — the picture never changes.",
        "src": "art/controls/c04.webp",
        "thumb": "art/controls/tc04.webp",
-       "alt": "Control C04, narrative staging: TSMC standing left of a café table holding a sealed cream envelope, cup and protective case on the table, closed door at frame right.",
+       "alt": "Control C04, narrative staging: TSMC standing left of a café table, a sealed cream envelope resting on the table, cup and protective case on the table, closed door at frame right.",
        "status": "accepted",
        "control_ref": "C04"
       },
@@ -6423,7 +6421,7 @@
        "alt": "TSMC — Story about grief: the two sit in silence with an untouched second cup between them; TSMC looks down at her hands while ASML's hand rests near hers in quiet support",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Same café two-shot: TSMC screen left, ASML screen right, meeting at the table. Change behavior, props and emphasis only — never the rendering style or color grade. Depict Story about grief: the two sit in silence with an untouched second cup between them; TSMC looks down at her hands while ASML's hand rests near hers in quiet support. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut.",
        "w": 1200,
-       "h": 905
+       "h": 900
       }
      ]
     }
@@ -6773,7 +6771,7 @@
        "alt": "TSMC — Read as intimidation: TSMC standing while ASML remains seated, TSMC's long shadow falling across the table, ASML leaning back slightly",
        "prompt": "Preserve canonical adult TSMC (Quiet Queenmaker): ash-silver chin-length bob and blunt bangs, amber eyes, thin round silver glasses, single wafer-die hairpin with short wine-red tassel, pearl-white high-collar die-grid tunic and skirt, narrow wine-red piping and sash, slim silver belt, lowered surgical mask, white gloves, loupe on silver chain, pearl ankle boots when visible. Match the neutral digital-painting rendering of Part 2. Do not redesign face, age, costume, palette, or proportions. No watermarks, captions, labels, panels, or added lettering unless the specified visual sign explicitly requires it. Single image only.\nUse approved control C03 as primary composition reference. Keep the café staging and both identities; change only blocking and posture. Depict Read as intimidation: TSMC standing while ASML remains seated, TSMC's long shadow falling across the table, ASML leaning back slightly. Keep all unrelated variables as close to the approved control as possible. Match the control aspect ratio and framing unless the lesson explicitly permits a cut.",
        "w": 1200,
-       "h": 900
+       "h": 905
       }
      ]
     }

@@ -49,8 +49,8 @@ CONTROL_ALT = {
            "arms relaxed, pearl ankle boots visible.",
     "C03": "Control C03, two-character café scene: TSMC seated screen-left and ASML seated "
            "screen-right at a café table with cups and a wafer.",
-    "C04": "Control C04, narrative staging: TSMC standing left of a café table holding a sealed "
-           "cream envelope, cup and protective case on the table, closed door at frame right.",
+    "C04": "Control C04, narrative staging: TSMC standing left of a café table, a sealed "
+           "cream envelope resting on the table, cup and protective case on the table, closed door at frame right.",
     "C05": "Control C05, conceptual stage: TSMC standing centered on a plain warm-gray studio "
            "stage, hands relaxed, empty space around her for symbolic objects.",
 }
