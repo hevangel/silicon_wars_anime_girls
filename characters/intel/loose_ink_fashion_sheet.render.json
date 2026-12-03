@@ -1,0 +1,23 @@
+{
+  "provider": "Gemini Web via AAO web image gemini",
+  "model": "Gemini Images default (version unavailable)",
+  "seed": null,
+  "style": "loose_ink_fashion",
+  "style_template": {
+    "path": "prompts/templates/loose_ink_fashion.txt",
+    "sha256": "577df3db552d707abc74e33b4089a2f9905de3dfccd1e091990317a9f380981e"
+  },
+  "identity_reference": {
+    "path": "characters/intel/character_sheet.png",
+    "sha256": "8a58cb9e40c666ed86527dea4456dcc78d66d3e74d50496161f06dd5d810631f",
+    "continuity": "characters/intel/continuity.yaml"
+  },
+  "prompt": "Redraw the attached canonical Silicon Wars Intel character model sheet as a Japanese editorial fashion illustration in loose ink and watercolor. Preserve its exact layout and reading order: four full-body views of the same adult woman facing front, three-quarter, side and back, with the same three expression closeups and palette below. Keep all headings and labels readable and spelled exactly as in the source. Match the exact age, build, pose, silhouette, light-blue hair, eyes, unbranded sapphire crown, royal-blue and cream military coat, gold epaulettes, gloves, boots, wafer and Intel Inside skirt embroidery. For the rendering use loose gestural black ink, thin variable pen strokes, overlapping and incomplete contours, delicate minimalist anime faces, expressive folds, irregular watercolor-like color blocking, selective color with small white-paper gaps and occasional paint outside the outlines, muted neutrals and recognizable signature colors, minimal shading and ample unpainted white paper. Give it an intentionally unfinished fashion sketchbook appearance on a plain white background. Avoid polished cel shading, uniform outlines, heavy gradients, glossy digital paint and new clothing or accessories. Keep the whole sheet in frame with legible views and margins.",
+  "aspect_setting": "Gemini default (prompt requests layout and proportions of the source)",
+  "output": {
+    "file": "loose_ink_fashion_sheet.jpg",
+    "width": 2528,
+    "height": 1684,
+    "sha256": "96edddbb0ed84507d1f0d3a3aa08496f42cb29974bd242099287c7559c90c336"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "provider": "Gemini Web via AAO web image gemini",
+  "model": "Gemini Images default (version unavailable)",
+  "seed": null,
+  "style": "loose_ink_fashion",
+  "style_template": {
+    "path": "prompts/templates/loose_ink_fashion.txt",
+    "sha256": "577df3db552d707abc74e33b4089a2f9905de3dfccd1e091990317a9f380981e"
+  },
+  "identity_reference": {
+    "path": "characters/huggingface/character_sheet.png",
+    "sha256": "e7c0bbec85ead8ea9c479e9666ff363754e0aebfc3783c15156872c9a8a6dc63",
+    "continuity": "characters/huggingface/continuity.yaml"
+  },
+  "prompt": "Redraw the attached main Silicon Wars character model sheet in the Loose Ink Fashion style. It depicts Hugging Face, The Open-Source Sunshine Girl. Preserve the exact character from the attached sheet. Canonical identity: Middle-school girl about 12–13 with chestnut curls in high twin ponytails, yellow bows, a smiling mascot clip, and warm amber-brown eyes. Wears a white sailor top, a navy pleated skirt with yellow trim, and a purple-and-yellow backpack. Match the reference sheet’s aspect ratio, margins, view count and order, full-body poses, expression portraits, palette, costume construction, silhouette, face, age and build in every view. Preserve the source headings and labels verbatim and make them clear and legible. Keep the complete sheet in frame on clean white paper, with no scenery, extra props, new costume or additional characters. Rendering direction: Japanese editorial fashion illustration; loose gestural black ink linework, thin variable pen strokes, overlapping and incomplete contours, delicate minimalist anime faces, elegant fashion proportions appropriate to canonical age and physique, expressive folds, irregular watercolor-like color blocking, selective coloring with small gaps and occasional color outside outlines, unpainted white paper, muted neutrals and signature accent colors, minimal shading, ample negative space, sparse abstract shapes or suggestive café/urban scenery, intentionally unfinished sketchbook appearance. Avoid these rendering treatments: Photorealism, 3D rendering, polished cel shading, thick uniform outlines, clean vector art, heavy gradients, excess detail, glossy digital painting, fully rendered background, perfectly filled color regions, rigid symmetrical poses. Maintain the sheet grid and neutral turnaround poses even when the ink treatment is gestural. Match the actual costume and signature colors of the source, using paper gaps and washes to lighten the image.",
+  "aspect_setting": "Gemini default (prompt requests layout and proportions of the source)",
+  "output": {
+    "file": "loose_ink_fashion_sheet.jpg",
+    "width": 2528,
+    "height": 1684,
+    "sha256": "8b8b14f028d6b4fc84adaafcaa14fd336215c35ca8185f227dae01e16db84572"
+  }
+}

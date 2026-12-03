@@ -1,0 +1,23 @@
+{
+  "provider": "Gemini Web via AAO web image gemini",
+  "model": "Gemini Images default (version unavailable)",
+  "seed": null,
+  "style": "loose_ink_fashion",
+  "style_template": {
+    "path": "prompts/templates/loose_ink_fashion.txt",
+    "sha256": "577df3db552d707abc74e33b4089a2f9905de3dfccd1e091990317a9f380981e"
+  },
+  "identity_reference": {
+    "path": "characters/sun-microsystems/character_sheet.png",
+    "sha256": "5fa1f6c935071df6798f2455934405dc07708538ed771ba5747a46ed3745ed55",
+    "continuity": "characters/sun-microsystems/continuity.yaml"
+  },
+  "prompt": "Redraw the attached main Silicon Wars character model sheet in the Loose Ink Fashion style. It depicts Sun Microsystems, The Solar Archon. Preserve the exact character from the attached sheet. Canonical identity: Poised woman in her late sixties or seventies with a softly rounded build, amber-brown eyes, silver-white low bun, fine age lines and gold half-moon reading glasses. Royal-purple sunburst gown with server-blade skirt panels, long gold-trimmed charcoal coat, network-patterned purple pashmina, pearls, gold watch with a blue face and low black boots. Purple period Sun ambigram brooch, Java coffee mug and blue MySQL dolphin charm. Match the reference sheet’s aspect ratio, margins, view count and order, full-body poses, expression portraits, palette, costume construction, silhouette, face, age and build in every view. Preserve the source headings and labels verbatim and make them clear and legible. Keep the complete sheet in frame on clean white paper, with no scenery, extra props, new costume or additional characters. Rendering direction: Japanese editorial fashion illustration; loose gestural black ink linework, thin variable pen strokes, overlapping and incomplete contours, delicate minimalist anime faces, elegant fashion proportions appropriate to canonical age and physique, expressive folds, irregular watercolor-like color blocking, selective coloring with small gaps and occasional color outside outlines, unpainted white paper, muted neutrals and signature accent colors, minimal shading, ample negative space, sparse abstract shapes or suggestive café/urban scenery, intentionally unfinished sketchbook appearance. Avoid these rendering treatments: Photorealism, 3D rendering, polished cel shading, thick uniform outlines, clean vector art, heavy gradients, excess detail, glossy digital painting, fully rendered background, perfectly filled color regions, rigid symmetrical poses. Maintain the sheet grid and neutral turnaround poses even when the ink treatment is gestural. Match the actual costume and signature colors of the source, using paper gaps and washes to lighten the image.",
+  "aspect_setting": "Gemini default (prompt requests layout and proportions of the source)",
+  "output": {
+    "file": "loose_ink_fashion_sheet.jpg",
+    "width": 2528,
+    "height": 1696,
+    "sha256": "3dd0f92ce822ed33a5e5fff314626d33239319ac92e1d60eda56a1b7bb999e15"
+  }
+}
