@@ -2,7 +2,7 @@
 const DONE_KEY = "tsmc-style-course-done-v1";
 let DATA = null;
 let done = new Set(JSON.parse(localStorage.getItem(DONE_KEY) || "[]"));
-let lb = { images: [], idx: 0, title: "" };
+let lb = { seq: [], pos: 0, style: null };
 
 const $ = (s, r = document) => r.querySelector(s);
 
@@ -109,6 +109,7 @@ function applyFilters() {
 function styleCard(style) {
   const card = document.createElement("article");
   card.className = "style-card";
+  card._style = style;
   card.dataset.search = (style.name + " " + style.tag + " " + style.slug + " " +
     (style.classes || []).join(" ") + " " + (style.grammar || "")).toLowerCase();
   card.dataset.classes = (style.classes || []).join("|");
@@ -142,31 +143,60 @@ function styleCard(style) {
   return card;
 }
 
-/* lightbox */
+/* lightbox — flips through every visible picture in course order, with the
+   style's full text (blurb, what to look for, grammar) in a side panel */
 function openLightbox(style, idx) {
-  lb = { images: style.images, idx, title: style.name };
+  const seq = [];
+  document.querySelectorAll(".style-card").forEach(card => {
+    if (card.style.display === "none" || !card._style) return;
+    card._style.images.forEach((im, i) => seq.push({ style: card._style, idx: i }));
+  });
+  let pos = seq.findIndex(e => e.style === style && e.idx === idx);
+  if (pos < 0) { // fallback: just this style's own images
+    seq.length = 0;
+    style.images.forEach((im, i) => seq.push({ style, idx: i }));
+    pos = idx;
+  }
+  lb = { seq, pos, style: null };
   $("#lightbox").hidden = false;
   document.body.style.overflow = "hidden";
   showLb();
 }
 function showLb() {
-  const img = lb.images[lb.idx];
+  const { style, idx } = lb.seq[lb.pos];
+  const img = style.images[idx];
   const el = $("#lbImg");
   el.src = img.src;
-  el.alt = `${lb.title} — ${img.label}`;
-  $("#lbCaption").textContent = lb.images.length > 1
-    ? `${lb.title} — ${img.label} (${lb.idx + 1} of ${lb.images.length})`
-    : lb.title;
-  $("#lbPrev").disabled = lb.idx <= 0;
-  $("#lbNext").disabled = lb.idx >= lb.images.length - 1;
+  el.alt = `${style.name} — ${img.label}`;
+  $("#lbCaption").textContent = `${img.label} · picture ${lb.pos + 1} of ${lb.seq.length}`;
+  if (lb.style !== style) { // new style: refill the text panel, scroll it to top
+    lb.style = style;
+    $("#lbTitle").textContent = style.name;
+    $("#lbTag").textContent = style.tag;
+    $("#lbChips").innerHTML = (style.classes || []).map(c => `<span class="class-tag">${c}</span>`).join("");
+    $("#lbBlurb").textContent = style.blurb;
+    $("#lbLook").innerHTML = style.look.map(t => `<li>${t}</li>`).join("");
+    $("#lbGrammar").textContent = style.grammar || "";
+    const linksEl = $("#lbLinks");
+    if ((style.links || []).length) {
+      linksEl.innerHTML = `<strong>Tends to use / say:</strong> ${style.links.join(" · ")}`;
+      linksEl.hidden = false;
+    } else {
+      linksEl.hidden = true;
+    }
+    $("#lbWiki").href = style.wiki;
+    $(".lb-panel").scrollTop = 0;
+  }
+  $("#lbPrev").disabled = lb.pos <= 0;
+  $("#lbNext").disabled = lb.pos >= lb.seq.length - 1;
 }
 function closeLightbox() {
   $("#lightbox").hidden = true;
   document.body.style.overflow = "";
 }
 $("#lbClose").addEventListener("click", closeLightbox);
-$("#lbPrev").addEventListener("click", () => { if (lb.idx > 0) { lb.idx--; showLb(); } });
-$("#lbNext").addEventListener("click", () => { if (lb.idx < lb.images.length - 1) { lb.idx++; showLb(); } });
+$("#lbPrev").addEventListener("click", () => { if (lb.pos > 0) { lb.pos--; showLb(); } });
+$("#lbNext").addEventListener("click", () => { if (lb.pos < lb.seq.length - 1) { lb.pos++; showLb(); } });
 $("#lightbox").addEventListener("click", e => { if (e.target.id === "lightbox") closeLightbox(); });
 document.addEventListener("keydown", e => {
   if ($("#lightbox").hidden) return;

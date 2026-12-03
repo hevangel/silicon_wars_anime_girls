@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The TSMC Style Course — One Model, 419 Ways to Make a Picture</title>
 <meta name="description" content="A beginner-friendly art course built on a controlled experiment: the same character in the same café pose, rendered in 419 art styles across 554 pictures, grouped into 15 lessons.">
-<link rel="stylesheet" href="style.css?v=thumb-fix-1">
+<link rel="stylesheet" href="style.css?v=lightbox-2">
 </head>
 <body>
 <header class="topbar">
@@ -40,7 +40,7 @@
     <div class="hero-cards">
       <div class="hero-card"><h3>No experience needed</h3><p>Written for college students who have never taken an art class. Every style gets a plain-language explanation and a short “what to look for” list.</p></div>
       <div class="hero-card"><h3>Work through the lessons</h3><p>Fifteen lessons walk from raw materials (pencil, ink, plaster) through world traditions, comics and modernism, ending inside video-game graphics. Each ends with a two-minute looking exercise.</p></div>
-      <div class="hero-card"><h3>Click any picture</h3><p>Pictures open full-size. Styles with four variants are four executions of one idea — compare them; the differences are the lesson.</p></div>
+      <div class="hero-card"><h3>Click any picture</h3><p>Pictures open full-size with the style's notes beside them — then flip through the whole course with the ◀ ▶ arrows (or your keyboard arrow keys) without closing the viewer. Styles with four variants are four executions of one idea — compare them; the differences are the lesson.</p></div>
     </div>
     <p class="hero-note">A note on the pictures: every image in this course is an <strong>AI-generated study</strong> of a fictional character, made to demonstrate a historical style. They are teaching illustrations, not works by the artists and cultures discussed — each style card links out so you can meet the real thing.</p>
   </section>
@@ -65,14 +65,26 @@
 
 <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
   <button class="lb-close" id="lbClose" aria-label="Close">×</button>
-  <button class="lb-prev" id="lbPrev" aria-label="Previous image">‹</button>
-  <figure class="lb-figure">
-    <img id="lbImg" alt="">
-    <figcaption id="lbCaption"></figcaption>
-  </figure>
-  <button class="lb-next" id="lbNext" aria-label="Next image">›</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Previous picture">◀</button>
+  <div class="lb-main">
+    <figure class="lb-figure">
+      <img id="lbImg" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <aside class="lb-panel">
+      <div class="lb-panel-head"><h3 id="lbTitle"></h3><span class="style-tag" id="lbTag"></span></div>
+      <div class="class-tags" id="lbChips"></div>
+      <p id="lbBlurb" class="lb-blurb"></p>
+      <h4>What to look for</h4>
+      <ul id="lbLook" class="lb-look"></ul>
+      <p class="lb-grammar"><strong>Its grammar:</strong> <span id="lbGrammar"></span></p>
+      <p class="lb-links" id="lbLinks"></p>
+      <a class="learn-more" id="lbWiki" target="_blank" rel="noopener">Learn more on Wikipedia ↗</a>
+    </aside>
+  </div>
+  <button class="lb-next" id="lbNext" aria-label="Next picture">▶</button>
 </div>
 
-<script src="app.js"></script>
+<script src="app.js?v=lightbox-2"></script>
 </body>
 </html>
