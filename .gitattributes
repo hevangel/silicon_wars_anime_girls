@@ -1,0 +1,7 @@
+# Git LFS — Part IV Motion Course video assets (delivery clips and masters
+# kept under the course tree). Pages is deployed via the Actions workflow in
+# .github/workflows/pages.yml, whose checkout resolves LFS files (lfs: true),
+# so the published site serves the real binaries, not pointers.
+website/artwork/tsmc-motion/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+website/artwork/tsmc-motion/**/*.webm filter=lfs diff=lfs merge=lfs -text
+website/artwork/tsmc-motion/**/*.mov filter=lfs diff=lfs merge=lfs -text
