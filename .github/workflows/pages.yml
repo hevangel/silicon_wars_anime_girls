@@ -33,8 +33,17 @@ jobs:
 
       - name: Stage site tree
         run: |
-          mkdir -p _site
-          rsync -a --exclude '.git' --exclude '_site' ./ _site/
+          # Publish ONLY what the site serves: the root redirect page, the
+          # website/ tree, and the two outside files that website pages link
+          # to (the ED Walk panorama original and the Microsoft character
+          # sheet). The full repo tree is ~1.6 GB and GitHub rejects Pages
+          # artifacts over 1 GB (run 47562982378, 2026-12-05); this staging
+          # is ~780 MB and preserves every existing URL.
+          mkdir -p _site/art _site/characters/microsoft
+          cp index.html _site/
+          rsync -a website/ _site/website/
+          rsync -a art/ed-walk/ _site/art/ed-walk/
+          cp characters/microsoft/character_sheet.png _site/characters/microsoft/
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
