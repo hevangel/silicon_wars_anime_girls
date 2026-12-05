@@ -11,7 +11,8 @@
       "artwork": {
         "character_sheet": "characters/intel/character_sheet.png",
         "expressions": "characters/intel/expressions.png",
-        "chibi_sheet": "characters/intel/chibi_sheet.png"
+        "chibi_sheet": "characters/intel/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/intel/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 1,
@@ -45,7 +46,8 @@
       "artwork": {
         "character_sheet": "characters/amd/character_sheet.png",
         "expressions": "characters/amd/expressions.png",
-        "chibi_sheet": "characters/amd/chibi_sheet.png"
+        "chibi_sheet": "characters/amd/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/amd/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 2,
@@ -78,7 +80,8 @@
       "artwork": {
         "character_sheet": "characters/nvidia/character_sheet.png",
         "expressions": "characters/nvidia/expressions.png",
-        "chibi_sheet": "characters/nvidia/chibi_sheet.png"
+        "chibi_sheet": "characters/nvidia/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/nvidia/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 3,
@@ -111,7 +114,8 @@
       "artwork": {
         "character_sheet": "characters/microsoft/character_sheet.png",
         "expressions": "characters/microsoft/expressions.png",
-        "chibi_sheet": "characters/microsoft/chibi_sheet.png"
+        "chibi_sheet": "characters/microsoft/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/microsoft/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 4,
@@ -145,7 +149,8 @@
       "artwork": {
         "character_sheet": "characters/apple/character_sheet.png",
         "expressions": "characters/apple/expressions.png",
-        "chibi_sheet": "characters/apple/chibi_sheet.png"
+        "chibi_sheet": "characters/apple/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/apple/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 5,
@@ -178,7 +183,8 @@
       "artwork": {
         "character_sheet": "characters/google/character_sheet.png",
         "expressions": "characters/google/expressions.png",
-        "chibi_sheet": "characters/google/chibi_sheet.png"
+        "chibi_sheet": "characters/google/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/google/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 6,
@@ -212,7 +218,8 @@
       "artwork": {
         "character_sheet": "characters/meta/character_sheet.png",
         "expressions": "characters/meta/expressions.png",
-        "chibi_sheet": "characters/meta/chibi_sheet.png"
+        "chibi_sheet": "characters/meta/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/meta/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 7,
@@ -245,7 +252,8 @@
       "artwork": {
         "character_sheet": "characters/amazon/character_sheet.png",
         "expressions": "characters/amazon/expressions.png",
-        "chibi_sheet": "characters/amazon/chibi_sheet.png"
+        "chibi_sheet": "characters/amazon/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/amazon/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 8,
@@ -278,7 +286,8 @@
       "artwork": {
         "character_sheet": "characters/openai/character_sheet.png",
         "expressions": "characters/openai/expressions.png",
-        "chibi_sheet": "characters/openai/chibi_sheet.png"
+        "chibi_sheet": "characters/openai/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/openai/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 9,
@@ -316,7 +325,8 @@
       "artwork": {
         "character_sheet": "characters/anthropic/character_sheet.png",
         "expressions": "characters/anthropic/expressions.png",
-        "chibi_sheet": "characters/anthropic/chibi_sheet.png"
+        "chibi_sheet": "characters/anthropic/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/anthropic/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 10,
@@ -354,7 +364,8 @@
       "artwork": {
         "character_sheet": "characters/xai/character_sheet.png",
         "expressions": "characters/xai/expressions.png",
-        "chibi_sheet": "characters/xai/chibi_sheet.png"
+        "chibi_sheet": "characters/xai/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/xai/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 11,
@@ -392,7 +403,8 @@
       "artwork": {
         "character_sheet": "characters/mistral-ai/character_sheet.png",
         "expressions": "characters/mistral-ai/expressions.png",
-        "chibi_sheet": "characters/mistral-ai/chibi_sheet.png"
+        "chibi_sheet": "characters/mistral-ai/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/mistral-ai/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 12,
@@ -431,7 +443,8 @@
       "artwork": {
         "character_sheet": "characters/deepseek/character_sheet.png",
         "expressions": "characters/deepseek/expressions.png",
-        "chibi_sheet": "characters/deepseek/chibi_sheet.png"
+        "chibi_sheet": "characters/deepseek/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/deepseek/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 13,
@@ -470,7 +483,8 @@
       "artwork": {
         "character_sheet": "characters/huggingface/character_sheet.png",
         "expressions": "characters/huggingface/expressions.png",
-        "chibi_sheet": "characters/huggingface/chibi_sheet.png"
+        "chibi_sheet": "characters/huggingface/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/huggingface/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 14,
@@ -509,7 +523,8 @@
       "artwork": {
         "character_sheet": "characters/tsmc/character_sheet.png",
         "expressions": "characters/tsmc/expressions.png",
-        "chibi_sheet": "characters/tsmc/chibi_sheet.png"
+        "chibi_sheet": "characters/tsmc/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/tsmc/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 15,
@@ -543,7 +558,8 @@
       "artwork": {
         "character_sheet": "characters/asml/character_sheet.png",
         "expressions": "characters/asml/expressions.png",
-        "chibi_sheet": "characters/asml/chibi_sheet.png"
+        "chibi_sheet": "characters/asml/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/asml/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 16,
@@ -577,7 +593,8 @@
       "artwork": {
         "character_sheet": "characters/samsung/character_sheet.png",
         "expressions": "characters/samsung/expressions.png",
-        "chibi_sheet": "characters/samsung/chibi_sheet.png"
+        "chibi_sheet": "characters/samsung/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/samsung/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 17,
@@ -613,7 +630,8 @@
       "artwork": {
         "character_sheet": "characters/sk-hynix/character_sheet.png",
         "expressions": "characters/sk-hynix/expressions.png",
-        "chibi_sheet": "characters/sk-hynix/chibi_sheet.png"
+        "chibi_sheet": "characters/sk-hynix/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/sk-hynix/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 18,
@@ -647,7 +665,8 @@
       "artwork": {
         "character_sheet": "characters/micron/character_sheet.png",
         "expressions": "characters/micron/expressions.png",
-        "chibi_sheet": "characters/micron/chibi_sheet.png"
+        "chibi_sheet": "characters/micron/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/micron/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 19,
@@ -681,7 +700,8 @@
       "artwork": {
         "character_sheet": "characters/broadcom/character_sheet.png",
         "expressions": "characters/broadcom/expressions.png",
-        "chibi_sheet": "characters/broadcom/chibi_sheet.png"
+        "chibi_sheet": "characters/broadcom/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/broadcom/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 20,
@@ -715,7 +735,8 @@
       "artwork": {
         "character_sheet": "characters/huawei/character_sheet.png",
         "expressions": "characters/huawei/expressions.png",
-        "chibi_sheet": "characters/huawei/chibi_sheet.png"
+        "chibi_sheet": "characters/huawei/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/huawei/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 21,
@@ -741,7 +762,8 @@
       "artwork": {
         "character_sheet": "characters/qualcomm/character_sheet.png",
         "expressions": "characters/qualcomm/expressions.png",
-        "chibi_sheet": "characters/qualcomm/chibi_sheet.png"
+        "chibi_sheet": "characters/qualcomm/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/qualcomm/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 22,
@@ -774,7 +796,8 @@
       "artwork": {
         "character_sheet": "characters/arm/character_sheet.png",
         "expressions": "characters/arm/expressions.png",
-        "chibi_sheet": "characters/arm/chibi_sheet.png"
+        "chibi_sheet": "characters/arm/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/arm/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 23,
@@ -807,7 +830,8 @@
       "artwork": {
         "character_sheet": "characters/marvell/character_sheet.png",
         "expressions": "characters/marvell/expressions.png",
-        "chibi_sheet": "characters/marvell/chibi_sheet.png"
+        "chibi_sheet": "characters/marvell/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/marvell/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 24,
@@ -840,7 +864,8 @@
       "artwork": {
         "character_sheet": "characters/cerebras/character_sheet.png",
         "expressions": "characters/cerebras/expressions.png",
-        "chibi_sheet": "characters/cerebras/chibi_sheet.png"
+        "chibi_sheet": "characters/cerebras/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/cerebras/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 25,
@@ -873,7 +898,8 @@
       "artwork": {
         "character_sheet": "characters/ibm/character_sheet.png",
         "expressions": "characters/ibm/expressions.png",
-        "chibi_sheet": "characters/ibm/chibi_sheet.png"
+        "chibi_sheet": "characters/ibm/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/ibm/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 26,
@@ -906,7 +932,8 @@
       "artwork": {
         "character_sheet": "characters/oracle/character_sheet.png",
         "expressions": "characters/oracle/expressions.png",
-        "chibi_sheet": "characters/oracle/chibi_sheet.png"
+        "chibi_sheet": "characters/oracle/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/oracle/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 27,
@@ -939,7 +966,8 @@
       "artwork": {
         "character_sheet": "characters/xerox-parc/character_sheet.png",
         "expressions": "characters/xerox-parc/expressions.png",
-        "chibi_sheet": "characters/xerox-parc/chibi_sheet.png"
+        "chibi_sheet": "characters/xerox-parc/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/xerox-parc/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 28,
@@ -964,7 +992,8 @@
       "artwork": {
         "character_sheet": "characters/sun-microsystems/character_sheet.png",
         "expressions": "characters/sun-microsystems/expressions.png",
-        "chibi_sheet": "characters/sun-microsystems/chibi_sheet.png"
+        "chibi_sheet": "characters/sun-microsystems/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/sun-microsystems/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 29,
@@ -989,7 +1018,8 @@
       "artwork": {
         "character_sheet": "characters/dec/character_sheet.png",
         "expressions": "characters/dec/expressions.png",
-        "chibi_sheet": "characters/dec/chibi_sheet.png"
+        "chibi_sheet": "characters/dec/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/dec/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 30,
@@ -1014,7 +1044,8 @@
       "artwork": {
         "character_sheet": "characters/fairchild/character_sheet.png",
         "expressions": "characters/fairchild/expressions.png",
-        "chibi_sheet": "characters/fairchild/chibi_sheet.png"
+        "chibi_sheet": "characters/fairchild/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/fairchild/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 31,
@@ -1040,7 +1071,8 @@
       "artwork": {
         "character_sheet": "characters/bell-labs/character_sheet.png",
         "expressions": "characters/bell-labs/expressions.png",
-        "chibi_sheet": "characters/bell-labs/chibi_sheet.png"
+        "chibi_sheet": "characters/bell-labs/chibi_sheet.png",
+        "loose_ink_fashion_sheet": "characters/bell-labs/loose_ink_fashion_sheet.jpg"
       },
       "sort": {
         "curatedOrder": 32,

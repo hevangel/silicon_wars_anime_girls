@@ -1,0 +1,23 @@
+{
+  "provider": "Gemini Web via AAO web image gemini",
+  "model": "Gemini Images default (version unavailable)",
+  "seed": null,
+  "style": "loose_ink_fashion",
+  "style_template": {
+    "path": "prompts/templates/loose_ink_fashion.txt",
+    "sha256": "577df3db552d707abc74e33b4089a2f9905de3dfccd1e091990317a9f380981e"
+  },
+  "identity_reference": {
+    "path": "characters/samsung/character_sheet.png",
+    "sha256": "e1dc4cff37ac6b0140e3a696bea37fbea507f312f86defe0104d924f25fc7bc6",
+    "continuity": "characters/samsung/continuity.yaml"
+  },
+  "prompt": "Redraw the attached main Silicon Wars character model sheet in the Loose Ink Fashion style. It depicts Samsung, The Everything Empress. Preserve the exact character from the attached sheet. Canonical identity: Adult young woman in her mid 20s with sleek near-black hair in daenggi ribbons, sparkling sapphire eyes, a white and ice-silver hanbok-inspired dress with a full flared skirt, a SAMSUNG sash, and a norigae overloaded with tiny gadgets. Match the reference sheet’s aspect ratio, margins, view count and order, full-body poses, expression portraits, palette, costume construction, silhouette, face, age and build in every view. Preserve the source headings and labels verbatim and make them clear and legible. Keep the complete sheet in frame on clean white paper, with no scenery, extra props, new costume or additional characters. Rendering direction: Japanese editorial fashion illustration; loose gestural black ink linework, thin variable pen strokes, overlapping and incomplete contours, delicate minimalist anime faces, elegant fashion proportions appropriate to canonical age and physique, expressive folds, irregular watercolor-like color blocking, selective coloring with small gaps and occasional color outside outlines, unpainted white paper, muted neutrals and signature accent colors, minimal shading, ample negative space, sparse abstract shapes or suggestive café/urban scenery, intentionally unfinished sketchbook appearance. Avoid these rendering treatments: Photorealism, 3D rendering, polished cel shading, thick uniform outlines, clean vector art, heavy gradients, excess detail, glossy digital painting, fully rendered background, perfectly filled color regions, rigid symmetrical poses. Maintain the sheet grid and neutral turnaround poses even when the ink treatment is gestural. Match the actual costume and signature colors of the source, using paper gaps and washes to lighten the image. Her original hair is visibly midnight navy blue, with thin indigo ink washes in every view. The circuit-trace skirt hem embroidery is geometric and contains no lettering. Keep the complete, legible sheet, with all six original palette swatches in a horizontal row in the bottom right corner.",
+  "aspect_setting": "Gemini default (prompt requests layout and proportions of the source)",
+  "output": {
+    "file": "loose_ink_fashion_sheet.jpg",
+    "width": 2528,
+    "height": 1696,
+    "sha256": "9696ebd5751dedafa94d3a0b9ccd9168b7fea9ef90525684cb79dd7effc6ecd2"
+  }
+}
