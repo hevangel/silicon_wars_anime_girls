@@ -1,7 +1,6 @@
-# Git LFS — Part IV Motion Course video assets (delivery clips and masters
-# kept under the course tree). Pages is deployed via the Actions workflow in
-# .github/workflows/pages.yml, whose checkout resolves LFS files (lfs: true),
-# so the published site serves the real binaries, not pointers.
-website/artwork/tsmc-motion/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
-website/artwork/tsmc-motion/**/*.webm filter=lfs diff=lfs merge=lfs -text
-website/artwork/tsmc-motion/**/*.mov filter=lfs diff=lfs merge=lfs -text
+# Part IV Motion Course video assets: delivery clips are stored as PLAIN GIT
+# (decision 2026-12-05). Git LFS uploads from the build VM hang through its
+# egress proxy (PUTs to github-cloud S3 black-hole for both git-lfs and curl),
+# and delivery clips are small (~0.1-0.6 MB; full course ~110 MB projected).
+# Raw ~4 MB masters are not kept in this repo. The Pages Actions workflow
+# still checks out with lfs: true, which is harmless with no LFS files.
