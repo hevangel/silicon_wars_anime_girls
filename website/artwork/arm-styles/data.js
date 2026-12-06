@@ -4,9 +4,9 @@ window.STUDY = {
  "character": "Arm, the Pocket Architect · Silicon Wars",
  "generated_with": "Seedream",
  "coverage": {
-  "rendered": 65,
+  "rendered": 75,
   "total": 219,
-  "percent": 29.7
+  "percent": 34.2
  },
  "identity": "assets/arm-identity.jpg",
  "lessons": [
@@ -441,7 +441,10 @@ window.STUDY = {
        "id": "acrylic-painting-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/acrylic-painting-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -523,7 +526,10 @@ window.STUDY = {
        "id": "egg-tempera-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/egg-tempera-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -549,7 +555,10 @@ window.STUDY = {
        "id": "buon-fresco-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/buon-fresco-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -575,7 +584,10 @@ window.STUDY = {
        "id": "ink-wash-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/ink-wash-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -590,7 +602,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 12,
+   "plates_done": 16,
    "plates_total": 16,
    "links": [
     {
@@ -628,7 +640,10 @@ window.STUDY = {
        "id": "graphite-drawing-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/graphite-drawing-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -822,7 +837,10 @@ window.STUDY = {
        "id": "pen-and-ink-illustration-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/pen-and-ink-illustration-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -857,7 +875,10 @@ window.STUDY = {
        "id": "paper-collage-v02",
        "variant": 2,
        "axis": "re-keyed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/paper-collage-v02.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "paper-collage-v03",
@@ -890,7 +911,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 15,
+   "plates_done": 18,
    "plates_total": 18,
    "links": [
     {
@@ -937,19 +958,28 @@ window.STUDY = {
        "id": "woodblock-inspired-print-v02",
        "variant": 2,
        "axis": "re-keyed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/woodblock-inspired-print-v02.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "woodblock-inspired-print-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/woodblock-inspired-print-v03.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "woodblock-inspired-print-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/woodblock-inspired-print-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1150,7 +1180,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 5,
+   "plates_done": 8,
    "plates_total": 13,
    "links": [
     {
