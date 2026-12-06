@@ -31,6 +31,52 @@ function renderNav() {
   });
 }
 
+/* Scroll-aware lesson nav: past a small scroll threshold the sticky header
+   collapses the lesson cloud to the pill of the lesson currently in view.
+   Hovering or focusing the nav (or tapping the pill on touch screens)
+   expands the full cloud for navigation. */
+function initNavCollapse() {
+  const header = document.querySelector("header.topbar");
+  const nav = $("#lessonNav");
+  const links = [...nav.querySelectorAll("a")];
+  if (!header || !links.length) return;
+  const sections = links
+    .map(a => document.getElementById("lesson-" + a.dataset.lesson))
+    .filter(Boolean);
+  let currentId = links[0].dataset.lesson;
+
+  function setCurrent(id) {
+    currentId = id;
+    links.forEach(a => a.classList.toggle("current", a.dataset.lesson === id));
+  }
+  function onScroll() {
+    const y = window.scrollY || document.documentElement.scrollTop || 0;
+    header.classList.toggle("nav-collapsed", y > 160);
+    const line = y + header.offsetHeight + 24;
+    let id = links[0].dataset.lesson; // above the first lesson, it is the current one
+    for (const sec of sections) {
+      if (sec.offsetTop <= line) id = sec.dataset.lessonSection;
+      else break;
+    }
+    if (id && id !== currentId) setCurrent(id);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  nav.addEventListener("mouseenter", () => header.classList.add("nav-open"));
+  nav.addEventListener("mouseleave", () => header.classList.remove("nav-open"));
+  nav.addEventListener("focusin", () => header.classList.add("nav-open"));
+  nav.addEventListener("focusout", () => header.classList.remove("nav-open"));
+  nav.addEventListener("click", e => {
+    if (header.classList.contains("nav-collapsed") && !header.classList.contains("nav-open")) {
+      e.preventDefault(); // first tap on the lone pill expands, does not jump
+      header.classList.add("nav-open");
+    } else {
+      header.classList.remove("nav-open");
+    }
+  });
+  setCurrent(currentId);
+  onScroll();
+}
+
 function renderLessons() {
   const wrap = $("#lessons");
   DATA.lessons.forEach((lesson, li) => {
@@ -216,6 +262,7 @@ fetch("artwork.json")
     renderLessons();
     renderFilters();
     renderProgress();
+    initNavCollapse();
   })
   .catch(err => {
     $("#lessons").innerHTML = "<p>Could not load the course data (artwork.json). If you opened this file directly from disk, serve the folder over HTTP instead — browsers block local JSON fetches.</p>";
