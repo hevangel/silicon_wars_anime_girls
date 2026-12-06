@@ -2306,7 +2306,12 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l08/mb-l08-g01/mb-l08-g01-v01.mp4",
+       "w": 1280,
+       "h": 1920,
+       "duration": 5.0,
+       "source": "pilots/encoded/mb-l08-g01-v01.mp4"
       },
       {
        "job": "mb-l08-g01-v02",
@@ -2348,7 +2353,12 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l08/mb-l08-g01/mb-l08-g01-v02.mp4",
+       "w": 1280,
+       "h": 1920,
+       "duration": 5.0,
+       "source": "pilots/encoded/mb-l08-g01-v02.mp4"
       },
       {
        "job": "mb-l08-g01-v03",
@@ -8699,7 +8709,16 @@
        "manifest_status": "pending",
        "status": "pending"
       }
-     ]
+     ],
+     "source": {
+      "label": "Wide source — 0–4 s",
+      "note": "The coherent wide two-shot the continuity edits cut from; control-faithful for its first four seconds.",
+      "clip": "clips/l28/mf-l28-g01/mf-l28-src-wide.mp4",
+      "w": 1280,
+      "h": 964,
+      "duration": 4.0,
+      "source": "pilots/encoded/mf-l28-src-wide.mp4"
+     }
     },
     {
      "id": "mf-l28-g02",
@@ -9061,7 +9080,16 @@
        "manifest_status": "pending",
        "status": "pending"
       }
-     ]
+     ],
+     "source": {
+      "label": "Neutral face — source",
+      "note": "The neutral face all six Kuleshov variants cut against; one face, used for every variant for consistency.",
+      "clip": "clips/l29/mf-l29-g01/mf-l29-g01-v00.mp4",
+      "w": 1280,
+      "h": 1280,
+      "duration": 6.0,
+      "source": "pilots/encoded/mf-l29-g01-v00.mp4"
+     }
     },
     {
      "id": "mf-l29-g02",
@@ -12297,8 +12325,8 @@
   "lessons": 40,
   "groups": 81,
   "jobs": 263,
-  "produced": 8,
-  "pending": 255,
+  "produced": 10,
+  "pending": 253,
   "controls": 10
  }
 }

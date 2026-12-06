@@ -77,6 +77,27 @@ def main():
         for g in lesson["groups"]:
             if not g["variants"]:
                 problems.append(f"{g['id']}: group has no variants")
+            if "source" in g:
+                rel = g["source"].get("clip")
+                if not rel:
+                    problems.append(f"{g['id']}: source clip has no path")
+                else:
+                    referenced.add(rel)
+                    path = os.path.join(PAGE, rel)
+                    if not os.path.exists(path):
+                        problems.append(f"{g['id']}: missing source clip file {rel}")
+                    elif os.path.getsize(path) == 0:
+                        problems.append(f"{g['id']}: source clip file is empty: {rel}")
+                    else:
+                        w, h, dur = probe(path)
+                        if w is not None:
+                            if (g["source"].get("w"), g["source"].get("h")) != (w, h):
+                                problems.append(f"{g['id']}: source recorded "
+                                    f"{g['source'].get('w')}x{g['source'].get('h')}, actual {w}x{h}")
+                            if g["source"].get("duration") is not None and dur is not None \
+                                    and abs(g["source"]["duration"] - dur) > 0.11:
+                                problems.append(f"{g['id']}: source recorded duration "
+                                    f"{g['source']['duration']}, actual {dur}")
             for v in g["variants"]:
                 jid = v["job"]
                 if jid in seen:

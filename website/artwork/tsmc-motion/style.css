@@ -29,6 +29,15 @@ a{color:var(--accent)}
   border:1px solid var(--line);border-radius:99px;padding:.2rem .65rem;background:#fff}
 .lesson-nav a:hover{border-color:var(--accent);color:var(--accent)}
 .lesson-nav a.done{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.lesson-nav a.current{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+/* Once the reader scrolls, the sticky lesson cloud collapses to just the
+   current lesson's pill; hovering the nav (or focusing it, or tapping the
+   pill on touch) expands the full cloud again. See initNavCollapse(). */
+header.topbar.nav-collapsed .lesson-nav{flex-wrap:nowrap;overflow:hidden}
+header.topbar.nav-collapsed .lesson-nav a{display:none}
+header.topbar.nav-collapsed .lesson-nav a.current{display:inline-block}
+header.topbar.nav-collapsed.nav-open .lesson-nav{flex-wrap:wrap;overflow:visible}
+header.topbar.nav-collapsed.nav-open .lesson-nav a{display:inline-block}
 
 /* hero */
 main{max-width:1180px;margin:0 auto;padding:0 1rem 3rem}

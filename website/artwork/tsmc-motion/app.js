@@ -33,6 +33,54 @@ function renderNav() {
   });
 }
 
+/* Scroll-aware lesson nav: past a small scroll threshold the sticky header
+   collapses the lesson cloud to the pill of the lesson currently in view.
+   Hovering or focusing the nav (or tapping the pill on touch screens)
+   expands the full cloud for navigation. (Sections here carry no
+   data-lesson-section attribute, so each link is paired with its section
+   and the current id is read from the link.) */
+function initNavCollapse() {
+  const header = document.querySelector("header.topbar");
+  const nav = $("#lessonNav");
+  const links = [...nav.querySelectorAll("a")];
+  if (!header || !links.length) return;
+  const pairs = links
+    .map(a => ({ a, sec: document.getElementById("lesson-" + a.dataset.lesson) }))
+    .filter(p => p.sec);
+  let currentId = links[0].dataset.lesson;
+
+  function setCurrent(id) {
+    currentId = id;
+    links.forEach(a => a.classList.toggle("current", a.dataset.lesson === id));
+  }
+  function onScroll() {
+    const y = window.scrollY || document.documentElement.scrollTop || 0;
+    header.classList.toggle("nav-collapsed", y > 160);
+    const line = y + header.offsetHeight + 24;
+    let id = links[0].dataset.lesson; // above the first lesson, it is the current one
+    for (const p of pairs) {
+      if (p.sec.offsetTop <= line) id = p.a.dataset.lesson;
+      else break;
+    }
+    if (id && id !== currentId) setCurrent(id);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  nav.addEventListener("mouseenter", () => header.classList.add("nav-open"));
+  nav.addEventListener("mouseleave", () => header.classList.remove("nav-open"));
+  nav.addEventListener("focusin", () => header.classList.add("nav-open"));
+  nav.addEventListener("focusout", () => header.classList.remove("nav-open"));
+  nav.addEventListener("click", e => {
+    if (header.classList.contains("nav-collapsed") && !header.classList.contains("nav-open")) {
+      e.preventDefault(); // first tap on the lone pill expands, does not jump
+      header.classList.add("nav-open");
+    } else {
+      header.classList.remove("nav-open");
+    }
+  });
+  setCurrent(currentId);
+  onScroll();
+}
+
 /* ---------- variant cards ---------- */
 function variantCard(group, variant) {
   const fig = document.createElement("figure");
@@ -79,6 +127,30 @@ function variantCard(group, variant) {
   return fig;
 }
 
+/* A group's source clip: the production input its variants are derived
+   from (e.g. the neutral Kuleshov face, the wide continuity two-shot).
+   It plays inline like a variant but opens no lightbox. */
+function sourceCard(group) {
+  const s = group.source;
+  const fig = document.createElement("figure");
+  fig.className = "clip-card source";
+  const wrap = document.createElement("div");
+  wrap.className = "clip-wrap";
+  const v = document.createElement("video");
+  v.src = s.clip;
+  v.muted = true;
+  v.loop = true;
+  v.playsInline = true;
+  v.preload = "metadata";
+  v.setAttribute("aria-label", `${group.title} — ${s.label}`);
+  wrap.appendChild(v);
+  fig.appendChild(wrap);
+  const cap = document.createElement("figcaption");
+  cap.innerHTML = `<span class="plate-label">${s.label}</span> — source · ${fmtDur(s.duration)} · ${s.note}`;
+  fig.appendChild(cap);
+  return fig;
+}
+
 function controlCard(group) {
   const ctl = controlById(group.control);
   const fig = document.createElement("figure");
@@ -121,6 +193,7 @@ function groupEl(lesson, group) {
   const stage = document.createElement("div");
   stage.className = "clip-grid";
   stage.appendChild(controlCard(group));
+  if (group.source) stage.appendChild(sourceCard(group));
   group.variants.forEach(v => stage.appendChild(variantCard(group, v)));
   el.appendChild(stage);
 
@@ -395,6 +468,7 @@ fetch("motion.json")
     renderNav();
     renderLessons();
     renderProgress();
+    initNavCollapse();
   })
   .catch(err => {
     $("#lessons").innerHTML = "<p>Could not load the course data (motion.json). If you opened this file directly from disk, serve the folder over HTTP instead — browsers block local JSON fetches.</p>";

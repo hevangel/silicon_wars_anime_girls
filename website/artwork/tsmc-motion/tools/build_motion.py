@@ -38,6 +38,19 @@ SRC = os.environ.get("TSMC_MOTION_DIR",
 
 VIDEO_EXTS = (".mp4", ".webm", ".mov")
 
+# Stage 2 pilot source clips: production inputs, not comparison variants, so
+# they have no manifest job and are published as their group's "source" card
+# instead of a variant. mf-l29-g01-v00 is the neutral face every Kuleshov
+# variant cuts against; mf-l28-src-wide is the wide two-shot the continuity
+# edits cut from (control-faithful for its first 4 s; the generated close
+# angle failed, so the closer angle is derived by cropping this source).
+GROUP_SOURCES = {
+    "mf-l29-g01-v00": ("mf-l29-g01", "Neutral face — source",
+                       "The neutral face all six Kuleshov variants cut against; one face, used for every variant for consistency."),
+    "mf-l28-src-wide": ("mf-l28-g01", "Wide source — 0–4 s",
+                        "The coherent wide two-shot the continuity edits cut from; control-faithful for its first four seconds."),
+}
+
 # Control titles from the study's CONTROLS.md (approved 2026-12-04).
 CONTROLS = [
     ("M00", "TSMC sitting in the café holding her cup", "Camera and subtle motion"),
@@ -148,10 +161,34 @@ def main():
                         entry.update({"status": "pending"})
                         n_pending += 1
                     variants_out.append(entry)
-                groups_out.append({
+                g_out = {
                     "id": g["id"], "title": g["title"], "concept": g["concept"],
                     "control": g["control"], "fixed": g["fixed"],
-                    "variants": variants_out})
+                    "variants": variants_out}
+                # group source clips (no manifest job): publish as the
+                # group's "source" card, same clip layout as variants.
+                for stem, (gid, label, note) in GROUP_SOURCES.items():
+                    if gid != g["id"]:
+                        continue
+                    src = None
+                    for ext in VIDEO_EXTS:
+                        cand = os.path.join(SRC, "pilots", "encoded", stem + ext)
+                        if os.path.exists(cand):
+                            src = cand
+                            break
+                    if src is None:
+                        errors.append(f"group source {stem} for {gid} not found")
+                        continue
+                    ext = os.path.splitext(src)[1]
+                    rel = f"clips/l{lesson['n']:02d}/{g['id']}/{stem}{ext}"
+                    dst = os.path.join(PAGE, rel)
+                    os.makedirs(os.path.dirname(dst), exist_ok=True)
+                    shutil.copy(src, dst)
+                    w, h, dur = probe(dst)
+                    g_out["source"] = {"label": label, "note": note, "clip": rel,
+                                       "w": w, "h": h, "duration": dur,
+                                       "source": os.path.relpath(src, SRC)}
+                groups_out.append(g_out)
             lessons_out.append({
                 "n": lesson["n"], "module": mod["id"], "module_title": mod["title"],
                 "title": lesson["title"], "groups": groups_out})
