@@ -2432,7 +2432,12 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l07/mb-l07-g02/mb-l07-g02-v02.mp4",
+       "w": 1280,
+       "h": 854,
+       "duration": 5.5,
+       "source": "clips/mb-l07-g02-v02.mp4"
       }
      ]
     }
@@ -2641,7 +2646,12 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l08/mb-l08-g02/mb-l08-g02-v01.mp4",
+       "w": 1280,
+       "h": 1920,
+       "duration": 6.5,
+       "source": "clips/mb-l08-g02-v01.mp4"
       },
       {
        "job": "mb-l08-g02-v02",
@@ -2683,7 +2693,12 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l08/mb-l08-g02/mb-l08-g02-v02.mp4",
+       "w": 1280,
+       "h": 1920,
+       "duration": 6.0,
+       "source": "clips/mb-l08-g02-v02.mp4"
       }
      ]
     }
@@ -2742,7 +2757,12 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l09/mb-l09-g01/mb-l09-g01-v01.mp4",
+       "w": 1280,
+       "h": 964,
+       "duration": 4.5,
+       "source": "clips/mb-l09-g01-v01.mp4"
       },
       {
        "job": "mb-l09-g01-v02",
@@ -12515,8 +12535,8 @@
   "lessons": 40,
   "groups": 81,
   "jobs": 263,
-  "produced": 48,
-  "pending": 215,
+  "produced": 52,
+  "pending": 211,
   "controls": 10
  }
 }
