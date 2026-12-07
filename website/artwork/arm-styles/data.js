@@ -4,9 +4,9 @@ window.STUDY = {
  "character": "Arm, the Pocket Architect · Silicon Wars",
  "generated_with": "Seedream",
  "coverage": {
-  "rendered": 75,
+  "rendered": 83,
   "total": 219,
-  "percent": 34.2
+  "percent": 37.9
  },
  "identity": "assets/arm-identity.jpg",
  "lessons": [
@@ -1061,7 +1061,10 @@ window.STUDY = {
        "id": "linocut-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/linocut-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1087,7 +1090,10 @@ window.STUDY = {
        "id": "copperplate-etching-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/copperplate-etching-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1113,7 +1119,10 @@ window.STUDY = {
        "id": "lithography-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/lithography-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1139,7 +1148,10 @@ window.STUDY = {
        "id": "screenprinting-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/screenprinting-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1165,7 +1177,10 @@ window.STUDY = {
        "id": "cyanotype-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/cyanotype-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1180,7 +1195,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 8,
+   "plates_done": 13,
    "plates_total": 13,
    "links": [
     {
@@ -1218,7 +1233,10 @@ window.STUDY = {
        "id": "pictorialist-photography-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/pictorialist-photography-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1244,7 +1262,10 @@ window.STUDY = {
        "id": "documentary-photography-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/documentary-photography-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1270,7 +1291,10 @@ window.STUDY = {
        "id": "photorealism-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/photorealism-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1285,7 +1309,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 0,
+   "plates_done": 3,
    "plates_total": 3,
    "links": [
     {

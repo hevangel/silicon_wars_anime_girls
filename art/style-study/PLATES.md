@@ -69,14 +69,14 @@
 - [x] `ukiyo-e-v02` — Ukiyo-e (2/4, re-keyed)
 - [x] `ukiyo-e-v03` — Ukiyo-e (3/4, re-framed)
 - [x] `ukiyo-e-v04` — Ukiyo-e (4/4, material-extreme)
-- [ ] `pictorialist-photography-v01` — Pictorialist photography (1/1, single study)
-- [ ] `photorealism-v01` — Photorealism (1/1, single study)
-- [ ] `linocut-v01` — Linocut (1/1, single study)
-- [ ] `copperplate-etching-v01` — Copperplate etching (1/1, single study)
-- [ ] `lithography-v01` — Lithography (1/1, single study)
-- [ ] `screenprinting-v01` — Screenprinting (1/1, single study)
-- [ ] `cyanotype-v01` — Cyanotype (1/1, single study)
-- [ ] `documentary-photography-v01` — Documentary photography (1/1, single study)
+- [x] `pictorialist-photography-v01` — Pictorialist photography (1/1, single study)
+- [x] `photorealism-v01` — Photorealism (1/1, single study)
+- [x] `linocut-v01` — Linocut (1/1, single study)
+- [x] `copperplate-etching-v01` — Copperplate etching (1/1, single study)
+- [x] `lithography-v01` — Lithography (1/1, single study)
+- [x] `screenprinting-v01` — Screenprinting (1/1, single study)
+- [x] `cyanotype-v01` — Cyanotype (1/1, single study)
+- [x] `documentary-photography-v01` — Documentary photography (1/1, single study)
 
 ## Stories on walls and pages
 
