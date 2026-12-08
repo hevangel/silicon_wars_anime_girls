@@ -40,6 +40,14 @@
       "altLabel": "character sheet"
     },
     {
+      "id": "loose_ink_fashion_sheet",
+      "navLabel": "All Loose Ink Fashion sheets",
+      "archiveTitle": "Loose Ink Fashion Sheets",
+      "profileHeading": "Loose Ink Fashion reference sheet",
+      "altLabel": "Loose Ink Fashion reference sheet",
+      "optional": true
+    },
+    {
       "id": "expressions",
       "navLabel": "All expression sheets",
       "archiveTitle": "Expression Sheets",

@@ -1,0 +1,23 @@
+{
+  "provider": "Gemini Web via AAO web image gemini",
+  "model": "Gemini Images default (version unavailable)",
+  "seed": null,
+  "style": "loose_ink_fashion",
+  "style_template": {
+    "path": "prompts/templates/loose_ink_fashion.txt",
+    "sha256": "577df3db552d707abc74e33b4089a2f9905de3dfccd1e091990317a9f380981e"
+  },
+  "identity_reference": {
+    "path": "characters/marvell/character_sheet.png",
+    "sha256": "38f174664f667e5ad57fc598e4859650d0d7254199e61ba4c4c8515504cf1ffb",
+    "continuity": "characters/marvell/continuity.yaml"
+  },
+  "prompt": "Repaint only the rendering of the attached Marvell character model sheet in Japanese editorial fashion illustration. Preserve her actual age, build, anatomy, exact face, hairstyle, costume, boots, props and posture in each view. Keep the original heading, four full-length views, three expression portraits, palette swatches and their original placement and labels. Render in gestural variable thin black ink, translucent irregular watercolor washes with the original signature colors, white-paper gaps and a spare plain backdrop, visibly lighter and looser than the source. Match the source landscape aspect ratio. Draw only the seven existing views and the original lettering.",
+  "aspect_setting": "Gemini default (prompt requests layout and proportions of the source)",
+  "output": {
+    "file": "loose_ink_fashion_sheet.jpg",
+    "width": 2528,
+    "height": 1696,
+    "sha256": "eb9a8de26e554fe76b1c986dc5dbc936a434d149be430cbd93c37cc95ef1df80"
+  }
+}

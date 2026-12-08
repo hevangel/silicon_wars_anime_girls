@@ -102,22 +102,31 @@ function variantCard(group, variant) {
   }
   const wrap = document.createElement("div");
   wrap.className = "clip-wrap";
-  const v = document.createElement("video");
-  v.src = variant.clip;
-  v.muted = true;
-  v.loop = true;
-  v.playsInline = true;
-  v.preload = "metadata";
-  v.setAttribute("aria-label", `${group.title} — ${variant.label}`);
-  wrap.appendChild(v);
+  const isStill = variant.kind === "still";
+  if (isStill) {
+    const im = document.createElement("img");
+    im.src = variant.clip;
+    im.loading = "lazy";
+    im.alt = `${group.title} — ${variant.label}`;
+    wrap.appendChild(im);
+  } else {
+    const v = document.createElement("video");
+    v.src = variant.clip;
+    v.muted = true;
+    v.loop = true;
+    v.playsInline = true;
+    v.preload = "metadata";
+    v.setAttribute("aria-label", `${group.title} — ${variant.label}`);
+    wrap.appendChild(v);
+  }
   const badge = document.createElement("span");
   badge.className = "play-badge";
-  badge.textContent = "▶ Compare";
+  badge.textContent = isStill ? "Still" : "▶ Compare";
   wrap.appendChild(badge);
   wrap.addEventListener("click", () => openLightbox(group, variant.job));
   fig.appendChild(wrap);
   const cap = document.createElement("figcaption");
-  cap.innerHTML = `<span class="plate-label">${variant.label}</span> — ${fmtDur(variant.duration)} · ${variant.mode} `;
+  cap.innerHTML = `<span class="plate-label">${variant.label}</span> — ${isStill ? "still" : fmtDur(variant.duration)} · ${variant.mode} `;
   const btn = document.createElement("button");
   btn.className = "insp-btn";
   btn.textContent = "Inspect";
@@ -271,7 +280,12 @@ function openLightbox(group, focusJob) {
   group.variants.forEach(variant => {
     const cell = document.createElement("div");
     cell.className = "lb-cell";
-    if (variant.status === "produced") {
+    if (variant.status === "produced" && variant.kind === "still") {
+      const im = document.createElement("img");
+      im.src = variant.clip;
+      im.alt = variant.label;
+      cell.appendChild(im);
+    } else if (variant.status === "produced") {
       const v = document.createElement("video");
       v.src = variant.clip;
       v.muted = true;

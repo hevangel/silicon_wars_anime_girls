@@ -37,6 +37,7 @@ SRC = os.environ.get("TSMC_MOTION_DIR",
                      os.path.expanduser("~/workspace/tsmc_motion_study"))
 
 VIDEO_EXTS = (".mp4", ".webm", ".mov")
+IMAGE_EXTS = (".png", ".jpg", ".jpeg", ".webp")
 
 # Stage 2 pilot source clips: production inputs, not comparison variants, so
 # they have no manifest job and are published as their group's "source" card
@@ -76,6 +77,12 @@ def find_clip(job_id):
     ]
     for base in patterns:
         for ext in VIDEO_EXTS:
+            hits = sorted(glob.glob(base + ext))
+            if hits:
+                return hits[0]
+    # still-mode jobs produce an image, not a clip
+    for base in patterns:
+        for ext in IMAGE_EXTS:
             hits = sorted(glob.glob(base + ext))
             if hits:
                 return hits[0]
@@ -154,6 +161,7 @@ def main():
                         shutil.copy(clip_src, dst)
                         w, h, dur = probe(dst)
                         entry.update({"status": "produced", "clip": rel,
+                                      "kind": "still" if ext in IMAGE_EXTS else "video",
                                       "w": w, "h": h, "duration": dur,
                                       "source": os.path.relpath(clip_src, SRC)})
                         n_produced += 1

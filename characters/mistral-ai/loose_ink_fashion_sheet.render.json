@@ -1,0 +1,23 @@
+{
+  "provider": "Gemini Web via AAO web image gemini",
+  "model": "Gemini Images default (version unavailable)",
+  "seed": null,
+  "style": "loose_ink_fashion",
+  "style_template": {
+    "path": "prompts/templates/loose_ink_fashion.txt",
+    "sha256": "577df3db552d707abc74e33b4089a2f9905de3dfccd1e091990317a9f380981e"
+  },
+  "identity_reference": {
+    "path": "characters/mistral-ai/character_sheet.png",
+    "sha256": "beb32f3ed4137038b529cb8ee7a725f0ddeba6026e792147577a70ae9112e310",
+    "continuity": "characters/mistral-ai/continuity.yaml"
+  },
+  "prompt": "Redraw the attached main Silicon Wars character model sheet in the Loose Ink Fashion style. It depicts Mistral AI, The Tiny Titan of Europe. Preserve the exact character from the attached sheet. Canonical identity: Elementary-school girl about 9-10 with light chestnut-brown wavy hair in low twin pigtails with tricolor ribbons, a tilted navy beret with a pixel M pin, warm amber eyes and freckles, and a periwinkle French-blue school blouse smock with a white Peter Pan collar over a Breton striped shirt. Match the reference sheet’s aspect ratio, margins, view count and order, full-body poses, expression portraits, palette, costume construction, silhouette, face, age and build in every view. Preserve the source headings and labels verbatim and make them clear and legible. Keep the complete sheet in frame on clean white paper, with no scenery, extra props, new costume or additional characters. Rendering direction: Japanese editorial fashion illustration; loose gestural black ink linework, thin variable pen strokes, overlapping and incomplete contours, delicate minimalist anime faces, elegant fashion proportions appropriate to canonical age and physique, expressive folds, irregular watercolor-like color blocking, selective coloring with small gaps and occasional color outside outlines, unpainted white paper, muted neutrals and signature accent colors, minimal shading, ample negative space, sparse abstract shapes or suggestive café/urban scenery, intentionally unfinished sketchbook appearance. Avoid these rendering treatments: Photorealism, 3D rendering, polished cel shading, thick uniform outlines, clean vector art, heavy gradients, excess detail, glossy digital painting, fully rendered background, perfectly filled color regions, rigid symmetrical poses. Maintain the sheet grid and neutral turnaround poses even when the ink treatment is gestural. Match the actual costume and signature colors of the source, using paper gaps and washes to lighten the image.",
+  "aspect_setting": "Gemini default (prompt requests layout and proportions of the source)",
+  "output": {
+    "file": "loose_ink_fashion_sheet.jpg",
+    "width": 2528,
+    "height": 1696,
+    "sha256": "e9f2c7c56355223997ea178a0bc0884e3764e2c29f08c0b39df2c43506025d28"
+  }
+}
