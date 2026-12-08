@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0">
+  <meta name="description" content="A counter-example field guide to AI image generation quality control: 169 Grok Imagine plates across Intel, TSMC, and Microsoft ranked by prompt fidelity with hoverable defect highlights.">
+  <title>Grok QC Field Guide: AI Style Failure Museum — Silicon Wars</title>
+  <link rel="icon" href="../../comics/chip.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="grok-qc.css">
+</head>
+<body class="grok-qc">
+  <a class="skip-link" href="#main">Skip to QC catalog</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="brand" href="../../../">
+        <img src="../../comics/chip.svg" width="24" height="24" alt="">
+        <span>Silicon Wars</span>
+      </a>
+      <nav class="site-bar__nav" aria-label="Breadcrumb">
+        <a href="../">← Artwork</a>
+        <button type="button" id="themeToggle" class="pill-btn" aria-pressed="false">Dark lab</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">AI Quality Control · Counter-Example Field Guide · 169 Grok Imagine Plates</p>
+        <h1 id="hero-title">Grok Imagine <span>Failure Museum &amp; QC Guide.</span></h1>
+        <p class="hero__lead">
+          We ran <strong>Grok Imagine</strong> across three locked Silicon Wars characters — <strong>Intel</strong> (105 art styles), <strong>TSMC</strong> (48 style variants), and <strong>Microsoft</strong> (16 painting styles) — to test whether it could serve as a reliable style-transfer reference. It couldn't. Instead, these <strong>169 plates</strong> make an ideal <strong>quality-control counter-example handbook</strong> showing exactly what breaks in AI image generation and what to inspect before accepting a render.
+        </p>
+
+        <div class="qc-stats" id="qcStats" aria-label="Audit summary statistics"></div>
+
+        <div class="howto-box">
+          <strong>How to use this QC guide:</strong> Plates are sorted from <strong>highest prompt fidelity at the top</strong> down to the worst failures at the bottom. Hover the red <strong>Highlight Defects</strong> button on any card (or click it to lock) to paint red diagnostic boxes directly over the failed areas of the image.
+        </div>
+      </div>
+
+      <aside class="hero__anchors" aria-label="Canonical character and pose references">
+        <figure class="anchor-card">
+          <img src="images/refs/intel-sheet.webp" width="1000" height="667" alt="Intel canonical turnaround sheet">
+          <figcaption><strong>Intel (105 plates)</strong> — Sapphire crown, light-blue hair, royal-blue coat, dark boots.</figcaption>
+        </figure>
+        <figure class="anchor-card">
+          <img src="images/refs/intel-pose.webp" width="800" height="1200" alt="Intel café pose reference">
+          <figcaption><strong>Intel Pose Ref</strong> — Sunlit autumn café laugh (source of beige-pants bleed!).</figcaption>
+        </figure>
+        <figure class="anchor-card">
+          <img src="images/refs/tsmc-sheet.webp" width="1000" height="667" alt="TSMC canonical turnaround sheet">
+          <figcaption><strong>TSMC (48 plates)</strong> — Ash-silver bob, round glasses, cleanroom pencil skirt.</figcaption>
+        </figure>
+        <figure class="anchor-card">
+          <img src="images/refs/microsoft-sheet.webp" width="1000" height="667" alt="Microsoft canonical turnaround sheet">
+          <figcaption><strong>Microsoft (16 plates)</strong> — ~30yo, ash-blonde bun, charcoal dress, Windows mug.</figcaption>
+        </figure>
+      </aside>
+    </section>
+
+    <section class="taxonomy" aria-labelledby="taxonomy-heading">
+      <div class="taxonomy__head">
+        <div>
+          <p class="eyebrow">Quality Control Checklist · 8 Failure Modes</p>
+          <h2 id="taxonomy-heading">What to Check Before Accepting Any AI Generation</h2>
+        </div>
+        <button type="button" id="clearCategoryBtn" class="pill-btn" hidden>Show all failure types</button>
+      </div>
+      <div class="taxonomy-grid" id="taxonomyGrid"></div>
+    </section>
+
+    <section class="controls" aria-label="Filter and sort QC plates">
+      <div class="controls__row">
+        <label class="search-box" for="searchInput">
+          <span class="sr-only">Search styles, defects, or characters</span>
+          <input id="searchInput" type="search" placeholder="Search styles or defects (e.g. beige pants, age drift, poster text, vase, 8-bit)…">
+        </label>
+
+        <div class="filter-group" role="group" aria-label="Filter by character">
+          <button type="button" class="filter-btn is-active" data-char="all">All (169)</button>
+          <button type="button" class="filter-btn" data-char="intel">Intel (105)</button>
+          <button type="button" class="filter-btn" data-char="tsmc">TSMC (48)</button>
+          <button type="button" class="filter-btn" data-char="microsoft">Microsoft (16)</button>
+        </div>
+      </div>
+
+      <div class="controls__row controls__row--secondary">
+        <div class="filter-group" role="group" aria-label="Filter by match score tier">
+          <button type="button" class="tier-btn is-active" data-tier="all">All Scores</button>
+          <button type="button" class="tier-btn tier-btn--high" data-tier="high">High Match (75–100%)</button>
+          <button type="button" class="tier-btn tier-btn--mid" data-tier="mid">Flawed (45–74%)</button>
+          <button type="button" class="tier-btn tier-btn--low" data-tier="low">Failure (0–44%)</button>
+        </div>
+
+        <div class="controls__right">
+          <label class="sort-label" for="sortSelect">
+            Sort:
+            <select id="sortSelect">
+              <option value="score-desc" selected>Success Rate: High → Low</option>
+              <option value="score-asc">Worst Failures First</option>
+              <option value="defects-desc">Most Defect Categories</option>
+              <option value="char">Character → Score</option>
+            </select>
+          </label>
+          <button type="button" id="openCompareBtn" class="compare-launch" disabled>
+            Compare (<span id="compareCount">0</span>/2)
+          </button>
+        </div>
+      </div>
+
+      <p class="status-line" id="statusLine" aria-live="polite"></p>
+    </section>
+
+    <section id="catalogRoot" class="plate-grid" aria-label="Audited Grok Imagine plates"></section>
+  </main>
+
+  <dialog id="studyDialog" class="modal study-modal" aria-labelledby="studyTitle">
+    <div class="modal__shell">
+      <header class="modal__head">
+        <div>
+          <p class="modal__kicker" id="studyKicker"></p>
+          <h2 id="studyTitle"></h2>
+        </div>
+        <div class="modal__nav">
+          <button type="button" id="prevPlateBtn" class="icon-btn" title="Previous plate (←)">← Prev</button>
+          <button type="button" id="nextPlateBtn" class="icon-btn" title="Next plate (→)">Next →</button>
+          <button type="button" id="closeStudyBtn" class="icon-btn icon-btn--close" aria-label="Close inspection dialog">✕</button>
+        </div>
+      </header>
+      <div class="study-modal__body">
+        <div class="study-modal__stage">
+          <div class="stage-frame" id="studyStageFrame">
+            <img id="studyImg" src="" alt="">
+            <div class="defect-overlay" id="studyOverlay" aria-hidden="true"></div>
+          </div>
+          <div class="stage-toolbar">
+            <button type="button" id="studyHighlightBtn" class="defect-btn">
+              <span class="defect-dot" aria-hidden="true"></span>
+              Hover to Highlight Defects (click to lock)
+            </button>
+            <span class="score-pill" id="studyScorePill"></span>
+          </div>
+        </div>
+        <div class="study-modal__lesson">
+          <section class="lesson-block">
+            <h3>Intended Style &amp; Target Goal</h3>
+            <p id="studyDesc"></p>
+          </section>
+          <section class="lesson-block lesson-block--wrong">
+            <h3>What Went Wrong in This Generation</h3>
+            <p id="studyWrong"></p>
+            <ul class="defect-list" id="studyBoxList"></ul>
+          </section>
+          <section class="lesson-block lesson-block--tip">
+            <h3>QC Takeaway for Your Own Prompts</h3>
+            <p id="studyTip"></p>
+          </section>
+          <div class="lesson-tags" id="studyCats"></div>
+          <div class="lesson-actions">
+            <button type="button" id="studyCompareBtn" class="pill-btn">Pin to Compare</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="compareDialog" class="modal compare-modal" aria-labelledby="compareHeading">
+    <div class="modal__shell">
+      <header class="modal__head">
+        <div>
+          <p class="modal__kicker">Side-by-Side QC Comparison</p>
+          <h2 id="compareHeading">Compare Fidelity &amp; Failure Modes</h2>
+        </div>
+        <div class="modal__nav">
+          <button type="button" id="clearCompareBtn" class="icon-btn">Clear</button>
+          <button type="button" id="closeCompareBtn" class="icon-btn icon-btn--close" aria-label="Close comparison dialog">✕</button>
+        </div>
+      </header>
+      <div id="compareGrid" class="compare-grid"></div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>Grok Imagine Failure Museum &amp; AI Art QC Guide · 169 plates audited across Intel, TSMC &amp; Microsoft · Fictional fan art unaffiliated with the companies depicted · Silicon Wars</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

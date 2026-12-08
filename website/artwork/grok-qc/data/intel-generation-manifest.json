@@ -1,0 +1,1466 @@
+{
+  "anime-cel-shading": {
+    "id": "anime-cel-shading",
+    "name": "Anime Cel Shading",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "conversation_url": "https://grok.com/imagine/post/b06cde90-ec05-4d35-98fa-e83d07a98415",
+    "timestamp": "2026-12-03T08:17:12.312547+00:00"
+  },
+  "manga-ink-and-screentone": {
+    "id": "manga-ink-and-screentone",
+    "name": "Manga Ink & Screentone",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Manga Ink & Screentone (20th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Manga Ink & Screentone: Pure black ink lines paired with adhesive dot-pattern sheets instead of gray paint. Traditional black-and-white manga cannot print smooth gray washes cheaply, so artists create mid-tones with dot grids called screentones and hand-drawn hatching. Thick, expressive nib lines separate foreground figures from delicate backgrounds. Visual hallmarks: black and white, halftone, hatching, manga. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Manga Ink & Screentone.",
+    "conversation_url": "https://grok.com/imagine/post/9691a6c7-40ba-405e-a241-6ff63bb3eecf",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\manga-ink-and-screentone\\create-a-full-manga-ink-screentone-20th--image-2efb0bf338-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:17:53.178699+00:00"
+  },
+  "colored-pencil": {
+    "id": "colored-pencil",
+    "name": "Colored Pencil",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Colored Pencil (20th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Colored Pencil: Dry, waxy pigment built slowly through directional strokes that let paper grain breathe. Unlike liquid paint, colored pencils deposit translucent wax or oil pigment onto textured paper. Artists build rich darks by layering complementary colors—such as plum over crimson—and burnishing highlights until the paper tooth turns glossy. Visual hallmarks: wax pencil, layering, paper tooth, hatching. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Colored Pencil.",
+    "conversation_url": "https://grok.com/imagine/post/0bce72f2-c380-4789-bc8e-b57c4e34afd4",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\colored-pencil\\create-a-full-colored-pencil-20th-centur-image-443f06db25-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:18:31.272478+00:00"
+  },
+  "charcoal-drawing": {
+    "id": "charcoal-drawing",
+    "name": "Charcoal Drawing",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Charcoal Drawing (Classical–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Charcoal Drawing: Burned willow twigs and compressed carbon rubbed into velvety blacks and smoky grays. Charcoal rewards thinking in big light-and-shadow masses rather than tiny lines. Vine charcoal sketches lightly and lifts easily with a kneaded eraser, while compressed charcoal lays down rich matte blacks you can smudge with a finger or paper stump. Visual hallmarks: vine charcoal, smudge, monochrome, value. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Charcoal Drawing.",
+    "conversation_url": "https://grok.com/imagine/post/8b5fc6d1-76a4-4728-b6ba-82ba5cc4d873",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\charcoal-drawing\\create-a-full-charcoal-drawing-classical-image-9591c8288e-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:19:09.981191+00:00"
+  },
+  "woodblock-inspired-print": {
+    "id": "woodblock-inspired-print",
+    "name": "Woodblock Print",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Woodblock Print (Traditional Relief Print) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Woodblock Print: Carved wooden blocks stamped one color at a time inside a swelling black keyblock outline. In woodblock printing, every color needs its own carved plank of wood. An artist inks the raised keyblock for the black outline first, then stamps flat water-based color blocks inside, leaving natural woodgrain texture and slight ink bleed at the edges. Visual hallmarks: relief print, keyblock, woodgrain, flat color. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Woodblock Print.",
+    "conversation_url": "https://grok.com/imagine/post/c3961aa2-4a6a-4969-bf2a-de0cdd224b34",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\woodblock-inspired-print\\create-a-full-woodblock-print-traditiona-image-b2ce6c1f15-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:19:47.584135+00:00"
+  },
+  "graphite-drawing": {
+    "id": "graphite-drawing",
+    "name": "Graphite Drawing",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Graphite Drawing (18th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Graphite Drawing: Silvery-gray pencil shading ranging from razor-sharp hard 2H lines to soft 6B shadows. Graphite pencils mix clay and carbon: hard leads (2H, HB) keep crisp edges for glasses and architectural moldings, while soft leads (4B, 6B) lay down dark, slightly metallic sheen. Smooth Bristol paper preserves delicate tonal transitions without distracting grain. Visual hallmarks: pencil, tonal, bristol, monochrome. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Graphite Drawing.",
+    "conversation_url": "https://grok.com/imagine/post/c66d6f46-c02c-4d39-870d-f0f19de6e7aa",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\graphite-drawing\\create-a-full-graphite-drawing-18th-cent-image-029337065d-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:20:25.529303+00:00"
+  },
+  "pen-and-ink-illustration": {
+    "id": "pen-and-ink-illustration",
+    "name": "Pen & Ink Illustration",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Pen & Ink Illustration (19th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Pen & Ink Illustration: Pure black ink lines whose spacing and crosshatching create every shade of light and dark. A flexible metal nib widens when you press down and narrows when you lift. Because ink is either 100% black or 0% white, illustrators fake mid-tones by spacing parallel hatches closer together, crossing them at angles, or dotting with stippling. Visual hallmarks: dip pen, crosshatching, stipple, ink. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Pen & Ink Illustration.",
+    "conversation_url": "https://grok.com/imagine/post/a2c07f5a-a67a-4f2f-82d8-973a15b676e6",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\pen-and-ink-illustration\\create-a-full-pen-ink-illustration-19th--image-5456801ab8-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:21:04.603449+00:00"
+  },
+  "ink-wash": {
+    "id": "ink-wash",
+    "name": "Ink Wash (Sumi Wash)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Ink Wash (Sumi Wash) (East Asian & Studio Classic) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Ink Wash (Sumi Wash): A single black ink diluted with water into misty grays, pooled edges, and dry-brush accents. Ink wash turns one ink stick into an entire orchestra of grays simply by adding water. Artists balance wet blooms that bleed across damp paper against fast dry-brush strokes and generous unpainted white space that lets the scene breathe. Visual hallmarks: sumi ink, wet wash, dry brush, negative space. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Ink Wash (Sumi Wash).",
+    "conversation_url": "https://grok.com/imagine/post/c7869075-ae96-4b1a-8e90-4fe8c0ae667c",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\ink-wash\\create-a-full-ink-wash-sumi-wash-east-as-image-2a19ad3389-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:21:43.247447+00:00"
+  },
+  "linocut": {
+    "id": "linocut",
+    "name": "Linocut",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Linocut (Early 20th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Linocut: Bold, graphic shapes carved out of soft linoleum where every white mark is a gouge cut. Linoleum has no woodgrain, so carving gouges glide smoothly in sweeping curves. Whatever you carve away stays white paper; whatever remains catches thick roller ink and stamps down in punchy, unmistakable high-contrast shapes. Visual hallmarks: relief print, gouge, bold contrast, stamp. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Linocut.",
+    "conversation_url": "https://grok.com/imagine/post/890691d6-becd-45e1-adfa-8412835adc62",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\linocut\\create-a-full-linocut-early-20th-century-image-fc63e2b3c9-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:22:23.043737+00:00"
+  },
+  "copperplate-etching": {
+    "id": "copperplate-etching",
+    "name": "Copperplate Etching",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Copperplate Etching (Renaissance–19th Century) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Copperplate Etching: Hair-thin lines etched by acid into copper, printed onto warm paper with an embossed plate border. Instead of stamping raised lines, etching prints ink trapped inside recessed grooves bitten by acid into a metal plate. A heavy roller press forces damp cotton paper into those tiny grooves, leaving dense web-like hatching and a sunken border called a plate mark. Visual hallmarks: intaglio, acid bitten, plate mark, fine line. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Copperplate Etching.",
+    "conversation_url": "https://grok.com/imagine/post/e829119d-d0fd-4d4f-9dea-e33f3f0ee017",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\copperplate-etching\\create-a-full-copperplate-etching-renais-image-6c79dd9ef5-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:23:02.729868+00:00"
+  },
+  "lithography": {
+    "id": "lithography",
+    "name": "Stone Lithography",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Stone Lithography (1796–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Stone Lithography: Granular crayon-like tones printed from flat limestone using oil-and-water repulsion. Invented around 1796, lithography lets an artist draw directly on smooth limestone with a greasy wax crayon or liquid ink (tusche). Water wets the bare stone and repels greasy ink everywhere except the drawing, preserving delicate grainy crayon textures. Visual hallmarks: grease crayon, stone grain, charcoal gray, printmaking. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Stone Lithography.",
+    "conversation_url": "https://grok.com/imagine/post/91641a9f-4442-4ffa-8812-216464bb70c8",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\lithography\\create-a-full-stone-lithography-1796-pre-image-d6b95cd9fa-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:23:41.460561+00:00"
+  },
+  "screenprinting": {
+    "id": "screenprinting",
+    "name": "Screenprinting (Silkscreen)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Screenprinting (Silkscreen) (20th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Screenprinting (Silkscreen): Opaque spot-color ink pushed through mesh stencils in crisp, slightly offset layers. A squeegee drags thick ink across a fine mesh screen masked by stencils—one stencil per flat color. Because opaque inks sit right on top of one another, screenprints shine with punchy limited palettes and tiny misregistration gaps where layers meet. Visual hallmarks: stencil, spot color, flat ink, poster. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Screenprinting (Silkscreen).",
+    "conversation_url": "https://grok.com/imagine/post/c6931395-4331-4cb4-b868-43e07450c28d",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\screenprinting\\create-a-full-screenprinting-silkscreen--image-0fb55d6375-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:24:22.262977+00:00"
+  },
+  "cyanotype": {
+    "id": "cyanotype",
+    "name": "Cyanotype",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Cyanotype (1842–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Cyanotype: Sunlight-exposed iron-salt prints glowing in deep Prussian blue and crisp paper white. One of the earliest photographic processes (1842), cyanotype coats textured watercolor paper with light-sensitive iron salts. Exposing it to UV sunlight turns the chemicals deep Prussian blue while shadowed areas wash clean white—leaving hand-brushed emulsion borders. Visual hallmarks: prussian blue, sun print, monochrome, handmade. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Cyanotype.",
+    "conversation_url": "https://grok.com/imagine/post/d351517f-64e7-4259-b486-a2c425c5483b",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\cyanotype\\create-a-full-cyanotype-1842-present-art-image-9395ed94fe-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:24:59.067836+00:00"
+  },
+  "watercolor": {
+    "id": "watercolor",
+    "name": "Watercolor",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Watercolor (18th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Watercolor: Transparent pigment suspended in water so the white paper itself acts as your brightest light. Watercolor has no white paint—highlights come from leaving the paper bare. Artists layer transparent washes light-to-dark, letting wet puddles bloom softly into each other while crisp dry brushstrokes add detail once the sheet dries. Visual hallmarks: transparent, wet-on-wet, paper white, wash. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Watercolor.",
+    "conversation_url": "https://grok.com/imagine/post/26efb76d-c65c-4979-a274-42e58efb41d4",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\watercolor\\create-a-full-watercolor-18th-century-pr-image-fa557c168c-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:25:39.211627+00:00"
+  },
+  "oil-painting": {
+    "id": "oil-painting",
+    "name": "Oil Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Oil Painting (15th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Oil Painting: Slow-drying buttery pigment capable of deep velvety shadows and thick sculpted brushwork. Pigment ground in linseed oil stays wet for days, allowing seamless blending alongside thick impasto ridges loaded on a bristle brush or palette knife. Oil excels at glowing glazes in dark shadows while keeping highlights chunky and opaque. Visual hallmarks: impasto, linseed oil, rich darks, brushwork. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Oil Painting.",
+    "conversation_url": "https://grok.com/imagine/post/ffd1bfdb-70ee-4f3f-bc61-4dfeab0ab4f9",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\oil-painting\\create-a-full-oil-painting-15th-century--image-4b55b27e16-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:26:18.928547+00:00"
+  },
+  "gouache": {
+    "id": "gouache",
+    "name": "Gouache",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Gouache (19th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Gouache: Opaque watercolor that dries to a velvety, glare-free matte finish where light can cover dark. Gouache shares watercolor's water-soluble binder but packs in much more chalky pigment. Because it dries completely opaque and matte, illustrators can paint bright highlights right over dark jackets and carve crisp poster-like shapes. Visual hallmarks: opaque, matte, flat wash, illustrative. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Gouache.",
+    "conversation_url": "https://grok.com/imagine/post/ce660caf-1c89-49d6-8c0e-2698f40319ae",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\gouache\\create-a-full-gouache-19th-century-prese-image-7fab299750-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:26:59.343806+00:00"
+  },
+  "soft-pastel": {
+    "id": "soft-pastel",
+    "name": "Soft Pastel",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Soft Pastel (18th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Soft Pastel: Pure sticks of dry pigment rubbed directly onto toothed paper for luminous, powdery softness. Soft pastels are almost pure dry pigment held together with a pinch of binder—no brush or water needed. Artists layer broad chalk strokes onto rough textured paper, blending soft atmospheric edges with fingers while saving sharp edges for key contours. Visual hallmarks: dry chalk, pastel paper, atmospheric, scumbling. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Soft Pastel.",
+    "conversation_url": "https://grok.com/imagine/post/befc6801-35ce-46a2-93db-7e20fd664d4f",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\soft-pastel\\create-a-full-soft-pastel-18th-century-p-image-76907a0302-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:27:39.668255+00:00"
+  },
+  "paper-collage": {
+    "id": "paper-collage",
+    "name": "Paper Collage",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Paper Collage (1912–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Paper Collage: Images assembled from physical cut and torn colored papers whose shadows give crisp relief. Instead of drawing contours with ink, collage builds every coat fold, leaf, and building from cut cardstock, painted tissue, or patterned scraps. The crisp scissor edge and thin drop shadow between stacked paper layers create instant tactile depth. Visual hallmarks: cut paper, torn edge, layered, tactile. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Paper Collage.",
+    "conversation_url": "https://grok.com/imagine/post/16bfb838-9ed5-40dc-a07c-4333deaacd11",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\paper-collage\\create-a-full-paper-collage-1912-present-image-42d4b78eb5-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:28:19.149618+00:00"
+  },
+  "digital-painting": {
+    "id": "digital-painting",
+    "name": "Digital Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Digital Painting (1990s–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Digital Painting: Pressure-sensitive stylus brushwork blending painterly edges with luminous atmospheric light. Digital painting borrows the best tricks of oil and airbrush inside layered software. Artists block in values with textured brushes, use soft-light or screen layers for glowing café-terrace warmth, and refine edges selectively so the focal face stays sharp. Visual hallmarks: stylus, soft edge, glow, concept art. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Digital Painting.",
+    "conversation_url": "https://grok.com/imagine/post/c22ccbb1-6ab7-46b1-b168-c78afe337c0b",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\digital-painting\\create-a-full-digital-painting-1990s-pre-image-b29ee6970e-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:28:56.718176+00:00"
+  },
+  "acrylic-painting": {
+    "id": "acrylic-painting",
+    "name": "Acrylic Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Acrylic Painting (1950s–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Acrylic Painting: Fast-drying plastic polymer paint with crisp edges, vivid color, and a flat modern satin finish. Because acrylic dries in minutes, artists layer bold opaque strokes right over one another without muddying colors. Edges stay sharper and brighter than slow-blended oils, making acrylic a favorite for vibrant contemporary illustration. Visual hallmarks: polymer, fast drying, opaque, bold color. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Acrylic Painting.",
+    "conversation_url": "https://grok.com/imagine/post/ea070335-93bb-4ebc-b80c-9bf6f6b317b6",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\acrylic-painting\\create-a-full-acrylic-painting-1950s-pre-image-09809eb167-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:29:35.440217+00:00"
+  },
+  "egg-tempera": {
+    "id": "egg-tempera",
+    "name": "Egg Tempera",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Egg Tempera (Medieval–Early Renaissance) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Egg Tempera: Pigment bound in egg yolk, layered in tiny hatched strokes over bright white gesso. Before oil painting took over, panel painters mixed dry pigments with egg yolk and water. Because tempera dries instantly and cannot be blended wet, artists build smooth shadows from thousands of tiny parallel hatched brushstrokes over glowing white gesso. Visual hallmarks: egg yolk, hatching, gesso panel, luminous. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Egg Tempera.",
+    "conversation_url": "https://grok.com/imagine/post/e0b5e7f9-3cd3-4778-a0d5-f79424c767f1",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\egg-tempera\\create-a-full-egg-tempera-medieval-early-image-9648965633-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:30:12.635141+00:00"
+  },
+  "buon-fresco": {
+    "id": "buon-fresco",
+    "name": "Buon Fresco",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Buon Fresco (Ancient–Renaissance) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Buon Fresco: Mineral pigments painted directly into wet lime plaster so the picture fuses into the wall. In true fresco ('buon fresco'), water-ground pigments soak into freshly laid damp plaster; as the lime dries, a chemical reaction locks the color permanently into stone. Artists must paint swiftly in daily sections ('giornate') using matte, chalky mineral hues. Visual hallmarks: wet plaster, mural, matte chalk, mineral. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Buon Fresco.",
+    "conversation_url": "https://grok.com/imagine/post/40a872a2-cd33-4309-a36c-5e77d8887b55",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\buon-fresco\\create-a-full-buon-fresco-ancient-renais-image-bd580c41c4-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:30:48.766829+00:00"
+  },
+  "pointillism": {
+    "id": "pointillism",
+    "name": "Pointillism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Pointillism (1880s Neo-Impressionism) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Pointillism: Thousands of tiny unmixed dots of pure color that your eye blends from a few steps back. Rather than mixing violet or orange on a palette, Georges Seurat and Paul Signac placed dots of pure blue, red, and yellow side by side on the canvas. From afar, your eye mixes them optically—producing a shimmering, sun-vibrating glow. Visual hallmarks: dots, optical mixing, complementary, vibrant. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Pointillism.",
+    "conversation_url": "https://grok.com/imagine/post/29b243ce-73d4-4cfa-b47d-771d03406ce1",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\pointillism\\create-a-full-pointillism-1880s-neo-impr-image-dff657f492-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:31:25.797277+00:00"
+  },
+  "tonalism": {
+    "id": "tonalism",
+    "name": "Tonalism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Tonalism (1880s–1910s) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Tonalism: Soft, low-contrast twilight harmony wrapped in a quiet veil of muted grays, slates, and browns. Tonalist painters avoided loud contrasting colors in favor of one unified mood—often mist, dusk, or overcast hush. By keeping light and dark values close together and softening edges, the whole street feels like a quiet memory. Visual hallmarks: mist, muted palette, twilight, atmosphere. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Tonalism.",
+    "conversation_url": "https://grok.com/imagine/post/da0b4e49-7563-464f-b7aa-edd62cbaa15e",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\tonalism\\create-a-full-tonalism-1880s-1910s-artwo-image-9c562dca48-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:32:04.375132+00:00"
+  },
+  "gutai": {
+    "id": "gutai",
+    "name": "Gutai Action Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Gutai Action Painting (1954–1972 Japan) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Gutai Action Painting: Paint hurled, dragged, and slashed across raw ground so every mark records bodily motion. Founded in postwar Japan, the Gutai group believed paint should stay alive as physical matter rather than hiding behind polite illusion. Artists threw pigment, pressed textures, and tore paper so the canvas became an arena of raw energy and speed. Visual hallmarks: action, splatter, raw gesture, physical. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Gutai Action Painting.",
+    "conversation_url": "https://grok.com/imagine/post/b393b633-5148-4aa4-b628-d7f454fd03cc",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\gutai\\create-a-full-gutai-action-painting-1954-image-760fa68194-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:32:40.702223+00:00"
+  },
+  "renaissance-perspective": {
+    "id": "renaissance-perspective",
+    "name": "Renaissance Perspective",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Renaissance Perspective (15th–16th Century Italy) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Renaissance Perspective: Mathematical one-point perspective receding to a crisp horizon under calm, rational daylight. Italian Renaissance masters treated the canvas like a window built on geometry. Parallel pavement seams and classical columns converge toward a single vanishing point while soft smoky shading (sfumato) models faces in balanced, pyramidal calm. Visual hallmarks: vanishing point, sfumato, architecture, depth. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Renaissance Perspective.",
+    "conversation_url": "https://grok.com/imagine/post/c937a293-5f0d-4b5a-af61-63b9d6b39076",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\renaissance-perspective\\create-a-full-renaissance-perspective-15-image-23109bde9d-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:33:16.991232+00:00"
+  },
+  "baroque": {
+    "id": "baroque",
+    "name": "Baroque",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Baroque (17th Century Europe) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Baroque: Theatrical spotlight contrast where golden light slices across deep, velvet-black shadows. Baroque painters like Rembrandt and Caravaggio replaced even daylight with dramatic single-source stage lighting (chiaroscuro / tenebrism). Half the scene sinks into rich dark shadow while warm sidelight catches faces, gold trim, and swirling folds. Visual hallmarks: chiaroscuro, spotlight, drama, deep shadow. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Baroque.",
+    "conversation_url": "https://grok.com/imagine/post/0e780e28-b85f-4855-ad5f-2de6868a78ff",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\baroque\\create-a-full-baroque-17th-century-europ-image-e74e866577-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:33:53.911456+00:00"
+  },
+  "neoclassicism": {
+    "id": "neoclassicism",
+    "name": "Neoclassicism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Neoclassicism (Late 18th–Early 19th Century) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Neoclassicism: Severely clear contours, cool sculptural light, and archaeological stone poise with invisible brushwork. Reacting against frothy excess, Neoclassical painters like Jacques-Louis David looked back to Roman marble reliefs. They smoothed away visible brushstrokes, posed figures parallel to the picture plane like a frieze, and emphasized noble restraint. Visual hallmarks: sculptural, clean contour, classical, cool light. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Neoclassicism.",
+    "conversation_url": "https://grok.com/imagine/post/7377df98-1d3b-43fb-b726-2641d0f44101",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\neoclassicism\\create-a-full-neoclassicism-late-18th-ea-image-676f84f380-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:34:29.954091+00:00"
+  },
+  "trompe-loeil": {
+    "id": "trompe-loeil",
+    "name": "Trompe-l'oeil",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Trompe-l'oeil (17th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Trompe-l'oeil: 'Fool-the-eye' realism where the whole street scene appears as a curled print pinned onto a real wall. Trompe-l'oeil ('deceive the eye') tricks your brain about where the picture ends and the room begins. Instead of just painting a street, the artist paints a curled paper poster, brass tacks, and crisp cast shadows sitting on top of wooden boards. Visual hallmarks: illusion, curling paper, pinned print, hyper-real. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Trompe-l'oeil.",
+    "conversation_url": "https://grok.com/imagine/post/9c11aa84-ff48-44c5-bdf6-18756c6a89c9",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\trompe-loeil\\create-a-full-trompe-l-oeil-17th-century-image-8814c13fa7-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:35:08.155025+00:00"
+  },
+  "chinese-ink-landscape": {
+    "id": "chinese-ink-landscape",
+    "name": "Chinese Ink Landscape (Shan Shui)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Chinese Ink Landscape (Shan Shui) (Song–Ming Dynasties & Classical) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Chinese Ink Landscape (Shan Shui): Atmospheric ink mountains and misty voids where depth comes from layered fog rather than perspective grids. Rather than locking the viewer to one camera spot, Chinese shan shui ink painting stacks foreground, mist-filled middle distance, and towering far peaks in a poetic scroll. Angular 'axe-cut' brush strokes carve stone while wet ink bleeds into dreamy cloud bands. Visual hallmarks: shan shui, mist, scroll, calligraphic brush. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Chinese Ink Landscape (Shan Shui).",
+    "conversation_url": "https://grok.com/imagine/post/79c999d3-6747-4822-a30d-b459c845e1ba",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\chinese-ink-landscape\\create-a-full-chinese-ink-landscape-shan-image-06620104b2-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:35:45.776403+00:00"
+  },
+  "impressionism": {
+    "id": "impressionism",
+    "name": "Impressionism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Impressionism (1870s–1880s France) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Impressionism: Flickering dabs of pure daylight color that dissolve outlines and paint shadows in luminous violet-blue. Leaving dark studios to paint outdoors ('en plein air'), Impressionists realized shadows aren't black—they reflect the blue sky. They worked fast with broken brushstrokes of pure color laid side by side, letting light flicker across wet pavement and leaves. Visual hallmarks: plein air, broken color, violet shadow, shimmer. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Impressionism.",
+    "conversation_url": "https://grok.com/imagine/post/a3f5a48f-1049-4d47-9047-4555e290a0da",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\impressionism\\create-a-full-impressionism-1870s-1880s--image-0ca96c2283-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:36:23.331743+00:00"
+  },
+  "romanticism": {
+    "id": "romanticism",
+    "name": "Romanticism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Romanticism (Early 19th Century) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Romanticism: Sweeping storm clouds, wind-tossed leaves, and golden light breaking through deep dramatic atmosphere. Romantic painters elevated emotion and nature's awesome scale ('the sublime') above cool geometry. They staged figures beneath towering turbulent skies, playing warm amber sunbreaks against cold storm blues and deep translucent glazes. Visual hallmarks: storm light, sublime, wind, glowing sky. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Romanticism.",
+    "conversation_url": "https://grok.com/imagine/post/0de38471-2428-40b7-aa5f-87e9de17a94d",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\romanticism\\create-a-full-romanticism-early-19th-cen-image-0a5f18b8c6-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:37:00.572382+00:00"
+  },
+  "rococo": {
+    "id": "rococo",
+    "name": "Rococo",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Rococo (18th Century France) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Rococo: Weightless pastel rose and celadon tones framed by playful, gilded C-scroll elegance. Born in 18th-century French salons, Rococo traded Baroque heaviness for airy lightness, frothy brushwork, and asymmetrical shell-and-scroll ornament. Pastel pinks, powder blues, and pale golds keep every shadow luminous and flirtatious. Visual hallmarks: pastel, gilded scrolls, airy, ornamental. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Rococo.",
+    "conversation_url": "https://grok.com/imagine/post/bf522351-fc54-4bde-9476-65425bbd5bcf",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\rococo\\create-a-full-rococo-18th-century-france-image-8737ffa9d8-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:37:40.885277+00:00"
+  },
+  "pre-raphaelite": {
+    "id": "pre-raphaelite",
+    "name": "Pre-Raphaelite Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Pre-Raphaelite Painting (1848–1860s Britain) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Pre-Raphaelite Painting: Jewel-bright color and obsessive botanical detail painted evenly from front to back. The Pre-Raphaelite Brotherhood rebelled against murky brown studio conventions by painting luminous glazes over wet white ground. Every single leaf, hair curl, and fabric thread receives razor-sharp focus and intense poetic stillness. Visual hallmarks: jewel bright, botanical detail, storybook, luminous. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Pre-Raphaelite Painting.",
+    "conversation_url": "https://grok.com/imagine/post/29430911-0180-4d3a-ae8c-cf7c0b812d33",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\pre-raphaelite\\create-a-full-pre-raphaelite-painting-18-image-42256c62fe-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:38:16.587626+00:00"
+  },
+  "dutch-vanitas": {
+    "id": "dutch-vanitas",
+    "name": "Dutch Vanitas Still Life",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Dutch Vanitas Still Life (17th Century Netherlands) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Dutch Vanitas Still Life: Velvet darkness and jewel-like 17th-century realism surrounded by quiet emblems of fleeting time. Dutch Golden Age vanitas painters paired microscopic surface realism with reminders of mortality—skulls, hourglasses, fallen petals, and snuffed candles emerging from dark velvet backgrounds under soft side lighting from the left. Visual hallmarks: velvet dark, symbolism, microscopic, fleeting time. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Dutch Vanitas Still Life.",
+    "conversation_url": "https://grok.com/imagine/post/46376ad6-d8e4-45a0-8a4d-b37077d53fd4",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\dutch-vanitas\\create-a-full-dutch-vanitas-still-life-1-image-bb4178af29-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:38:55.408949+00:00"
+  },
+  "french-realism": {
+    "id": "french-realism",
+    "name": "French Realism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full French Realism (1840s–1870s France) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic French Realism: Unvarnished everyday daylight, sober earth tones, and honest brushwork with zero theatrical glamour. Gustave Courbet and Jean-François Millet insisted on painting ordinary life without fairy-tale polish or golden spotlights. Sober grays, muted browns, honest daylight, and steady visible brushwork treat a routine walk as worthy of serious oil paint. Visual hallmarks: unidealized, earth tones, ordinary daylight, honest. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of French Realism.",
+    "conversation_url": "https://grok.com/imagine/post/ae8f7c55-e893-4253-8401-cd5cff7bfb46",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\french-realism\\create-a-full-french-realism-1840s-1870s-image-0916298aaf-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:39:35.045108+00:00"
+  },
+  "photorealism": {
+    "id": "photorealism",
+    "name": "Photorealism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Photorealism (Late 1960s–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Photorealism: Crisp 50 mm camera optics, physically accurate fabric and glass glare, and zero visible brushstrokes. Photorealism mimics the truth of a real camera lens rather than the human eye—capturing optical glass reflections, subtle skin pores, wool weave, and shallow background blur without leaving any trace of an artist's hand. Visual hallmarks: 50mm lens, optical, reflections, no brushwork. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Photorealism.",
+    "conversation_url": "https://grok.com/imagine/post/0d150140-2185-4eda-9ada-e7778d59c600",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\photorealism\\create-a-full-photorealism-late-1960s-pr-image-7391f27fd2-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:40:13.204621+00:00"
+  },
+  "pictorialist-photography": {
+    "id": "pictorialist-photography",
+    "name": "Pictorialist Photography",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Pictorialist Photography (1890s–1910s) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Pictorialist Photography: Dreamy circa-1900 soft-focus photography printed in warm sepia-platinum tones with hazy borders. Early Pictorialists wanted photography accepted as fine art, so they softened sharp lenses, coated textured paper by hand with gum-bichromate or bromoil emulsions, and bathed scenes in warm sepia haze and dark vignetted edges. Visual hallmarks: soft focus, sepia, vintage lens, emulsion. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Pictorialist Photography.",
+    "conversation_url": "https://grok.com/imagine/post/7c19b40b-d19a-4734-b954-e71a8458f197",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\pictorialist-photography\\create-a-full-pictorialist-photography-1-image-f808df2e8e-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:40:51.275358+00:00"
+  },
+  "documentary-photography": {
+    "id": "documentary-photography",
+    "name": "Documentary Photography",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Documentary Photography (1930s–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Documentary Photography: Unstaged 35 mm black-and-white street reportage with authentic film grain and available light. Street and documentary photographers carry nimble 35 mm cameras into real crowds, shooting with available light alone. High-contrast silver-gelatin film grain, slight camera tilt, and candid mid-stride timing make every shot feel captured in the wild. Visual hallmarks: 35mm film, candid, high contrast, street. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Documentary Photography.",
+    "conversation_url": "https://grok.com/imagine/post/e82813fe-ca9d-458a-bd5d-9cd2ce295759",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\documentary-photography\\create-a-full-documentary-photography-19-image-b7c3fad18d-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-03T08:41:29.509354+00:00"
+  },
+  "ukiyo-e": {
+    "id": "ukiyo-e",
+    "name": "Ukiyo-e",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Ukiyo-e (17th–19th Century Edo Japan) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Ukiyo-e: Graceful Edo woodblock prints pairing flat mineral color with indigo sky gradations and blank cartouches. Edo printmakers wiped ink across carved cherrywood blocks to create crisp flowing lines and smooth color fades called bokashi—especially Prussian blue skies fading into pale dawn. Figures flatten gracefully while patterned textiles and empty title cartouches anchor the frame. Visual hallmarks: woodblock, bokashi, floating world, cartouche. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Ukiyo-e.",
+    "conversation_url": "https://grok.com/imagine/post/adf6adf9-91e8-4b95-8477-685295c6ed05",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\ukiyo-e\\create-a-full-ukiyo-e-17th-19th-century--image-542da494da-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:44:28.478284+00:00"
+  },
+  "persian-manuscript-painting": {
+    "id": "persian-manuscript-painting",
+    "name": "Persian Manuscript Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Persian Manuscript Painting (14th–17th Century Persia) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Persian Manuscript Painting: Tilted carpet-like ground glowing with lapis lazuli, vermilion, gold flecks, and zero cast shadows. Persian court miniaturists refused cast shadows because shadows muddy pure mineral pigments. Instead they tilted the floor upward so you can admire every tile and flower at once, painting with single-hair brushes in crushed lapis blue, cinnabar red, and burnished gold. Visual hallmarks: miniature, lapis, gold leaf, tilted ground. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Persian Manuscript Painting.",
+    "conversation_url": "https://grok.com/imagine/post/ff69cd00-667c-4e87-9ab2-c38c0669bba7",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\persian-manuscript-painting\\create-a-full-persian-manuscript-paintin-image-8927ed2cb0-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:45:06.493629+00:00"
+  },
+  "byzantine-mosaic": {
+    "id": "byzantine-mosaic",
+    "name": "Byzantine Mosaic",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Byzantine Mosaic (4th–15th Century Byzantine) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Byzantine Mosaic: Shining fields of tiny glass and gold-leaf tiles set at slight angles inside visible mortar lines. Mosaicists pressed thousands of tiny colored glass and gold cubes (tesserae) into wet mortar. Setting gold tiles at slightly uneven angles made candlelight flicker across cathedral walls, while dark tile outlines kept Intel's figure crisp from across the room. Visual hallmarks: tesserae, gold ground, grout, hieratic. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Byzantine Mosaic.",
+    "conversation_url": "https://grok.com/imagine/post/44e9ef8d-a424-4fa6-81bd-de3c061d8f8f",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\byzantine-mosaic\\create-a-full-byzantine-mosaic-4th-15th--image-49069c3834-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:45:43.650524+00:00"
+  },
+  "stained-glass": {
+    "id": "stained-glass",
+    "name": "Stained Glass",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Stained Glass (12th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Stained Glass: Translucent ruby, cobalt, and amber glass panes held together by thick black lead lines and poured sunlight. A stained glass window paints with real daylight shining straight through colored glass. Because every glass piece must be cut separately and wrapped in heavy lead strips (cames), artists simplify forms into bold glowing panes with fired dark grisaille detail. Visual hallmarks: lead cames, cathedral, backlit, jewel color. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Stained Glass.",
+    "conversation_url": "https://grok.com/imagine/post/32d42412-4509-462d-ae63-5985448996bb",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\stained-glass\\create-a-full-stained-glass-12th-century-image-6110c4679a-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:46:22.610861+00:00"
+  },
+  "ancient-egyptian-wall-painting": {
+    "id": "ancient-egyptian-wall-painting",
+    "name": "Ancient Egyptian Wall Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Ancient Egyptian Wall Painting (c. 3000–30 BCE Egypt) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Ancient Egyptian Wall Painting: Composite-view figures in clear horizontal bands painted with mineral ochre, Egyptian blue, and crisp black contour. Egyptian tomb artists drew every body part from its clearest angle at once—profile head, front eye and shoulders, profile striding feet—so Intel remains eternally recognizable. Mineral pigments sit flat on chipped limestone plaster inside horizontal narrative registers. Visual hallmarks: composite view, registers, mineral, limestone. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Ancient Egyptian Wall Painting.",
+    "conversation_url": "https://grok.com/imagine/post/55d74b9a-1ee1-4a21-b6e1-072958410f39",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\ancient-egyptian-wall-painting\\create-a-full-ancient-egyptian-wall-pain-image-ce4fcf089c-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:47:00.543487+00:00"
+  },
+  "greek-vase-painting": {
+    "id": "greek-vase-painting",
+    "name": "Greek Vase Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Greek Vase Painting (6th–5th Century BCE Greece) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Greek Vase Painting: Curved terracotta amphora scene contrasting black silhouettes and glowing red-clay figures inside a key border. Greek potters alternated two brilliant ceramic slip techniques: 'black-figure' painted dark clay silhouettes with fine incised scratch lines, while 'red-figure' painted the background black to leave the glowing orange terracotta clay for the figure. Visual hallmarks: terracotta, black-figure, red-figure, meander. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Greek Vase Painting.",
+    "conversation_url": "https://grok.com/imagine/post/3b4578bb-71bb-42a8-8b08-42bdd72faeb7",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\greek-vase-painting\\create-a-full-greek-vase-painting-6th-5t-image-76518631c1-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:47:41.526793+00:00"
+  },
+  "mughal-album-painting": {
+    "id": "mughal-album-painting",
+    "name": "Mughal Album Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Mughal Album Painting (16th–18th Century India) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Mughal Album Painting: Exquisite miniature watercolor and gold framed by delicate flowering margins and softly modeled poise. Mughal court painters blended Persian miniature craft with European facial modeling, grinding malachite, lapis, and shell-gold into fine opaque watercolors. Using brushes as thin as a single squirrel hair, they surrounded crisp portraits with gilded floral borders. Visual hallmarks: single-hair brush, floral margin, opaque watercolor, gold. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Mughal Album Painting.",
+    "conversation_url": "https://grok.com/imagine/post/68fd7e31-9036-42f9-889c-ba0c1a7b27c7",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\mughal-album-painting\\create-a-full-mughal-album-painting-16th-image-669e349538-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:48:19.293398+00:00"
+  },
+  "maya-painted-ceramics": {
+    "id": "maya-painted-ceramics",
+    "name": "Classic Maya Painted Ceramics",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Classic Maya Painted Ceramics (250–900 CE Mesoamerica) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Classic Maya Painted Ceramics: Flowing iron-oxide red and black calligraphic brush lines wrapped around a cream-slipped ceramic cylinder. Maya master vase painters painted with liquid clay slips onto cylindrical drinking vessels using expressive calligraphy in warm iron-oxide red, burnt orange, and black over pale cream clay, topped by decorative glyph-like bands around the rim. Visual hallmarks: polychrome slip, cylinder vessel, calligraphic, terracotta. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Classic Maya Painted Ceramics.",
+    "conversation_url": "https://grok.com/imagine/post/45a5ea17-2a3c-41ca-8b51-2793ec4176b8",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\maya-painted-ceramics\\create-a-full-classic-maya-painted-ceram-image-7dc63b70fb-1.jpg",
+    "webp_size": [
+      780,
+      968
+    ],
+    "timestamp": "2026-12-04T10:48:56.480411+00:00"
+  },
+  "medieval-manuscript-illumination": {
+    "id": "medieval-manuscript-illumination",
+    "name": "Medieval Manuscript Illumination",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Medieval Manuscript Illumination (12th–15th Century Europe) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Medieval Manuscript Illumination: Egg-tempera miniature on creamy vellum glowing with burnished gold leaf and geometric diaper patterns. Monastic and workshop illuminators burnished thin sheets of real gold onto calfskin vellum with polished agate stones so pages literally caught candlelight. Bright flat egg-tempera figures stand against tiny checkerboard 'diaper' patterns and ornate margins. Visual hallmarks: vellum, burnished gold, diaper pattern, illuminated. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Medieval Manuscript Illumination.",
+    "conversation_url": "https://grok.com/imagine/post/52613896-4073-46ed-80c8-eb1b4753f8b6",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\medieval-manuscript-illumination\\create-a-full-medieval-manuscript-illumi-image-0559acb0a9-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:49:34.508476+00:00"
+  },
+  "mithila-painting": {
+    "id": "mithila-painting",
+    "name": "Mithila (Madhubani) Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Mithila (Madhubani) Painting (Traditional–Present Bihar, India) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Mithila (Madhubani) Painting: Fine double-line contours packed edge-to-edge with geometric hatching, dots, and vivid folk pigment. Passed down by women artists of Mithila using bamboo twigs and natural dyes (turmeric, indigo, lampblack, vermilion), this style leaves no empty space unpatterned. Figures wear crisp double outlines filled with fine parallel hatching ('katchni') and floral borders. Visual hallmarks: double line, folk pattern, katchni, natural dye. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Mithila (Madhubani) Painting.",
+    "conversation_url": "https://grok.com/imagine/post/0850471e-dd4e-4ad8-9c95-1415d0f1119e",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\mithila-painting\\create-a-full-mithila-madhubani-painting-image-060fa57c3d-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:50:12.278581+00:00"
+  },
+  "rinpa": {
+    "id": "rinpa",
+    "name": "Rinpa School",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Rinpa School (17th–19th Century Kyoto) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Rinpa School: Bold simplified forms floating across luminous gold-leaf clouds and pooled tarashikomi ink blooms. Kyoto's Rinpa masters fused aristocratic gold-leaf folding screens with bold, spontaneous brushwork. Dropping wet pigment into still-wet ink ('tarashikomi') creates velvety organic mottling in tree trunks and skirts while vast golden spaces keep the composition serene. Visual hallmarks: gold leaf, tarashikomi, quiet luxury, seasonal. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Rinpa School.",
+    "conversation_url": "https://grok.com/imagine/post/2a7963f0-7b7a-46b7-bd42-7938f38e869d",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\rinpa\\create-a-full-rinpa-school-17th-19th-cen-image-2b4915b5fa-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:50:51.981906+00:00"
+  },
+  "kalighat-painting": {
+    "id": "kalighat-painting",
+    "name": "Kalighat Pat Painting",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Kalighat Pat Painting (19th Century Kolkata) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Kalighat Pat Painting: Bold sweeping brush outlines, curved tubular shading, and large almond eyes on plain mill paper. Painted swiftly for 19th-century Kolkata bazaar visitors, Kalighat artists used thick sweeping black brushstrokes and soft silver-gray shading along the inner edge of arms and clothes to give flat watercolor shapes sculptural roundness in seconds. Visual hallmarks: sweeping brush, almond eyes, flat wash, satirical. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Kalighat Pat Painting.",
+    "conversation_url": "https://grok.com/imagine/post/1b30580e-7200-440b-9f03-6235ac758f89",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\kalighat-painting\\create-a-full-kalighat-pat-painting-19th-image-3b53cf8337-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:51:30.046176+00:00"
+  },
+  "symbolism": {
+    "id": "symbolism",
+    "name": "Symbolism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Symbolism (1880s–1900s Europe) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Symbolism: Hushed, dreamlike stillness bathed in twilight violet, verdigris, and mysterious poetic props. Symbolists used everyday scenes as gateways to myth and memory rather than literal street snapshots. By flattening space slightly, wrapping forms in mystic violet, antique gold, and pale green, and swapping literal props for enigmatic details, the walk turns uncanny and meditative. Visual hallmarks: mystic, allegory, violet gold, dream stillness. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Symbolism.",
+    "conversation_url": "https://grok.com/imagine/post/99eb2a0c-05e9-4e95-a838-7db653f2d46e",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\symbolism\\create-a-full-symbolism-1880s-1900s-euro-image-57bd072abf-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:52:08.312375+00:00"
+  },
+  "expressionism": {
+    "id": "expressionism",
+    "name": "Expressionism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Expressionism (1905–1925 Germany & Europe) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Expressionism: Slashed brushwork, acid color clashes, and tilting architecture bent by raw inner emotion. Expressionists deliberately broke calm perspective and pretty colors so you feel nervous energy directly. Buildings lean inward, outlines turn jagged like woodcuts, and raw greens, electric yellows, and deep crimsons clash violently on the canvas. Visual hallmarks: jagged, raw color, tilted street, angst. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Expressionism.",
+    "conversation_url": "https://grok.com/imagine/post/bd3815b4-bd7d-418e-a920-17872c059963",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\expressionism\\create-a-full-expressionism-1905-1925-ge-image-25eb6f3aa0-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:52:46.222239+00:00"
+  },
+  "surrealism": {
+    "id": "surrealism",
+    "name": "Surrealism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Surrealism (1920s–1950s) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Surrealism: Razor-sharp realistic rendering applied to impossible dream juxtapositions and uncanny emptiness. Surrealists like René Magritte and Salvador Dalí painted impossible things with crystal-clear, almost photographic precision—so your brain believes the dream before realizing it makes no logical sense. Long eerie shadows and floating or swapped objects anchor the paradox. Visual hallmarks: dream logic, uncanny, sharp focus, juxtaposition. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Surrealism.",
+    "conversation_url": "https://grok.com/imagine/post/0a068fff-774e-4925-ad69-38050b51d6df",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\surrealism\\create-a-full-surrealism-1920s-1950s-art-image-8c157bd3b2-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:53:25.662995+00:00"
+  },
+  "fauvism": {
+    "id": "fauvism",
+    "name": "Fauvism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Fauvism (1905–1908 France) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Fauvism: 'Wild beast' color at full saturation—emerald shadows, tangerine skies, and bold unblended strokes. Nicknamed 'Les Fauves' (the wild beasts) by shocked critics, Henri Matisse and André Derain abandoned natural local colors completely. Instead of painting a gray sidewalk gray, they balanced screaming oranges, cobalt blues, and magentas so color itself carries light and shadow. Visual hallmarks: wild color, saturated, pure pigment, joyful. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Fauvism.",
+    "conversation_url": "https://grok.com/imagine/post/deb735d2-dce1-4fd3-baa3-296a0edf0f12",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\fauvism\\create-a-full-fauvism-1905-1908-france-a-image-b4bd6a7bc8-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:54:03.365847+00:00"
+  },
+  "dada-photomontage": {
+    "id": "dada-photomontage",
+    "name": "Dada Photomontage",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Dada Photomontage (1916–1924 Berlin & Zurich) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Dada Photomontage: Clashing newspaper clippings, halftone photos, and torn paper scraps colliding at absurd angles. Born as an anti-war protest against polite art, Dada artists grabbed scissors and paste instead of brushes. By slamming mismatched magazine photos, torn typography, and bold red or black graphic bars together at crooked angles, montage captures modern sensory overload. Visual hallmarks: scissors, newsprint, absurd, typography. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Dada Photomontage.",
+    "conversation_url": "https://grok.com/imagine/post/d904bc4b-5340-4bbe-ae58-af9a95eb153e",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\dada-photomontage\\create-a-full-dada-photomontage-1916-192-image-1848fdbd6e-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:54:41.011058+00:00"
+  },
+  "mexican-muralism": {
+    "id": "mexican-muralism",
+    "name": "Mexican Muralism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Mexican Muralism (1920s–1950s Mexico) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Mexican Muralism: Monumental, solid-contoured public frescoes in earthy terracotta, ochre, and bold turquoise. Diego Rivera, José Clemente Orozco, and David Alfaro Siqueiros painted huge public walls so everyone—not just museum elites—could read history on the street. Strong dark outlines, compressed architectural space, and sturdy monumental silhouettes give every figure civic weight. Visual hallmarks: public fresco, monumental, earthy red, solidarity. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Mexican Muralism.",
+    "conversation_url": "https://grok.com/imagine/post/827db047-4bed-4ff7-8329-a76a769edd61",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\mexican-muralism\\create-a-full-mexican-muralism-1920s-195-image-97d25e7666-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:55:20.268703+00:00"
+  },
+  "harlem-renaissance-mural": {
+    "id": "harlem-renaissance-mural",
+    "name": "Harlem Renaissance Illustration",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Harlem Renaissance Illustration (1920s–1930s New York) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Harlem Renaissance Illustration: Dignified modern silhouettes framed by syncopated geometric arcs, warm gold, and deep midnight blue. Artists like Aaron Douglas combined African sculptural poise with modernist rhythmic geometry. Concentric arcs of translucent light, bold flat profiles, and rich warm-gold-and-indigo harmonies turn urban street scenes into musical, dignified celebrations. Visual hallmarks: rhythmic, jazz geometry, dignity, flat pattern. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Harlem Renaissance Illustration.",
+    "conversation_url": "https://grok.com/imagine/post/ef87abce-6122-426b-80b6-9787396208b9",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\harlem-renaissance-mural\\create-a-full-harlem-renaissance-illustr-image-5457346117-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:55:57.242056+00:00"
+  },
+  "new-objectivity": {
+    "id": "new-objectivity",
+    "name": "New Objectivity (Neue Sachlichkeit)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full New Objectivity (Neue Sachlichkeit) (1920s Weimar Germany) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic New Objectivity (Neue Sachlichkeit): Ice-cold, hyper-sharp draughtsmanship where every brick seam and windowpane looks eerily crisp. Emerging in disillusioned 1920s Germany, New Objectivity rejected dreamy Expressionism for merciless clarity. Using smooth glazes and razor-hard outlines under cool, slightly acidic light, artists examined every garment fold and shop mannequin with unsettling precision. Visual hallmarks: razor sharp, cool acid, clinical, uncanny. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of New Objectivity (Neue Sachlichkeit).",
+    "conversation_url": "https://grok.com/imagine/post/87e4eafc-43c5-4e80-be78-983c5fc022d6",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\new-objectivity\\create-a-full-new-objectivity-neue-sachl-image-613fa7b88c-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:56:32.132431+00:00"
+  },
+  "american-regionalism": {
+    "id": "american-regionalism",
+    "name": "American Regionalism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full American Regionalism (1930s United States) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic American Regionalism: Sturdy, sculpted forms bathed in warm amber daylight and plain-spoken narrative clarity. Painters like Grant Wood and Thomas Hart Benton brought rhythmic, rounded volume and warm local color to everyday American towns. Smooth tempera-like finishes, swelling curves, and clear sunlit storytelling make scenes feel solid, wholesome, and rooted. Visual hallmarks: sturdy, warm ochre, rolling light, storybook. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of American Regionalism.",
+    "conversation_url": "https://grok.com/imagine/post/5b71c90d-c900-4f7e-80fa-9de0dd13b39b",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\american-regionalism\\create-a-full-american-regionalism-1930s-image-22c2744374-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:57:07.055188+00:00"
+  },
+  "soviet-socialist-realism": {
+    "id": "soviet-socialist-realism",
+    "name": "Soviet Socialist Realism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Soviet Socialist Realism (1930s–1950s USSR) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Soviet Socialist Realism: Heroic low-angle framing, crisp sunlit academic finish, and confident forward momentum. Commissioned to project optimism and collective strength, Socialist Realist painters used polished 19th-century academic brushwork paired with upward hero camera angles, clear bright skies, and purposeful striding poses. Visual hallmarks: heroic angle, sunlit, academic, monumental. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Soviet Socialist Realism.",
+    "conversation_url": "https://grok.com/imagine/post/f0cf9585-1bda-4afa-93ba-7e07b741275e",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\soviet-socialist-realism\\create-a-full-soviet-socialist-realism-1-image-7fc5465a19-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:57:41.431796+00:00"
+  },
+  "cubism": {
+    "id": "cubism",
+    "name": "Cubism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Cubism (1907–1914 Paris) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Cubism: The whole street shattered into overlapping faceted planes showing front, side, and profile all at once. Pablo Picasso and Georges Braque realized a real person walks around objects instead of staring frozen from one spot. Cubism breaks Intel, her amber glass, and the café terrace into angular shards seen from several angles simultaneously, unified in quiet ochre, slate, and newsprint tones. Visual hallmarks: faceted planes, multi-view, ochre gray, collage. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Cubism.",
+    "conversation_url": "https://grok.com/imagine/post/bf90114c-1714-411d-9696-cc97e29c6601",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\cubism\\create-a-full-cubism-1907-1914-paris-art-image-2e83ea0cbb-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:58:15.747416+00:00"
+  },
+  "futurism": {
+    "id": "futurism",
+    "name": "Futurism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Futurism (1909–1916 Italy) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Futurism: Multiple overlapping snapshots of her stride sliced by diagonal force lines and machine-age color. Italian Futurists obsessed over trains, electricity, and speed. Instead of painting one frozen step, they drew echoing ghosts of Intel's boots, swinging skirt, and arm motion overlapped inside dynamic diagonal shafts of steel gray, orange, and electric blue. Visual hallmarks: motion blur, force lines, velocity, electric. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Futurism.",
+    "conversation_url": "https://grok.com/imagine/post/d1a51797-a3d7-474c-b070-d8e1c39c0d58",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\futurism\\create-a-full-futurism-1909-1916-italy-a-image-ef66db420b-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:58:51.378913+00:00"
+  },
+  "abstract-expressionism": {
+    "id": "abstract-expressionism",
+    "name": "Abstract Expressionism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Abstract Expressionism (1940s–1950s New York) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Abstract Expressionism: Sweeping all-over skeins of poured, dripped, and slashed paint where the figure emerges like a ghost. New York School painters like Pollock, de Kooning, and Kline treated the entire canvas equally—no polite center stage vs. quiet backdrop. Sweeping full-arm brush gestures, flung drips, and raw canvas rawness turn Intel's palette into pure kinetic energy. Visual hallmarks: action, drip, all-over, gesture. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Abstract Expressionism.",
+    "conversation_url": "https://grok.com/imagine/post/93e5a0b4-c25c-4c5f-8b73-d2bc7f3777a0",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\abstract-expressionism\\create-a-full-abstract-expressionism-194-image-59d14d7280-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T10:59:27.135496+00:00"
+  },
+  "op-art": {
+    "id": "op-art",
+    "name": "Op Art",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Op Art (1960s) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Op Art: Razor-sharp black-and-white geometric stripes warped over 3D forms until the surface seems to shimmer. Op Art ('Optical Art') uses pure geometry and high-contrast stripes—zero soft shading—to hack human vision. By curving, thickening, and narrowing crisp stripes across Intel's skirt and coat, flat ink creates an unmistakable illusion of pulsing 3D volume. Visual hallmarks: optical illusion, moire, black and white, hard edge. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Op Art.",
+    "conversation_url": "https://grok.com/imagine/post/e949d7c7-7dcc-49bd-a8d5-466648920dba",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\op-art\\create-a-full-op-art-1960s-artwork-of-th-image-d69aa64b5a-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:00:01.945400+00:00"
+  },
+  "orphism": {
+    "id": "orphism",
+    "name": "Orphism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Orphism (1912–1914 Paris) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Orphism: Radiating prismatic arcs and translucent overlapping discs dissolving the street into glowing color chords. Coined by poet Guillaume Apollinaire for Robert and Sonia Delaunay, Orphism fused Cubist planes with pure music-like color harmony. Translucent discs and spinning rainbows of warm gold, crimson, and cobalt pulse outward from the figure like light chords. Visual hallmarks: prismatic, color discs, light chords, musical. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Orphism.",
+    "conversation_url": "https://grok.com/imagine/post/ca249d39-d7f1-4abc-9cf6-fc7e260cfccc",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\orphism\\create-a-full-orphism-1912-1914-paris-ar-image-e8f6986511-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:00:37.292125+00:00"
+  },
+  "generative-plotter-art": {
+    "id": "generative-plotter-art",
+    "name": "Generative & Plotter Art",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Generative & Plotter Art (1960s–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Generative & Plotter Art: Thousands of crisp algorithmic pen lines whose spacing and waves build a portrait from pure math. Before computer screens could print photos, pioneers drove mechanical pen plotters with mathematical formulas. By spacing parallel ink lines closer together in shadows and curving them over 3D forms, a single technical pen draws intricate moire interference patterns. Visual hallmarks: algorithm, pen plotter, moire, vector lines. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Generative & Plotter Art.",
+    "conversation_url": "https://grok.com/imagine/post/238e1e3e-f82c-4dbe-a2af-18aeff966426",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\generative-plotter-art\\create-a-full-generative-plotter-art-196-image-d0965e3ca5-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:01:12.902501+00:00"
+  },
+  "de-stijl": {
+    "id": "de-stijl",
+    "name": "De Stijl (Neoplasticism)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full De Stijl (Neoplasticism) (1917–1931 Netherlands) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic De Stijl (Neoplasticism): Strict horizontal and vertical black grids balancing blocks of primary red, yellow, blue, and crisp white. Piet Mondrian and Theo van Doesburg stripped visual art down to universal geometry: vertical and horizontal black lines only, no messy diagonals, and pure primary red, yellow, and blue alongside white, gray, and black. Visual hallmarks: grid, primary colors, piet mondrian, asymmetric. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of De Stijl (Neoplasticism).",
+    "conversation_url": "https://grok.com/imagine/post/0a11afd2-b67e-4d39-814b-e0de95ee9e0e",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\de-stijl\\create-a-full-de-stijl-neoplasticism-191-image-dd19881afa-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:01:47.806773+00:00"
+  },
+  "minimalism": {
+    "id": "minimalism",
+    "name": "Minimalism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Minimalism (1960s New York) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Minimalism: The entire walk distilled to pure, calm matte planes where placement and quiet breathing space say everything. Minimalists removed ornamental brushwork, clutter, and busy detail so the viewer notices subtle proportions, clean edges, and quiet spatial intervals. Just a whisper of Intel's wine-red silhouette and soft window rectangle carries the whole composition. Visual hallmarks: reductive, calm, matte, quiet space. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Minimalism.",
+    "conversation_url": "https://grok.com/imagine/post/028749f7-8f8b-4a36-b61a-4f244c96481c",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\minimalism\\create-a-full-minimalism-1960s-new-york--image-bafa325497-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:02:21.511496+00:00"
+  },
+  "art-nouveau": {
+    "id": "art-nouveau",
+    "name": "Art Nouveau",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Art Nouveau (1890–1910 Europe) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Art Nouveau: Sinuous whiplash outlines, stylized autumn tendrils, muted sage and violet, and lithographic elegance. Art Nouveau ('New Art') banished straight industrial boxes in favor of organic stems, vines, and flowing hair curves inspired by Alphonse Mucha. Bold outer contours hold flat, muted mineral washes framed by ornamental plant arches and antique gold accents. Visual hallmarks: whiplash curve, botanical, lithograph, poster. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Art Nouveau.",
+    "conversation_url": "https://grok.com/imagine/post/60e17d38-1d05-4b87-9be9-bef88c9f72fd",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\art-nouveau\\create-a-full-art-nouveau-1890-1910-euro-image-388c81579c-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:02:58.462395+00:00"
+  },
+  "constructivism": {
+    "id": "constructivism",
+    "name": "Constructivism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Constructivism (1917–1930s USSR) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Constructivism: Stark red, black, and cream wedges tilted on forceful diagonals like a kinetic propaganda machine. Russian Constructivists treated graphic design like industrial engineering. Using only stark crimson, soot black, and off-white paper, they tilted figures and geometric beams onto sharp 45-degree diagonals so every poster snaps with forward urgency. Visual hallmarks: red black cream, diagonal, poster, geometric. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Constructivism.",
+    "conversation_url": "https://grok.com/imagine/post/888c8ed1-42e0-4e01-9097-8af8daef1a16",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\constructivism\\create-a-full-constructivism-1917-1930s--image-c7787fa4e2-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:03:34.151835+00:00"
+  },
+  "art-deco": {
+    "id": "art-deco",
+    "name": "Art Deco",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Art Deco (1920s–1930s Global) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Art Deco: Sleek metallic symmetry, stepped ziggurat geometry, sunburst rays, and black-and-gold luxury. Celebrating jazz-age skyscrapers and ocean liners, Art Deco streamlined every silhouette into crisp chevrons, stepped arches, and radiant sunbursts. Rich lacquered blacks, jade accents, and metallic gold trim turn Intel's coat into high-glamour geometry. Visual hallmarks: streamlined, gold lacquer, sunburst, chevron. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Art Deco.",
+    "conversation_url": "https://grok.com/imagine/post/095979f6-e03a-4fe8-8e88-5d8c62dc10c9",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\art-deco\\create-a-full-art-deco-1920s-1930s-globa-image-3b0c65c454-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:04:10.294587+00:00"
+  },
+  "bauhaus-graphic-design": {
+    "id": "bauhaus-graphic-design",
+    "name": "Bauhaus Graphic Design",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Bauhaus Graphic Design (1919–1933 Germany) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Bauhaus Graphic Design: Elementary circles, triangles, and asymmetric primary-color blocks balanced cleanly on generous white space. The Bauhaus school unified fine art and modern mass production around universal geometry. Designers paired crisp cropped figures with pure red, yellow, and blue circles, bars, and clean asymmetric grids so every element serves clear visual function. Visual hallmarks: primary, asymmetric grid, circle triangle, modernist. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Bauhaus Graphic Design.",
+    "conversation_url": "https://grok.com/imagine/post/e3deb3ff-e059-4598-9a9f-74cbb8a64d12",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\bauhaus-graphic-design\\create-a-full-bauhaus-graphic-design-191-image-f37693a3a8-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:04:43.852612+00:00"
+  },
+  "pop-art": {
+    "id": "pop-art",
+    "name": "Pop Art",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Pop Art (1950s–1960s US & UK) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Pop Art: Punchy commercial primaries, thick black ink contours, and oversized comic-book Ben-Day dot patterns. Andy Warhol and Roy Lichtenstein turned mass-produced ads, soup cans, and comic strips into gallery icons. Bold primary yellows, cyan blues, and reds sit inside heavy black outlines shaded with mechanical halftone dot screens. Visual hallmarks: ben-day dots, comic screenprint, primaries, bold. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Pop Art.",
+    "conversation_url": "https://grok.com/imagine/post/786d3f9e-2db1-4b26-9651-d71a322408d4",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\pop-art\\create-a-full-pop-art-1950s-1960s-us-uk--image-447eab8c5a-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:05:23.493559+00:00"
+  },
+  "swiss-style": {
+    "id": "swiss-style",
+    "name": "Swiss Style (International Typographic)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Swiss Style (International Typographic) (1950s–1960s Switzerland) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Swiss Style (International Typographic): Razor-sharp modular grid, vast clean negative space, two crisp spot colors, and zero ornament. Swiss Style standardized modern editorial and corporate design using mathematical column grids, asymmetrical balance, objective cropped imagery, and generous breathing room—making information effortless to scan. Visual hallmarks: strict grid, negative space, minimal, editorial. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Swiss Style (International Typographic).",
+    "conversation_url": "https://grok.com/imagine/post/518fa8e9-d340-42ec-ab54-c2b422549b6e",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\swiss-style\\create-a-full-swiss-style-international--image-3c2aba0666-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:05:58.875150+00:00"
+  },
+  "vector-illustration": {
+    "id": "vector-illustration",
+    "name": "Vector Illustration",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Vector Illustration (2000s–Present Digital) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Vector Illustration: Silky-smooth mathematical Bezier curves, razor-clean flat fills, and zero paper or brush texture. Built from anchor points and mathematical curves rather than pixels or paint, vector illustration stays infinitely crisp at any zoom size. Artists simplify clothing folds and foliage into sleek hard-edged shadow shapes and restrained brand palettes. Visual hallmarks: bezier curves, flat shapes, clean gradient, brand. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Vector Illustration.",
+    "conversation_url": "https://grok.com/imagine/post/ae0de7f4-f13a-4399-b9da-b82e43c37006",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\vector-illustration\\create-a-full-vector-illustration-2000s--image-2a8808b50b-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:06:33.806653+00:00"
+  },
+  "psychedelic-poster-art": {
+    "id": "psychedelic-poster-art",
+    "name": "Psychedelic Poster Art",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Psychedelic Poster Art (1966–1971 San Francisco) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Psychedelic Poster Art: Acid complementary hues vibrating on dark ground inside swirling, liquid Art-Nouveau-inspired curves. 1960s concert poster artists fused Art Nouveau's flowing curves with Op Art's vibrating color clashes. Pairing equally bright hot magenta, electric lime, and tangerine orange makes edges buzz optically against deep velvet backgrounds. Visual hallmarks: vibrating color, liquid line, swirl, concert poster. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Psychedelic Poster Art.",
+    "conversation_url": "https://grok.com/imagine/post/7123b961-eeb7-412b-b8e2-667a2b9a4c78",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\psychedelic-poster-art\\create-a-full-psychedelic-poster-art-196-image-0cd2356a28-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:07:10.114828+00:00"
+  },
+  "memphis-design": {
+    "id": "memphis-design",
+    "name": "Memphis Design",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Memphis Design (1981–1987 Milan) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Memphis Design: Playful 1980s squiggles, confetti grids, terrazzo speckles, and cheerfully clashing pastel-and-neon shapes. Ettore Sottsass and the Memphis Milano group rebelled against serious gray minimalism by celebrating joyful kitsch—stacking black-and-white zebra stripes, squiggly lines, terrazzo dots, and pastel mint, coral, and lemon shapes into playful geometric collages. Visual hallmarks: squiggles, terrazzo, pastel neon, playful. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Memphis Design.",
+    "conversation_url": "https://grok.com/imagine/post/4f77958c-9b5c-444f-8e41-b076faba8ed2",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\memphis-design\\create-a-full-memphis-design-1981-1987-m-image-8e9b12c7dc-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:07:45.256890+00:00"
+  },
+  "space-age-design": {
+    "id": "space-age-design",
+    "name": "Space Age Design",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Space Age Design (1960s Retro-Futurism) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Space Age Design: Seamless molded white shells, glossy orange accents, clear acrylic domes, and 1960s orbital optimism. Inspired by Apollo capsules and mid-century industrial designers like Eero Aarnio, Space Age style turns sharp corners into smooth vacuum-formed curves—glossy white fiberglass, clear bubble domes, and bright tangerine-orange accents. Visual hallmarks: molded white, acrylic dome, orange accent, atomic. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Space Age Design.",
+    "conversation_url": "https://grok.com/imagine/post/96029ea9-3f03-4b49-943e-630fe3d45ec0",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\space-age-design\\create-a-full-space-age-design-1960s-ret-image-7b8bed41d3-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:08:19.637044+00:00"
+  },
+  "afrofuturism": {
+    "id": "afrofuturism",
+    "name": "Afrofuturism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Afrofuturism (Late 20th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Afrofuturism: Rich West African geometric textile weave fused with glowing gold circuitry under a cosmic indigo sky. Afrofuturism reimagines tomorrow through ancestral craft, astronomical wonder, and technological sovereignty. Intricate woven gold-and-crimson pattern meets luminous circuit filigree against deep starry indigo and proud, regal posture. Visual hallmarks: woven tech, indigo gold, cosmic, regalia. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Afrofuturism.",
+    "conversation_url": "https://grok.com/imagine/post/b4b8bfbb-6e37-4144-b148-567c1addf8fe",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\afrofuturism\\create-a-full-afrofuturism-late-20th-cen-image-a7f41cff99-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:08:56.551876+00:00"
+  },
+  "korean-chaekgeori": {
+    "id": "korean-chaekgeori",
+    "name": "Korean Chaekgeori",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Korean Chaekgeori (18th–19th Century Joseon Korea) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Korean Chaekgeori: Joseon scholar-screen framing with flat mineral colors, stacked objects, and poetic tilted viewpoints. Chaekgeori ('books and things') folding screens celebrated learning through carefully arranged shelves of books, ceramics, and everyday treasures seen from slightly tipped perspectives in rich matte mineral pigments on Korean paper. Visual hallmarks: scholar screen, bookshelf, flat pigment, reverse perspective. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Korean Chaekgeori.",
+    "conversation_url": "https://grok.com/imagine/post/9285c6c0-ff05-4e63-8a78-08e465b2f6d0",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\korean-chaekgeori\\create-a-full-korean-chaekgeori-18th-19t-image-87c4a55417-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:09:33.403880+00:00"
+  },
+  "carved-relief": {
+    "id": "carved-relief",
+    "name": "Carved Bas-Relief",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Carved Bas-Relief (Classical Stone & Plaster) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Carved Bas-Relief: The whole walk carved in shallow monochrome stone relief where raking side-light sculpts every fold. In bas-relief ('low relief'), there is no color at all—a sculptor carves Intel, her pleated skirt, and the café terrace only inches deep into pale stone or plaster. Sharp raking light from one side casts crisp shadows that make every form pop. Visual hallmarks: limestone, raking light, sculpture, chisel. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Carved Bas-Relief.",
+    "conversation_url": "https://grok.com/imagine/post/bcc16e71-df1d-4e91-9a08-4b5a35b1792e",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\carved-relief\\create-a-full-carved-bas-relief-classica-image-64d5f8af13-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:10:07.708259+00:00"
+  },
+  "ceramic-vessel-glazing": {
+    "id": "ceramic-vessel-glazing",
+    "name": "Ceramic Vessel & Glazing",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Ceramic Vessel & Glazing (Traditional Studio Ceramics) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Ceramic Vessel & Glazing: The autumn street painted in kiln-fired mineral glazes wrapped around a glossy, crackle-glazed ceramic vessel. Translating a drawing onto fired pottery means working with liquid mineral slips—jade celadon, iron brown, and cobalt—under a glossy transparent glaze. Kiln heat creates fine network crazing (crackle) while light wraps smoothly across the curved pot. Visual hallmarks: porcelain, celadon, crackle glaze, thrown vessel. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Ceramic Vessel & Glazing.",
+    "conversation_url": "https://grok.com/imagine/post/38735a2e-1139-418d-ae33-3698647235d3",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\ceramic-vessel-glazing\\create-a-full-ceramic-vessel-glazing-tra-image-6447c9584a-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:10:43.058936+00:00"
+  },
+  "ayacucho-retablo": {
+    "id": "ayacucho-retablo",
+    "name": "Ayacucho Retablo",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Ayacucho Retablo (Traditional–Present Peru) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Ayacucho Retablo: A charming hand-painted wooden altar box housing miniature sculpted figures inside gabled niches. Andean artisans build Ayacucho retablos as hinged wooden boxes lined with floral painted doors and bright miniature potato-paste-and-plaster figurines. Bold folk pigments, gilded arches, and warm box shadows create a miniature theater. Visual hallmarks: portable altar, painted plaster, folk box, bright pigments. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Ayacucho Retablo.",
+    "conversation_url": "https://grok.com/imagine/post/9ffd16f1-1b98-46d8-ab51-74a98f8573ec",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\ayacucho-retablo\\create-a-full-ayacucho-retablo-tradition-image-a0ea9f7e11-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:11:17.666418+00:00"
+  },
+  "narrative-story-quilts": {
+    "id": "narrative-story-quilts",
+    "name": "Narrative Story Quilts",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Narrative Story Quilts (19th Century–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Narrative Story Quilts: Pieced and appliquéd cotton fabrics stitched together with visible quilted seams and patterned cloth. Inspired by folk storytellers like Harriet Powers and Faith Ringgold, narrative quilts build figures out of cut floral, plaid, and solid cotton swatches sewn onto cloth backing, with curved running-stitch quilting lines rippling across the whole surface. Visual hallmarks: appliqué, stitched, cotton fabric, textile. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Narrative Story Quilts.",
+    "conversation_url": "https://grok.com/imagine/post/b6501ef0-5a8b-40cb-bceb-59e2a679bf93",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\narrative-story-quilts\\create-a-full-narrative-story-quilts-19t-image-678d173232-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:11:53.352181+00:00"
+  },
+  "batik": {
+    "id": "batik",
+    "name": "Batik (Wax-Resist Textile)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Batik (Wax-Resist Textile) (Traditional Indonesia & SE Asia) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Batik (Wax-Resist Textile): Hot-wax resist dyeing on cotton marked by signature spiderweb crackle veins and rich indigo-soga hues. In Javanese batik, an artist draws fine melted-wax lines with a copper spout (canting) onto cotton before dipping the cloth in indigo and warm soga-brown dye baths. Wherever brittle dried wax cracks, dark dye seeps in to form authentic crackle veins. Visual hallmarks: wax resist, crackle veins, indigo, soga brown. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Batik (Wax-Resist Textile).",
+    "conversation_url": "https://grok.com/imagine/post/00aa7c61-abfb-4f87-a608-d3b62816deef",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\batik\\create-a-full-batik-wax-resist-textile-t-image-9543a4e31b-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:12:28.065231+00:00"
+  },
+  "arts-and-crafts": {
+    "id": "arts-and-crafts",
+    "name": "Arts & Crafts Movement",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Arts & Crafts Movement (1880s–1910s Britain) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Arts & Crafts Movement: Honest hand-printed vegetable-dye tones wrapped in William Morris-style repeating leaves and grain. William Morris rejected shiny factory imitation in favor of medieval guild honesty: muted natural vegetable dyes, flattened rhythmic leaf-and-berry repeats, and crisp hand-printed edges that celebrate human craft. Visual hallmarks: william morris, woodblock pattern, honest craft, botanical. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Arts & Crafts Movement.",
+    "conversation_url": "https://grok.com/imagine/post/506ae110-1d0d-404b-b98d-e6453c11412f",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\arts-and-crafts\\create-a-full-arts-crafts-movement-1880s-image-bfff0ab7be-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:13:04.384001+00:00"
+  },
+  "precisionism": {
+    "id": "precisionism",
+    "name": "Precisionism",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Precisionism (1920s–1930s United States) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Precisionism: Crisp, razor-edged architectural geometry lit by sharp raking sunlight and cool modern poise. Painters like Charles Sheeler and Georgia O'Keeffe bridged Cubism and photography by turning factories, skyscrapers, and streets into pristine, smooth-edged planes sliced by clean diagonal shadow lines. Visual hallmarks: geometric light, clean edges, architectural, industrial. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Precisionism.",
+    "conversation_url": "https://grok.com/imagine/post/2516b6e2-7dcc-4940-a67b-439a8c4f3cd2",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\precisionism\\create-a-full-precisionism-1920s-1930s-u-image-473805d965-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:13:39.886752+00:00"
+  },
+  "brutalist-architecture": {
+    "id": "brutalist-architecture",
+    "name": "Brutalist Architecture",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Brutalist Architecture (1950s–1970s Global) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Brutalist Architecture: Towering board-formed raw concrete cantilevers dwarfing Intel in stark monochrome scale. Named from 'béton brut' (raw concrete), Brutalism celebrates monumental poured-concrete blocks, deep cantilevered overhangs, and repetitive geometric window grids—turning Intel's crimson skirt into a solitary warm accent inside colossal gray geometry. Visual hallmarks: raw concrete, monolithic, cantilever, scale. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Brutalist Architecture.",
+    "conversation_url": "https://grok.com/imagine/post/e43cac62-28b2-4cd3-b565-c5a9afa509af",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\brutalist-architecture\\create-a-full-brutalist-architecture-195-image-11d369b7f0-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:14:14.781835+00:00"
+  },
+  "deconstructivist-architecture": {
+    "id": "deconstructivist-architecture",
+    "name": "Deconstructivist Architecture",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Deconstructivist Architecture (1980s–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Deconstructivist Architecture: Colliding titanium shards, skewed glass walls, and gravity-defying folded planes around her stride. Architects like Frank Gehry and Zaha Hadid shattered rectangular building grids into soaring curves, tilted ribbons of brushed titanium, and fractured glass reflections—replacing quiet sidewalk boxes with explosive architectural motion. Visual hallmarks: tilted planes, titanium, fractured glass, dynamic. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Deconstructivist Architecture.",
+    "conversation_url": "https://grok.com/imagine/post/fd4103f0-c1ac-43ee-b334-a2268fc30665",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\deconstructivist-architecture\\create-a-full-deconstructivist-architect-image-948a899c8b-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:14:51.208299+00:00"
+  },
+  "land-art": {
+    "id": "land-art",
+    "name": "Land Art",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Land Art (1960s–1970s) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Land Art: Vast stone-and-earth paths carved across open terrain under a huge sky, using Intel as human scale. Land artists like Robert Smithson and Walter De Maria left gallery rooms to carve spiral jetties and stone alignments directly into deserts and salt flats, documenting how a lone walking figure measures colossal natural space. Visual hallmarks: earthwork, aerial scale, desert, horizon. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Land Art.",
+    "conversation_url": "https://grok.com/imagine/post/f5337f7e-2a00-486b-a388-94b3511cfc01",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\land-art\\create-a-full-land-art-1960s-1970s-artwo-image-a2a4ce07e5-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:15:25.848976+00:00"
+  },
+  "light-and-space": {
+    "id": "light-and-space",
+    "name": "Light & Space Art",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Light & Space Art (1960s–Present California) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Light & Space Art: Minimal translucent frosted chambers where color exists purely as soft glowing light and immersive haze. Artists like James Turrell and Larry Bell built rooms out of resin, frosted glass, and concealed LEDs where hard corners vanish into glowing gradients of ambient color—letting light itself become a solid physical material. Visual hallmarks: ambient glow, frosted glass, haze, james turrell. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Light & Space Art.",
+    "conversation_url": "https://grok.com/imagine/post/76cbfe9d-edbc-454a-ad2a-570e0b40e0d4",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\light-and-space\\create-a-full-light-space-art-1960s-pres-image-1d535791cc-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:15:59.273980+00:00"
+  },
+  "wayang-kulit": {
+    "id": "wayang-kulit",
+    "name": "Wayang Kulit (Shadow Puppetry)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Wayang Kulit (Shadow Puppetry) (Traditional Indonesia) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Wayang Kulit (Shadow Puppetry): Pierced leather shadow-puppet filigree glowing in warm oil-lamp light behind a taut cotton screen. In traditional Javanese Wayang kulit, master artisans punch thousands of delicate lacy filigree holes into buffalo hide and paint it in gold and crimson. Held against a backlit cotton screen with bamboo rods, it casts dramatic perforated silhouettes. Visual hallmarks: shadow puppet, filigree, backlit screen, leather. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Wayang Kulit (Shadow Puppetry).",
+    "conversation_url": "https://grok.com/imagine/post/88706b0e-a1b4-476d-934e-708a227f97bc",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\wayang-kulit\\create-a-full-wayang-kulit-shadow-puppet-image-9487399fc2-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:16:34.056470+00:00"
+  },
+  "stop-motion": {
+    "id": "stop-motion",
+    "name": "Stop-Motion Puppet Miniature",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Stop-Motion Puppet Miniature (1930s–Present Cinema) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Stop-Motion Puppet Miniature: Handcrafted cloth-and-silicone miniature puppet photographed on a built tabletop set with shallow lens blur. Stop-motion studios sculpt physical puppets at 1:6 scale using real miniature stitches, matte resin faces, tiny wire armatures, and practical spotlighting—so shallow camera depth of field makes every real thread look charmingly tactile. Visual hallmarks: miniature set, fabric weave, tilt shift, tactile. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Stop-Motion Puppet Miniature.",
+    "conversation_url": "https://grok.com/imagine/post/ea1f127b-2e70-4e2c-9685-381494fc6c95",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\stop-motion\\create-a-full-stop-motion-puppet-miniatu-image-1f60134a53-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:17:09.977762+00:00"
+  },
+  "ballets-russes-stage-design": {
+    "id": "ballets-russes-stage-design",
+    "name": "Ballets Russes Stage Design",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Ballets Russes Stage Design (1909–1929 Paris) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Ballets Russes Stage Design: Lush painted theatrical backcloth, raked wooden stage planks, and vivid crimson-and-gold footlights. Léon Bakst and Natalia Goncharova turned early 20th-century ballet into dazzling total-art spectacle—combining jewel-rich Orientalist painted backdrops, steeply tilted floorboards, dramatic colored footlights, and ornamental proscenium wings. Visual hallmarks: theatrical backdrop, footlights, vivid color, stage. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Ballets Russes Stage Design.",
+    "conversation_url": "https://grok.com/imagine/post/bec30351-6d98-4380-afc6-37d0a435e6b0",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\ballets-russes-stage-design\\create-a-full-ballets-russes-stage-desig-image-be7caa4073-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:17:47.750858+00:00"
+  },
+  "kinetic-sculpture": {
+    "id": "kinetic-sculpture",
+    "name": "Kinetic Sculpture",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Kinetic Sculpture (1930s–Present) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Kinetic Sculpture: Polished suspended metal arcs and turning discs catching cool gallery light around Intel's café afternoon. Alexander Calder and kinetic sculptors turned steel wire, counterweights, and mirrored discs into moving aerial art. Reflections flicker across chrome planes while subtle motion blur captures balanced elements turning slowly in air. Visual hallmarks: hanging mobile, chrome, reflections, motion. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Kinetic Sculpture.",
+    "conversation_url": "https://grok.com/imagine/post/61ddf097-3068-4ac7-9aa3-c7c780494dd2",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\kinetic-sculpture\\create-a-full-kinetic-sculpture-1930s-pr-image-1b5b8531c4-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:18:24.801175+00:00"
+  },
+  "pixel-art": {
+    "id": "pixel-art",
+    "name": "Pixel Art (Studio Craft)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Pixel Art (Studio Craft) (Indie & Modern Pixel Art) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Pixel Art (Studio Craft): Hand-placed pixel clusters with crisp anti-aliased edges, custom dithering, and nostalgic arcade charm. Modern pixel art keeps the crisp pixel grid visible as an artistic choice rather than a hardware accident. Artists place every single pixel intentionally—using clean 1-pixel outlines, hue-shifted shadows, and checkerboard dithering to smooth gradients. Visual hallmarks: pixel grid, sprite, dithering, isometric. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Pixel Art (Studio Craft).",
+    "conversation_url": "https://grok.com/imagine/post/56ea23ee-76e8-4ffb-91a3-d33d65d7e3c8",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\pixel-art\\create-a-full-pixel-art-studio-craft-ind-image-3a8999af24-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:18:59.051448+00:00"
+  },
+  "stylized-3d-rendering": {
+    "id": "stylized-3d-rendering",
+    "name": "Stylized 3D Rendering",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Stylized 3D Rendering (Modern Stylized Games) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Stylized 3D Rendering: Smooth sculpted 3D character mesh with hand-painted textures, soft ambient occlusion, and crisp rim lighting. Games like Overwatch, Arcane, or modern stylized RPGs avoid hyper-real skin pores in favor of clean 3D silhouette shapes, hand-painted brush texture maps, soft shadow contact (ambient occlusion), and bright edge rim lights. Visual hallmarks: hand-painted texture, rim light, soft ao, 3d character. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Stylized 3D Rendering.",
+    "conversation_url": "https://grok.com/imagine/post/9291cb58-4e99-45f2-910a-2731ea7fa9a9",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\stylized-3d-rendering\\create-a-full-stylized-3d-rendering-mode-image-eddfc17c99-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:19:35.390878+00:00"
+  },
+  "nes-era": {
+    "id": "nes-era",
+    "name": "8-Bit NES Era (c. 1985)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full 8-Bit NES Era (c. 1985) (1983–1990 (8-Bit)) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic 8-Bit NES Era (c. 1985): Strict 256×240 pixel grid, chunky nearest-neighbor blocks, repeating 16×16 tiles, and tiny 3-color sprite limits. The original Nintendo (NES) could only draw a handful of colors per 16×16 tile and limited character sprites to 3 colors plus transparent—forcing pixel artists to use black outlines and flat unshaded color blocks over repeating brick and window tiles. Visual hallmarks: 256x240, 4-color sprite, tile grid, 8-bit. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of 8-Bit NES Era (c. 1985).",
+    "conversation_url": "https://grok.com/imagine/post/ba06a4b2-a862-432f-a348-c310758bb972",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\nes-era\\create-a-full-8-bit-nes-era-c-1985-1983--image-a1e3974d8a-1.jpg",
+    "webp_size": [
+      780,
+      680
+    ],
+    "timestamp": "2026-12-04T11:20:12.873636+00:00"
+  },
+  "snes-era": {
+    "id": "snes-era",
+    "name": "16-Bit SNES Era (c. 1992)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full 16-Bit SNES Era (c. 1992) (1990–1996 (16-Bit)) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic 16-Bit SNES Era (c. 1992): Rich 16-bit pixel art with multi-step shading ramps, distant parallax rooftops, and receding Mode-7 pavement. The Super Nintendo jumped to 15 colors per sprite palette, letting artists shade Intel's crimson skirt with 3–4 smooth color steps while pushing paler, lower-contrast city buildings onto separate parallax background layers. Visual hallmarks: 16-bit, parallax, shading ramp, mode 7. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of 16-Bit SNES Era (c. 1992).",
+    "conversation_url": "https://grok.com/imagine/post/f0c4db04-813b-4c41-8c38-942e80ec1daa",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\snes-era\\create-a-full-16-bit-snes-era-c-1992-199-image-0c940c2462-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:20:51.193972+00:00"
+  },
+  "ps1-2d": {
+    "id": "ps1-2d",
+    "name": "PlayStation 1 Era 2D (c. 1997)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full PlayStation 1 Era 2D (c. 1997) (1995–1999 (32-Bit 2D)) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic PlayStation 1 Era 2D (c. 1997): Crisp painted 2D sprite walking across a moody, compressed pre-rendered 3D city backdrop. Late-90s PlayStation classics paired a crisp 2D character sprite with richly lit pre-rendered 3D background plates baked from workstation renders—complete with subtle 15-bit color banding and ordered dithering in skies. Visual hallmarks: pre-rendered backdrop, ordered dither, 15-bit color, 320x240. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of PlayStation 1 Era 2D (c. 1997).",
+    "conversation_url": "https://grok.com/imagine/post/a8f2f9f7-c1d3-43b4-9c53-d0c0af1612dd",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\ps1-2d\\create-a-full-playstation-1-era-2d-c-199-image-b24fbe6fb7-1.jpg",
+    "webp_size": [
+      780,
+      585
+    ],
+    "timestamp": "2026-12-04T11:21:45.714474+00:00"
+  },
+  "ps1-3d-lowpoly": {
+    "id": "ps1-3d-lowpoly",
+    "name": "PlayStation 1 Low-Poly 3D (FF7 Era)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full PlayStation 1 Low-Poly 3D (FF7 Era) (1997 (Early 3D)) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic PlayStation 1 Low-Poly 3D (FF7 Era): Blocky 300–800 triangle character geometry, crisp pixel textures, and charmingly faceted 1997 polygon joints. Original PlayStation hardware lacked floating-point texture correction and dynamic lighting, pushing character budgets to roughly 300–800 triangles. Artists painted shadows right onto low-res 256×256 textures wrapped over chunky faceted meshes. Visual hallmarks: low poly, flat shaded, affine warp, ff7. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of PlayStation 1 Low-Poly 3D (FF7 Era).",
+    "conversation_url": "https://grok.com/imagine/post/b7cd5b70-10ab-45d3-8bf2-2f3772e087cb",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\ps1-3d-lowpoly\\create-a-full-playstation-1-low-poly-3d--image-6170fb0985-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:22:20.410620+00:00"
+  },
+  "doa-era-3d": {
+    "id": "doa-era-3d",
+    "name": "Dreamcast / Dead or Alive Era 3D (c. 1999)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full Dreamcast / Dead or Alive Era 3D (c. 1999) (1998–2002 (Arcade / 128-Bit)) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic Dreamcast / Dead or Alive Era 3D (c. 1999): Smooth 10k-polygon arcade 3D character with glossy per-vertex highlights and layered alpha-card hair strands. Arcade boards and Sega Dreamcast multiplied polygon budgets tenfold (~10,000 triangles), enabling smooth skinned limbs, clean 512px textures, crisp glossy vertex highlights, and layered semi-transparent 'alpha card' hair wisps. Visual hallmarks: 10k polys, gouraud, specular sheen, alpha hair. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of Dreamcast / Dead or Alive Era 3D (c. 1999).",
+    "conversation_url": "https://grok.com/imagine/post/3d3b49ef-77a0-4976-a411-6bc68ebadbc3",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\doa-era-3d\\create-a-full-dreamcast-dead-or-alive-er-image-d75d2385de-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:22:55.043899+00:00"
+  },
+  "ps3-ps4-era-3d": {
+    "id": "ps3-ps4-era-3d",
+    "name": "PS3 / PS4 Era 3D (c. 2013)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full PS3 / PS4 Era 3D (c. 2013) (2008–2018 (HD Console)) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic PS3 / PS4 Era 3D (c. 2013): High-poly HD character with normal-mapped fabric weave, baked ambient occlusion, bloom, and cinematic bokeh. HD console eras jumped to 50,000–100,000 triangles and introduced normal maps (faking fine embroidery bumps without extra geometry), physically based roughness, soft screen-space ambient occlusion in creases, and cinematic depth-of-field blur. Visual hallmarks: normal maps, pbr, ambient occlusion, depth of field. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of PS3 / PS4 Era 3D (c. 2013).",
+    "conversation_url": "https://grok.com/imagine/post/1f31b2cc-6667-486b-99db-e245d6730ff5",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\ps3-ps4-era-3d\\create-a-full-ps3-ps4-era-3d-c-2013-2008-image-c61b80c2cd-1.jpg",
+    "webp_size": [
+      780,
+      439
+    ],
+    "timestamp": "2026-12-04T11:23:30.599789+00:00"
+  },
+  "ps5-era-raytracing": {
+    "id": "ps5-era-raytracing",
+    "name": "PS5 Era 3D with Ray Tracing (Modern)",
+    "ref": "@Intel",
+    "pose_ref": "images/ref-pose.jpg",
+    "prompt": "Create a full PS5 Era 3D with Ray Tracing (Modern) (2020s (Current-Gen Ray Tracing)) artwork of the character from @Intel (long flowing light-blue hair, sapphire-and-gold crown, sapphire drop earrings, royal-blue imperial military coat with gold-fringed epaulettes, white gloves, small Intel Inside emblem near skirt hem) in the exact seated pose, joyful eyes-closed laughing expression, crossed legs, outdoor autumn café table, tall glass of golden amber drink, and sunlit autumn street background from the uploaded pose reference image. COMPLETELY transform the entire picture—character, clothing, café table, glass, and autumn street background—into authentic PS5 Era 3D with Ray Tracing (Modern): Path-traced wet pavement reflections, warm bounce lighting, strand-groom hair, and photoreal subsurface skin. Current-gen ray tracing simulates actual light rays bouncing off wet flagstones, passing through glass display panes, and scattering subtly beneath skin (subsurface scattering)—producing physically accurate global illumination across every inch of the street. Visual hallmarks: ray tracing, global illumination, subsurface, 4k. Do not leave default modern anime lineart unless this style itself is anime or manga; commit 100% to the authentic texture, medium, lighting, and rendering rules of PS5 Era 3D with Ray Tracing (Modern).",
+    "conversation_url": "https://grok.com/imagine/post/9d1373ee-3588-44e0-8b3d-a801ab51bef7",
+    "raw_file": "B:\\silicon_wars_anime_girls\\tmp\\intel-grok-raw\\ps5-era-raytracing\\create-a-full-ps5-era-3d-with-ray-tracin-image-ac06ffb583-1.jpg",
+    "webp_size": [
+      780,
+      1170
+    ],
+    "timestamp": "2026-12-04T11:24:06.841346+00:00"
+  }
+}
