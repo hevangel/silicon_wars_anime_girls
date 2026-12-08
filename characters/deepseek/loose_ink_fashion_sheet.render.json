@@ -1,0 +1,23 @@
+{
+  "provider": "Gemini Web via AAO web image gemini",
+  "model": "Gemini Images default (version unavailable)",
+  "seed": null,
+  "style": "loose_ink_fashion",
+  "style_template": {
+    "path": "prompts/templates/loose_ink_fashion.txt",
+    "sha256": "577df3db552d707abc74e33b4089a2f9905de3dfccd1e091990317a9f380981e"
+  },
+  "identity_reference": {
+    "path": "characters/deepseek/character_sheet.png",
+    "sha256": "145e7b861593bbff09c6098a7186208efaead3f2058ee7e0c6d8c7164c99b8fd",
+    "continuity": "characters/deepseek/continuity.yaml"
+  },
+  "prompt": "Repaint only the rendering of this exact DeepSeek model sheet in light, gestural black ink and Japanese watercolor washes on white paper. Image edit, tightly trace the entire sheet. Preserve the exact head, facial features, poses, age and body proportions in all seven views. Keep the original navy hair and bun ornaments, royal-blue short-sleeved dress, white knee socks, blue strap shoes, school backpack and embroidered whale. Preserve the original layout, whale logo, all six palette swatches, margins and landscape format. The only lettering must be DEEPSEEK, THE BUDGET BRAINIAC, SILICON WARS, FRONT, THREE-QUARTER, SIDE, BACK, FOCUSED, QUIETLY PLEASED, DETERMINED. Leave the top margin empty and add zero new headings. Use subtle watercolor edges and broken fine ink texture.",
+  "aspect_setting": "Gemini default (prompt requests layout and proportions of the source)",
+  "output": {
+    "file": "loose_ink_fashion_sheet.jpg",
+    "width": 2752,
+    "height": 1536,
+    "sha256": "5c12d81df92dc534f19284f2d779a0b70ace1a2d58cf4a3b78245331a532141d"
+  }
+}

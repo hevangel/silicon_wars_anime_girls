@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from shutil import copyfile
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 WEBSITE = ROOT / "website"
 
 

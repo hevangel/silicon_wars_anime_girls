@@ -1,0 +1,23 @@
+{
+  "provider": "Gemini Web via AAO web image gemini",
+  "model": "Gemini Images default (version unavailable)",
+  "seed": null,
+  "style": "loose_ink_fashion",
+  "style_template": {
+    "path": "prompts/templates/loose_ink_fashion.txt",
+    "sha256": "577df3db552d707abc74e33b4089a2f9905de3dfccd1e091990317a9f380981e"
+  },
+  "identity_reference": {
+    "path": "characters/qualcomm/character_sheet.png",
+    "sha256": "7e6e7712f0eb294928b29fce4a7efb8f1090bc3592d666ae7d375675cdb68dc1",
+    "continuity": "characters/qualcomm/continuity.yaml"
+  },
+  "prompt": "Redraw the attached main Silicon Wars character model sheet in the Loose Ink Fashion style. It depicts Qualcomm, The Last-Mile Ace. Preserve the exact character from the attached sheet. Canonical identity: Athletic 19–20-year-old dispatch rider with blue eyes, a high electric-blue ponytail and gold band, one cobalt Bluetooth earbud, an asymmetric cobalt jacket with white Qualcomm shoulder panel and Snapdragon clasp, graphite utility trousers, white-and-cobalt riding sneakers, and a hard-shell hip relay kit. Match the reference sheet’s aspect ratio, margins, view count and order, full-body poses, expression portraits, palette, costume construction, silhouette, face, age and build in every view. Preserve the source headings and labels verbatim and make them clear and legible. Keep the complete sheet in frame on clean white paper, with no scenery, extra props, new costume or additional characters. Rendering direction: Japanese editorial fashion illustration; loose gestural black ink linework, thin variable pen strokes, overlapping and incomplete contours, delicate minimalist anime faces, elegant fashion proportions appropriate to canonical age and physique, expressive folds, irregular watercolor-like color blocking, selective coloring with small gaps and occasional color outside outlines, unpainted white paper, muted neutrals and signature accent colors, minimal shading, ample negative space, sparse abstract shapes or suggestive café/urban scenery, intentionally unfinished sketchbook appearance. Avoid these rendering treatments: Photorealism, 3D rendering, polished cel shading, thick uniform outlines, clean vector art, heavy gradients, excess detail, glossy digital painting, fully rendered background, perfectly filled color regions, rigid symmetrical poses. Maintain the sheet grid and neutral turnaround poses even when the ink treatment is gestural. Match the actual costume and signature colors of the source, using paper gaps and washes to lighten the image.",
+  "aspect_setting": "Gemini default (prompt requests layout and proportions of the source)",
+  "output": {
+    "file": "loose_ink_fashion_sheet.jpg",
+    "width": 2528,
+    "height": 1696,
+    "sha256": "8aa59b816b1f3d14d033f7da5aaef15d886a2c89d5ab0a916fd116e8a27d9b8f"
+  }
+}

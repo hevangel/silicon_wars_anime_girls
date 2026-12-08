@@ -42,7 +42,9 @@
     throw error;
   }
 
-  const { behavior, assetTypes } = site;
+  const { behavior } = site;
+  const assetTypes = site.assetTypes.filter((type) =>
+    !type.optional || characters.some((character) => character.artwork?.[type.id]));
   const assetUrl = (path) => site.paths.assetBase + path;
 
   // Static copy ---------------------------------------------------------------
@@ -353,6 +355,7 @@
       };
       artwork.alt = `${character.name} ${type.altLabel}`;
       const path = character.artwork?.[type.id];
+      sheetCard.hidden = Boolean(type.optional && !path);
       if (!path) {
         artwork.removeAttribute("src");
         return;

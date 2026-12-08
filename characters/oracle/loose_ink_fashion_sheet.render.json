@@ -1,0 +1,23 @@
+{
+  "provider": "Gemini Web via AAO web image gemini",
+  "model": "Gemini Images default (version unavailable)",
+  "seed": null,
+  "style": "loose_ink_fashion",
+  "style_template": {
+    "path": "prompts/templates/loose_ink_fashion.txt",
+    "sha256": "577df3db552d707abc74e33b4089a2f9905de3dfccd1e091990317a9f380981e"
+  },
+  "identity_reference": {
+    "path": "characters/oracle/character_sheet.png",
+    "sha256": "6054ab074b1528b0063b4392a328ea651165ec749c6d0dcf9f9f4f9fb79efb02",
+    "continuity": "characters/oracle/continuity.yaml"
+  },
+  "prompt": "Image edit of the attached sheet. Preserve the exact Oracle faces, expressions, age, proportions, poses and four standing views. Preserve the sculpted warm auburn hair in all views, saturated ruby-scarlet blazer, black business dress with a pencil hem, dark sheer tights, black heels, red glasses and original gold earrings. Use light gestural ink, small white-paper gaps, translucent paper-grain watercolor and delicate variable outlines while keeping auburn hair and recognizably red blazer. Keep all original captions and palette chips exactly in place. The six chips remain unlabeled. No extra writing or new details. Repaint the rendering only. Match the attached landscape format.",
+  "aspect_setting": "Gemini default (prompt requests layout and proportions of the source)",
+  "output": {
+    "file": "loose_ink_fashion_sheet.jpg",
+    "width": 2528,
+    "height": 1696,
+    "sha256": "61366860fce4fd6947e32b2a2127424f041b90f33d04833e31616b3201629bca"
+  }
+}
