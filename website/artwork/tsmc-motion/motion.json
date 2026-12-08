@@ -3960,7 +3960,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l12/mc-l12-g02/mc-l12-g02-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/mc-l12-g02-v01.mp4"
       },
       {
        "job": "mc-l12-g02-v02",
@@ -4002,7 +4008,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l12/mc-l12-g02/mc-l12-g02-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/mc-l12-g02-v02.mp4"
       },
       {
        "job": "mc-l12-g02-v03",
@@ -4044,7 +4056,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l12/mc-l12-g02/mc-l12-g02-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 7.0,
+       "source": "clips/mc-l12-g02-v03.mp4"
       },
       {
        "job": "mc-l12-g02-v04",
@@ -4086,7 +4104,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l12/mc-l12-g02/mc-l12-g02-v04.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 7.5,
+       "source": "clips/mc-l12-g02-v04.mp4"
       }
      ]
     }
@@ -4145,7 +4169,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l13/mc-l13-g01/mc-l13-g01-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 1280,
+       "duration": 9.0,
+       "source": "clips/mc-l13-g01-v01.mp4"
       },
       {
        "job": "mc-l13-g01-v02",
@@ -4187,7 +4217,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l13/mc-l13-g01/mc-l13-g01-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 1280,
+       "duration": 6.0,
+       "source": "clips/mc-l13-g01-v02.mp4"
       },
       {
        "job": "mc-l13-g01-v03",
@@ -12725,8 +12761,8 @@
   "lessons": 40,
   "groups": 81,
   "jobs": 263,
-  "produced": 75,
-  "pending": 188,
+  "produced": 81,
+  "pending": 182,
   "controls": 10
  }
 }
