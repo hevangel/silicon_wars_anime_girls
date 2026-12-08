@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <meta name="description" content="108 two-tag camera angle and composition prompts demonstrated with Apple (The Silver Perfectionist), paired side-by-side with clipped original pose references and generated via Gemini Web.">
+  <title>Apple: 108 Camera Angles &amp; Poses (Gemini) — Silicon Wars</title>
+  <link rel="icon" href="../../comics/chip.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to 108 poses</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="brand" href="../../../">
+        <img src="../../comics/chip.svg" width="24" height="24" alt="">
+        <span>Silicon Wars</span>
+      </a>
+      <nav class="site-bar__nav" aria-label="Breadcrumb">
+        <a href="../">← Artwork</a>
+        <button type="button" id="themeToggle" class="pill-btn" aria-pressed="false">Dark gallery</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">Composition Atlas · Gemini Web · 9 Sheets · 108 Poses</p>
+        <h1 id="hero-title">Apple: <span>108 Angles &amp; Poses.</span></h1>
+        <p class="hero__lead">
+          Combining <strong>two camera/angle tags</strong> with a concrete pose and location breaks AI art out of monotonous standing shots. Every plate below pairs the clipped original pose reference from
+          <a href="https://x.com/comback_nao6/status/2130044687297749092" target="_blank" rel="noopener noreferrer">ナオミチ (@comback_nao6)</a>
+          with a dedicated <strong>Gemini Web</strong> illustration of <strong>Apple — The Silver Perfectionist</strong>, generated one pose per image using her official character sheet as reference.
+        </p>
+
+        <div class="hero__stats" id="heroStats" aria-live="polite">
+          <div class="stat-card">
+            <span class="stat-val" id="statTotal">108</span>
+            <span class="stat-label">Angle Prompts</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val" id="statGenerated">0</span>
+            <span class="stat-label">Apple Renders</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val">9</span>
+            <span class="stat-label">Reference Sheets</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__anchor" aria-label="Apple character reference">
+        <figure class="anchor-card">
+          <img src="images/ref-apple-sheet.webp" alt="Apple official Silicon Wars character turnaround sheet showing her silver-gray layered bob, slate blue-gray eyes, tailored white lab coat over black turtleneck, white trousers, black loafers, and silver Apple-logo pendant.">
+          <figcaption>
+            <strong>Character Anchor · Apple</strong> — Pale silver-gray bob, white lab coat, black turtleneck, white trousers, black loafers, and silver Apple pendant held constant across all 108 poses.
+          </figcaption>
+        </figure>
+      </aside>
+    </section>
+
+    <section class="controls" aria-label="Filter and search poses">
+      <div class="controls__row">
+        <label class="search-box" for="searchInput">
+          <span class="sr-only">Search poses, tags, Japanese labels, or scenes</span>
+          <input id="searchInput" type="search" placeholder="Search #1–108, tags (fisheye, bokeh, dutch angle, from below), or scene…">
+        </label>
+
+        <div class="view-group" role="group" aria-label="Display mode">
+          <button type="button" class="view-btn is-active" data-view="compare">Side-by-Side</button>
+          <button type="button" class="view-btn" data-view="apple">Apple Only</button>
+          <button type="button" class="view-btn" data-view="sheets">Original 9 Sheets</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group" id="categoryFilters" role="group" aria-label="Filter by composition category"></div>
+        <div class="sheet-group" id="sheetFilters" role="group" aria-label="Filter by reference sheet"></div>
+      </div>
+
+      <p class="status-line" id="statusLine" aria-live="polite"></p>
+    </section>
+
+    <section id="poseGrid" class="pose-grid" aria-label="108 pose gallery"></section>
+    <section id="sheetsGrid" class="sheets-grid" hidden aria-label="Original 9 reference sheets"></section>
+  </main>
+
+  <dialog id="poseDialog" class="modal" aria-labelledby="modalTitle">
+    <div class="modal__shell">
+      <header class="modal__head">
+        <div>
+          <p class="modal__kicker" id="modalKicker"></p>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <div class="modal__nav">
+          <button type="button" id="prevBtn" class="icon-btn" title="Previous pose (←)">← Prev</button>
+          <button type="button" id="nextBtn" class="icon-btn" title="Next pose (→)">Next →</button>
+          <button type="button" id="closeModalBtn" class="icon-btn icon-btn--close" aria-label="Close dialog">✕</button>
+        </div>
+      </header>
+
+      <div class="modal__body">
+        <div class="modal__compare">
+          <figure class="compare-pane">
+            <span class="pane-badge">Original Clip · Ref</span>
+            <img id="modalRefImg" src="" alt="">
+          </figure>
+          <figure class="compare-pane compare-pane--apple">
+            <span class="pane-badge pane-badge--apple">Apple · Gemini Web</span>
+            <img id="modalAppleImg" src="" alt="">
+            <div id="modalApplePlaceholder" class="apple-placeholder" hidden>
+              <span>Generation queued</span>
+            </div>
+          </figure>
+        </div>
+
+        <div class="modal__details">
+          <div class="detail-meta">
+            <span class="tag-pill" id="modalCategory"></span>
+            <span class="ja-label" id="modalJa"></span>
+          </div>
+
+          <div class="detail-block">
+            <h3>Scene &amp; Pose Direction</h3>
+            <p id="modalScene"></p>
+          </div>
+
+          <div class="detail-block">
+            <div class="prompt-head">
+              <h3>Full Gemini Prompt</h3>
+              <button type="button" id="modalCopyBtn" class="pill-btn">Copy prompt</button>
+            </div>
+            <pre class="prompt-code" id="modalPrompt"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>Fictional fan art unaffiliated with the companies depicted. Pose taxonomy adapted from <a href="https://x.com/comback_nao6/status/2130044687297749092" target="_blank" rel="noopener noreferrer">@comback_nao6</a>.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
