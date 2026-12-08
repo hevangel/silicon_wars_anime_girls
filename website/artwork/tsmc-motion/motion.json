@@ -3349,7 +3349,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l11/mc-l11-g01/mc-l11-g01-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/mc-l11-g01-v01.mp4"
       },
       {
        "job": "mc-l11-g01-v02",
@@ -3391,7 +3397,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l11/mc-l11-g01/mc-l11-g01-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/mc-l11-g01-v02.mp4"
       },
       {
        "job": "mc-l11-g01-v03",
@@ -3433,7 +3445,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l11/mc-l11-g01/mc-l11-g01-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/mc-l11-g01-v03.mp4"
       },
       {
        "job": "mc-l11-g01-v04",
@@ -3475,7 +3493,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l11/mc-l11-g01/mc-l11-g01-v04.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/mc-l11-g01-v04.mp4"
       }
      ]
     },
@@ -3526,7 +3550,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l11/mc-l11-g02/mc-l11-g02-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/mc-l11-g02-v01.mp4"
       },
       {
        "job": "mc-l11-g02-v02",
@@ -3568,7 +3598,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l11/mc-l11-g02/mc-l11-g02-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/mc-l11-g02-v02.mp4"
       },
       {
        "job": "mc-l11-g02-v03",
@@ -12653,8 +12689,8 @@
   "lessons": 40,
   "groups": 81,
   "jobs": 263,
-  "produced": 63,
-  "pending": 200,
+  "produced": 69,
+  "pending": 194,
   "controls": 10
  }
 }
