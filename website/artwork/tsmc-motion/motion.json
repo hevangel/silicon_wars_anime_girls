@@ -5657,7 +5657,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l16/md-l16-g02/md-l16-g02-v04.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/md-l16-g02-v04.mp4"
       }
      ]
     },
@@ -5756,7 +5762,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l16/md-l16-g03/md-l16-g03-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/md-l16-g03-v02.mp4"
       }
      ]
     }
@@ -5815,7 +5827,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l17/md-l17-g01/md-l17-g01-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/md-l17-g01-v01.mp4"
       },
       {
        "job": "md-l17-g01-v02",
@@ -5857,7 +5875,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l17/md-l17-g01/md-l17-g01-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/md-l17-g01-v02.mp4"
       },
       {
        "job": "md-l17-g01-v03",
@@ -5899,7 +5923,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l17/md-l17-g01/md-l17-g01-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.5,
+       "source": "clips/md-l17-g01-v03.mp4"
       }
      ]
     },
@@ -5950,7 +5980,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l17/md-l17-g02/md-l17-g02-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/md-l17-g02-v01.mp4"
       },
       {
        "job": "md-l17-g02-v02",
@@ -12911,8 +12947,8 @@
   "lessons": 40,
   "groups": 81,
   "jobs": 263,
-  "produced": 106,
-  "pending": 157,
+  "produced": 112,
+  "pending": 151,
   "controls": 10
  }
 }
