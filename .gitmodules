@@ -13,3 +13,6 @@
 [submodule "external/ComfyUI-PH3-Manga"]
 	path = external/ComfyUI-PH3-Manga
 	url = https://github.com/sepiablue-ai/ComfyUI-PH3-Manga.git
+[submodule "external/poseify"]
+	path = external/poseify
+	url = https://github.com/iamtyroon/poseify.git
