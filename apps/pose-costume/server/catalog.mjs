@@ -2,7 +2,7 @@ import { readFile, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const root = fileURLToPath(new URL('../../', import.meta.url));
+export const root = fileURLToPath(new URL('../../../', import.meta.url));
 export const upstream = path.join(root, 'external/open-pose-costume');
 const exists = async (file) => { try { await access(file); return true; } catch { return false; } };
 const localized = (text) => ({ en: text, zh: text });

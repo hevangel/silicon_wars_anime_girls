@@ -1,5 +1,5 @@
 import type { Lang, Reference } from './types';
-import vocabulary from '../../external/open-pose-costume/data/vocabulary.json';
+import vocabulary from '../../../external/open-pose-costume/data/vocabulary.json';
 
 export type View = 'all' | 'pose' | 'costume' | 'character' | 'saved' | 'studio';
 export type Sort = 'curated' | 'name' | 'code';

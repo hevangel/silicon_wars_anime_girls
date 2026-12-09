@@ -34,14 +34,14 @@ py -m http.server 8000
 ```
 
 Then open:
-- **Original downloaded site:** `http://localhost:8000/cell_editor/site/`
-- **Reusable Cel Studio app:** `http://localhost:8000/cell_editor/app/`
+- **Original downloaded site:** `http://localhost:8000/apps/cell_editor/site/`
+- **Reusable Cel Studio app:** `http://localhost:8000/apps/cell_editor/app/`
 
 To render an offline H.264 MP4 (with bloom, vignette, and audio) from any project:
 
 ```powershell
-.venv\Scripts\python.exe cell_editor/tools/render_video.py `
-  --project cell_editor/projects/manzai/project.json `
+.venv\Scripts\python.exe apps/cell_editor/tools/render_video.py `
+  --project apps/cell_editor/projects/manzai/project.json `
   --output tmp/manzai_render.mp4
 ```
 

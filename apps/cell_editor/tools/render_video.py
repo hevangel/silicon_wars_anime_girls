@@ -7,8 +7,8 @@ background-matched lighting grade, anime diffusion bloom (撮影), and warm vign
 and encodes an H.264 MP4 (or exports a single preview PNG with --frame N).
 
 Usage:
-  python cell_editor/tools/render_video.py --project cell_editor/projects/manzai/project.json --output out.mp4
-  python cell_editor/tools/render_video.py --project cell_editor/projects/manzai/project.json --frame 12 --output preview.png
+  python apps/cell_editor/tools/render_video.py --project apps/cell_editor/projects/manzai/project.json --output out.mp4
+  python apps/cell_editor/tools/render_video.py --project apps/cell_editor/projects/manzai/project.json --frame 12 --output preview.png
 """
 
 from __future__ import annotations

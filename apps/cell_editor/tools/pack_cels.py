@@ -3,8 +3,8 @@
 pack_cels.py — Tight-crop transparent anime cels to WebP and emit offset metadata.
 
 Usage:
-  python cell_editor/tools/pack_cels.py --input raw_cels/ --output projects/my_ep/
-  python cell_editor/tools/pack_cels.py --input raw_cels/ --output projects/my_ep/ --chroma-key 00ff00 --tolerance 70
+  python apps/cell_editor/tools/pack_cels.py --input raw_cels/ --output projects/my_ep/
+  python apps/cell_editor/tools/pack_cels.py --input raw_cels/ --output projects/my_ep/ --chroma-key 00ff00 --tolerance 70
 """
 
 from __future__ import annotations

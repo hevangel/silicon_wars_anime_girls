@@ -24,7 +24,7 @@ per-frame color shift) numerically instead of by eye:
    jitter on every lip-sync swap, however good it looks alone.
 
 Usage:
-  python measure_cels.py --assets cell_editor/site/a --xs cell_editor/site/xs.json \
+  python measure_cels.py --assets apps/cell_editor/site/a --xs apps/cell_editor/site/xs.json \
       --canonical R=c_keyR --canonical S=c_keyS \
       --char R=c_keyR,c_R_* --char S=c_keyS,c_S_* \
       --pair c_R_hmm__m_open=c_R_hmm --pair c_keyS__blink=c_keyS

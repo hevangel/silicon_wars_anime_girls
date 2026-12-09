@@ -4,7 +4,7 @@ render_screen.py — Perspective-warp a 2D monitor/HUD image into a 4-corner qua
 on the master canvas, tight-crop to WebP, and print its [x, y] offset.
 
 Usage:
-  python cell_editor/tools/render_screen.py \
+  python apps/cell_editor/tools/render_screen.py \
     --image my_hud.png \
     --quad 626,238,1093,209,1080,492,613,505 \
     --canvas 1672x941 \

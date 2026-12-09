@@ -9,11 +9,12 @@ These submodules pin the default-branch commits verified when the production lay
 | `external/open-pose-costume` | `main` | [`578461c57598`](https://github.com/hongye007/open-pose-costume/commit/578461c575987ef1a4223fdac3144692d1c123e6) |
 | `external/open-pose-costume-skill` | `main` | [`5004fbdb4248`](https://github.com/hongye007/open-pose-costume-skill/commit/5004fbdb42487cdfe95351b6a41ee11938b33a23) |
 | `external/ComfyUI-PH3-Manga` | `main` | [`41ad375f58b4`](https://github.com/sepiablue-ai/ComfyUI-PH3-Manga/commit/41ad375f58b482da98389f4ad4fc363845f26bd1) |
+| `external/poseify` | `main` | [`93a7128a059b`](https://github.com/iamtyroon/poseify/commit/93a7128a059bde66817cd4fcd7e7771c1e293404) |
 
 Initialize the smaller tools together.
 
 ```sh
-git submodule update --init --depth 1 -- external/manga-studio external/comic-pipeline external/open-pose-costume-skill
+git submodule update --init --depth 1 -- external/manga-studio external/comic-pipeline external/open-pose-costume-skill external/poseify
 ```
 
 Initialize the pose and costume reference library separately when needed. Its upstream reports about 2.5 GB of repository data, so allow for a large download and checkout.

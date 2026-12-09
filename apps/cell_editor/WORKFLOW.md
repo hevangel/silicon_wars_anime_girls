@@ -46,7 +46,7 @@ For each character (read their profile in `characters/INDEX.md` first for *Silic
 Run `pack_cels.py` to chroma-key (if needed), tight-crop every cel to its minimal bounding box, save optimized `.webp` files into `<project>/a/`, and generate `offsets.json`:
 
 ```powershell
-.venv\Scripts\python.exe cell_editor/tools/pack_cels.py `
+.venv\Scripts\python.exe apps/cell_editor/tools/pack_cels.py `
   --input projects/my_ep/raw_cels `
   --output projects/my_ep `
   --width 1672 --height 941 `
@@ -58,7 +58,7 @@ Run `pack_cels.py` to chroma-key (if needed), tight-crop every cel to its minima
 If your scene has a monitor, chart, or benchmark display, design the 2D UI cleanly (HTML/Canvas/Figma/Python), then warp it into the monitor's 4 corners on the background plate:
 
 ```powershell
-.venv\Scripts\python.exe cell_editor/tools/render_screen.py `
+.venv\Scripts\python.exe apps/cell_editor/tools/render_screen.py `
   --image projects/my_ep/raw_screens/bench_v1.png `
   --quad 626,238,1093,209,1080,492,613,505 `
   --canvas 1672x941 `
@@ -70,7 +70,7 @@ Record the printed `offset=[x, y]` in `offsets.json` under `"screen_bench_a"`.
 Run `build_xsheet.py` to analyze the per-character audio envelopes, enforce 2-frame holds (`2コマ打ち`), insert blinks and in-betweens, mix `voice.mp3`, and emit the studio manifest:
 
 ```powershell
-.venv\Scripts\python.exe cell_editor/tools/build_xsheet.py `
+.venv\Scripts\python.exe apps/cell_editor/tools/build_xsheet.py `
   --script projects/my_ep/script.json `
   --offsets projects/my_ep/offsets.json `
   --output projects/my_ep
@@ -78,12 +78,12 @@ Run `build_xsheet.py` to analyze the per-character audio envelopes, enforce 2-fr
 
 ### Stage 7 — Interactive QA in Cel Studio & Final Video Render
 1. Start a local server (`py -m http.server 8000`) and open:
-   `http://localhost:8000/cell_editor/app/?project=../projects/my_ep/project.json`
+   `http://localhost:8000/apps/cell_editor/app/?project=../projects/my_ep/project.json`
 2. Scrub the X-sheet, step `±2f` with Arrow keys, toggle **3D Explode View** to inspect layer registration & alpha edges, and test background lighting plates.
 3. Export a crisp 24fps H.264 MP4 with full anime photography (bloom + vignette + mixed audio):
 
 ```powershell
-.venv\Scripts\python.exe cell_editor/tools/render_video.py `
+.venv\Scripts\python.exe apps/cell_editor/tools/render_video.py `
   --project projects/my_ep/project.json `
   --output projects/my_ep/final.mp4
 ```

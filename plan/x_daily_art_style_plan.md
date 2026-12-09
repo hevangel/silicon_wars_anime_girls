@@ -11,7 +11,7 @@ Daily posting schedule featuring one art style per day across **Microsoft**, **A
 - **Suggested Post Copy:**
   `Day [N]: [Style Name] — Microsoft, ARM, TSMC & Broadcom #what_if_ai_companies_are_anime_girls`
 - **Coverage:** 22 styles exist across all 4 characters in `website/artwork/`. (`doa-era-3d` exists for Microsoft, ARM, and Broadcom, but not TSMC, so it is omitted from the 4-character rotation.)
-- **Progress:** 12 / 22 posted.
+- **Progress:** 14 / 22 posted.
 
 ## Randomized Posting Order & Tracker
 
@@ -29,8 +29,8 @@ Daily posting schedule featuring one art style per day across **Microsoft**, **A
 | 10 | [x] Posted | Colored Pencil | website/artwork/microsoft-styles/images/pencil-studies.png | website/artwork/arm-styles/assets/colored-pencil-v01.jpg | website/artwork/tsmc-styles/art/colored-pencil/1.webp | website/artwork/broadcom-styles/images/colored-pencil-v01.webp | 2026-12-06 | https://x.com/horaceorg/status/2129378032070861293 |
 | 11 | [x] Posted | Persian Manuscript Painting | website/artwork/microsoft-styles/images/persian-manuscript-studies.webp | website/artwork/arm-styles/assets/persian-manuscript-painting-v01.jpg | website/artwork/tsmc-styles/art/persian-manuscript/1.webp | website/artwork/broadcom-styles/images/persian-manuscript-painting-v01.webp | 2026-12-06 | https://x.com/horaceorg/status/2129645549632860196 |
 | 12 | [x] Posted | Ukiyo-e | website/artwork/microsoft-styles/images/ukiyo-e-studies.webp | website/artwork/arm-styles/assets/ukiyo-e-v01.jpg | website/artwork/tsmc-styles/art/ukiyo-e/1.webp | website/artwork/broadcom-styles/images/ukiyo-e-v01.webp | 2026-12-07 | https://x.com/horaceorg/status/2130068621493940675 |
-| 13 | [ ] Pending | Soft Pastel | website/artwork/microsoft-styles/images/pastel-studies.png | website/artwork/arm-styles/assets/soft-pastel-v01.jpg | website/artwork/tsmc-styles/art/soft-pastel/1.webp | website/artwork/broadcom-styles/images/soft-pastel-v01.webp | — | — |
-| 14 | [ ] Pending | Manga Ink & Screentone | website/artwork/microsoft-styles/images/manga-studies.png | website/artwork/arm-styles/assets/manga-ink-and-screentone-v01.jpg | website/artwork/tsmc-styles/art/manga-ink/1.webp | website/artwork/broadcom-styles/images/manga-ink-and-screentone-v01.webp | — | — |
+| 13 | [x] Posted | Soft Pastel | website/artwork/microsoft-styles/images/pastel-studies.webp | website/artwork/arm-styles/assets/soft-pastel-v01.jpg | website/artwork/tsmc-styles/art/soft-pastel/1.webp | website/artwork/broadcom-styles/images/soft-pastel-v01.webp | 2026-12-08 | https://x.com/horaceorg/status/2130323348400075052 |
+| 14 | [x] Posted | Manga Ink & Screentone | website/artwork/microsoft-styles/images/manga-studies.webp | website/artwork/arm-styles/assets/manga-ink-and-screentone-v01.jpg | website/artwork/tsmc-styles/art/manga-ink/1.webp | website/artwork/broadcom-styles/images/manga-ink-and-screentone-v01.webp | 2026-12-09 | https://x.com/horaceorg/status/2130528081047953600 |
 | 15 | [ ] Pending | Anime Cel Shading | website/artwork/microsoft-styles/images/cel-studies.png | website/artwork/arm-styles/assets/anime-cel-shading-v01.jpg | website/artwork/tsmc-styles/art/anime-cel/1.webp | website/artwork/broadcom-styles/images/anime-cel-shading-v01.webp | — | — |
 | 16 | [ ] Pending | PS5 Era Raytracing | website/artwork/microsoft-styles/images/game-ps5-ray-tracing-studies.png | website/artwork/arm-styles/assets/ps5-era-raytracing-v01.jpg | website/artwork/tsmc-styles/art/ps5-raytraced/1.webp | website/artwork/broadcom-styles/images/ps5-era-raytracing.webp | — | — |
 | 17 | [ ] Pending | Watercolor | website/artwork/microsoft-styles/images/watercolor-studies.png | website/artwork/arm-styles/assets/watercolor-v01.jpg | website/artwork/tsmc-styles/art/watercolor/1.webp | website/artwork/broadcom-styles/images/watercolor-v01.webp | — | — |

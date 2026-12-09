@@ -27,8 +27,8 @@ State files (kept in --work-dir):
 
 Usage:
   # one-time: build targets.json from the scene being recast
-  python pack_to_reference.py --init-targets --assets cell_editor/site/a \
-      --xs cell_editor/site/xs.json --work-dir work/
+  python pack_to_reference.py --init-targets --assets apps/cell_editor/site/a \
+      --xs apps/cell_editor/site/xs.json --work-dir work/
 
   # pack a base pose, then its variants
   python pack_to_reference.py work/raw/c_keyR.webp c_keyR --work-dir work/

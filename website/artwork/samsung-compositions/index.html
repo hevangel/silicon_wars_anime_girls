@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1120">
+  <meta name="description" content="54 photo composition techniques across 6 volumes demonstrated with Samsung (The Everything Empress), complete with overlaid geometric composition guide lines and clipped original references.">
+  <title>Samsung: 54 Photo Compositions Guide (Gemini) — Silicon Wars</title>
+  <link rel="icon" href="../../comics/chip.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to 54 compositions</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="brand" href="../../../">
+        <img src="../../comics/chip.svg" width="24" height="24" alt="">
+        <span>Silicon Wars</span>
+      </a>
+      <nav class="site-bar__nav" aria-label="Breadcrumb">
+        <a href="../">← Artwork</a>
+        <button type="button" id="themeToggle" class="pill-btn" aria-pressed="true">Light gallery</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">Composition Atlas · Gemini Web · 6 Volumes · 54 Patterns</p>
+        <h1 id="hero-title">Samsung: <span>54 Photo Compositions.</span></h1>
+        <p class="hero__lead">
+          Good visual taste isn't magic—it's a vocabulary of <strong>54 repeatable composition patterns</strong>. Every plate below pairs the clipped composition reference from
+          <a href="https://x.com/comback_nao6/status/2127175789502144845" target="_blank" rel="noopener noreferrer">ナオミチ (@comback_nao6)</a>
+          with a dedicated <strong>Gemini Web</strong> render of <strong>Samsung — The Everything Empress</strong>, preserving the <strong>overlaid golden-yellow composition guide lines</strong> directly inside each image so you can see exactly how the eye moves.
+        </p>
+
+        <div class="hero__stats" aria-live="polite">
+          <div class="stat-card">
+            <span class="stat-val" id="statTotal">54</span>
+            <span class="stat-label">Compositions</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val" id="statGenerated">0</span>
+            <span class="stat-label">Samsung Renders</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val">6</span>
+            <span class="stat-label">Volumes</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__anchor" aria-label="Samsung character reference">
+        <figure class="anchor-card">
+          <img src="images/ref-samsung-sheet.webp" alt="Samsung official Silicon Wars character turnaround sheet showing her sleek near-black hair with sapphire daenggi ribbons, luminous white and ice-silver modern hanbok with wide sleeves and flared skirt, SAMSUNG sash, and gadget-overloaded norigae.">
+          <figcaption>
+            <strong>Character Anchor · Samsung</strong> — Luminous white &amp; ice-silver modern hanbok, sapphire circuit hems, SAMSUNG sash, gadget norigae, and indigo-black hair with sapphire daenggi ribbons.
+          </figcaption>
+        </figure>
+      </aside>
+    </section>
+
+    <section class="controls" aria-label="Filter and search compositions">
+      <div class="controls__row">
+        <label class="search-box" for="searchInput">
+          <span class="sr-only">Search compositions, Japanese names, effects, or guide lines</span>
+          <input id="searchInput" type="search" placeholder="Search #1–54, composition (Rule of Thirds, Golden Spiral, S-Curve, POV, 三分割)…">
+        </label>
+
+        <div class="view-group" role="group" aria-label="Display mode">
+          <button type="button" class="view-btn is-active" data-view="compare">Side-by-Side</button>
+          <button type="button" class="view-btn" data-view="samsung">Samsung Only</button>
+          <button type="button" class="view-btn" data-view="sheets">Original 6 Sheets</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group" id="volumeFilters" role="group" aria-label="Filter by volume"></div>
+      </div>
+
+      <p class="status-line" id="statusLine" aria-live="polite"></p>
+    </section>
+
+    <section id="compGrid" class="comp-grid" aria-label="54 compositions gallery"></section>
+    <section id="sheetsGrid" class="sheets-grid" hidden aria-label="Original 6 composition sheets"></section>
+  </main>
+
+  <dialog id="compDialog" class="modal" aria-labelledby="modalTitle">
+    <div class="modal__shell">
+      <header class="modal__head">
+        <div>
+          <p class="modal__kicker" id="modalKicker"></p>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <div class="modal__nav">
+          <button type="button" id="prevBtn" class="icon-btn" title="Previous composition (←)">← Prev</button>
+          <button type="button" id="nextBtn" class="icon-btn" title="Next composition (→)">Next →</button>
+          <button type="button" id="closeModalBtn" class="icon-btn" aria-label="Close dialog">✕</button>
+        </div>
+      </header>
+
+      <div class="modal__body">
+        <div class="modal__compare">
+          <figure class="compare-pane">
+            <span class="pane-badge">Original Clip · Ref</span>
+            <img id="modalRefImg" src="" alt="">
+          </figure>
+          <figure class="compare-pane">
+            <span class="pane-badge pane-badge--samsung">Samsung · Gemini Web</span>
+            <img id="modalSamsungImg" src="" alt="">
+            <div id="modalPlaceholder" class="samsung-placeholder" hidden>
+              <span>Generation queued</span>
+            </div>
+          </figure>
+        </div>
+
+        <div class="modal__details">
+          <div class="detail-meta">
+            <span class="tag-pill" id="modalVolume"></span>
+            <span class="ja-label" id="modalJa"></span>
+          </div>
+
+          <div class="detail-block">
+            <h3>Visual Effect (効果)</h3>
+            <p id="modalEffect"></p>
+          </div>
+
+          <div class="detail-block detail-block--guide">
+            <h3>Composition Guide Lines</h3>
+            <p id="modalGuide"></p>
+          </div>
+
+          <div class="detail-block">
+            <div class="prompt-head">
+              <h3>Full Gemini Prompt</h3>
+              <button type="button" id="modalCopyBtn" class="pill-btn">Copy prompt</button>
+            </div>
+            <pre class="prompt-code" id="modalPrompt"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>Fictional fan art unaffiliated with the companies depicted. Composition taxonomy adapted from <a href="https://x.com/comback_nao6/status/2127175789502144845" target="_blank" rel="noopener noreferrer">@comback_nao6</a>.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

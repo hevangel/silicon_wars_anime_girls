@@ -45,7 +45,7 @@ Usage:
   # reference cels (originals) from git:
   #   git show <pre-recast-commit>:cell_editor/site/a/c_R_hmm.webp > ref/c_R_hmm.webp ...
   python fix_variants.py --assets work/packed --reference ref/ \
-      --xs cell_editor/site/xs.json --ref-xs <(git show <commit>:cell_editor/site/xs.json) \
+      --xs apps/cell_editor/site/xs.json --ref-xs <(git show <commit>:cell_editor/site/xs.json) \
       --pair c_R_hmm__m_open=c_R_hmm --pair c_keyS__blink=c_keyS
 
 --ref-xs defaults to --xs when the reference scene used the same offsets.

@@ -10,12 +10,12 @@ description: >-
 
 # Cel Anime Studio Skill
 
-Produce temporally consistent, hand-crafted-looking Japanese limited cel animation using the pipeline in `cell_editor/`.
+Produce temporally consistent, hand-crafted-looking Japanese limited cel animation using the pipeline in `apps/cell_editor/`.
 
 ## When to Use
 
 - Creating an animated 2-character dialogue, comedy skit, or commentary scene (e.g. *Silicon Wars* characters).
-- Converting static character poses + TTS audio into a 24fps interactive cel compositor (`cell_editor/app/`) and/or MP4 video.
+- Converting static character poses + TTS audio into a 24fps interactive cel compositor (`apps/cell_editor/app/`) and/or MP4 video.
 - Packing raw transparent/green-screen cels into tight-cropped WebP assets with offset maps (`offsets.json`).
 - Generating 24fps X-sheets (`xs.json`, `sheet.json`) with automatic RMS lip-sync, 2-frame holds (`2コマ打ち`), blinks, and in-betweens.
 
@@ -30,10 +30,10 @@ Produce temporally consistent, hand-crafted-looking Japanese limited cel animati
 ## Step-by-Step Execution
 
 ### 1. Prepare Project Folder & Script Spec
-Create `cell_editor/projects/<episode_id>/` with:
+Create `apps/cell_editor/projects/<episode_id>/` with:
 - `raw_cels/` — full-canvas (`1672×941`) background plates (`plate_*.png`) and transparent/chroma-key character cels (`c_*.png`).
 - `audio/` — one WAV/MP3 per speaker (`<char_id>.wav`).
-- `script.json` — copy and adapt `cell_editor/tools/sample_script.json`. See [`references/data_schemas.md`](references/data_schemas.md).
+- `script.json` — copy and adapt `apps/cell_editor/tools/sample_script.json`. See [`references/data_schemas.md`](references/data_schemas.md).
 
 ### 2. Generate Visual Assets
 If generating artwork for a new episode:
@@ -46,9 +46,9 @@ If generating artwork for a new episode:
 
 ### 3. Pack Cels to Tight-Cropped WebP + Offsets
 ```powershell
-.venv\Scripts\python.exe cell_editor/tools/pack_cels.py `
-  --input cell_editor/projects/<episode_id>/raw_cels `
-  --output cell_editor/projects/<episode_id> `
+.venv\Scripts\python.exe apps/cell_editor/tools/pack_cels.py `
+  --input apps/cell_editor/projects/<episode_id>/raw_cels `
+  --output apps/cell_editor/projects/<episode_id> `
   --width 1672 --height 941
 ```
 Optional flags:
@@ -57,43 +57,43 @@ Optional flags:
 
 ### 4. Warp Monitor / HUD Overlays (Optional)
 ```powershell
-.venv\Scripts\python.exe cell_editor/tools/render_screen.py `
+.venv\Scripts\python.exe apps/cell_editor/tools/render_screen.py `
   --image <2d_ui.png> `
   --quad x0,y0,x1,y1,x2,y2,x3,y3 `
   --canvas 1672x941 `
-  --output cell_editor/projects/<episode_id>/a/screen_main.webp
+  --output apps/cell_editor/projects/<episode_id>/a/screen_main.webp
 ```
 Add the printed `[x, y]` offset to `offsets.json`.
 
 ### 5. Build X-Sheet, Timeline & Studio Manifest
 ```powershell
-.venv\Scripts\python.exe cell_editor/tools/build_xsheet.py `
-  --script cell_editor/projects/<episode_id>/script.json `
-  --offsets cell_editor/projects/<episode_id>/offsets.json `
-  --output cell_editor/projects/<episode_id>
+.venv\Scripts\python.exe apps/cell_editor/tools/build_xsheet.py `
+  --script apps/cell_editor/projects/<episode_id>/script.json `
+  --offsets apps/cell_editor/projects/<episode_id>/offsets.json `
+  --output apps/cell_editor/projects/<episode_id>
 ```
 This outputs `xs.json`, `sheet.json`, `project.json`, and mixed `voice.mp3`.
 
 ### 6. Preview & Render Final Video
-- **Interactive studio preview:** serve repo root (`py -m http.server 8000`) and open `http://localhost:8000/cell_editor/app/?project=../projects/<episode_id>/project.json`.
+- **Interactive studio preview:** serve repo root (`py -m http.server 8000`) and open `http://localhost:8000/apps/cell_editor/app/?project=../projects/<episode_id>/project.json`.
 - **Single-frame QA render:**
   ```powershell
-  .venv\Scripts\python.exe cell_editor/tools/render_video.py `
-    --project cell_editor/projects/<episode_id>/project.json `
+  .venv\Scripts\python.exe apps/cell_editor/tools/render_video.py `
+    --project apps/cell_editor/projects/<episode_id>/project.json `
     --frame 12 --output tmp/qa_frame.png
   ```
 - **Full 24fps MP4 render:**
   ```powershell
-  .venv\Scripts\python.exe cell_editor/tools/render_video.py `
-    --project cell_editor/projects/<episode_id>/project.json `
-    --output cell_editor/projects/<episode_id>/final.mp4
+  .venv\Scripts\python.exe apps/cell_editor/tools/render_video.py `
+    --project apps/cell_editor/projects/<episode_id>/project.json `
+    --output apps/cell_editor/projects/<episode_id>/final.mp4
   ```
 
 ### 7. Recast an Existing Scene (Replace Characters, Keep the Scene)
 
 To swap new characters into an existing scene's cels in place (same
 filenames, timeline, plates and audio), use the recast tool set in
-`cell_editor/tools/`. Order matters:
+`apps/cell_editor/tools/`. Order matters:
 
 1. **Pack onto the reference windows** — `pack_to_reference.py --init-targets`
    snapshots the original cels' offsets/sizes; pack each generated

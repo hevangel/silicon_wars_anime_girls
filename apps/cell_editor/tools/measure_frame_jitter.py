@@ -13,7 +13,7 @@ found in that timeline, frames 13->14, S_polite2 m_half -> m_open):
   fixed variants (face-only edits):   1,727 px changed (0.11% of frame)
 
 Usage:
-  python measure_frame_jitter.py --xs cell_editor/site/xs.json \
+  python measure_frame_jitter.py --xs apps/cell_editor/site/xs.json \
       --video out.mp4 [--video old.mp4]   # repeat --video to compare builds
 
 Requires: ffmpeg on PATH, numpy, Pillow.

@@ -62,7 +62,7 @@
 
 ## 4. `project.json` (Studio App Manifest)
 
-See [`cell_editor/projects/manzai/project.json`](../../projects/manzai/project.json) for a complete working example. Key fields:
+See [`apps/cell_editor/projects/manzai/project.json`](../../projects/manzai/project.json) for a complete working example. Key fields:
 - `assetBase`, `xsheetUrl`, `sheetUrl`, `audioUrl`: Relative URLs resolved against `project.json`.
 - `canvas`: `{ width, height, viewportWidth, viewportHeight }`.
 - `plates`: Array of `{ key, name, filter: { b, s, h } }`.

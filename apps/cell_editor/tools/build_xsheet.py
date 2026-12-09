@@ -4,7 +4,7 @@ build_xsheet.py — Generate 24fps 2-frame-hold (2コマ打ち) xs.json, sheet.j
 and project.json from per-character audio tracks + a declarative script spec.
 
 Usage:
-  python cell_editor/tools/build_xsheet.py --script sample_script.json --offsets projects/my_ep/offsets.json --output projects/my_ep/
+  python apps/cell_editor/tools/build_xsheet.py --script sample_script.json --offsets projects/my_ep/offsets.json --output projects/my_ep/
 """
 
 from __future__ import annotations
@@ -254,7 +254,7 @@ def build_xsheet(script_path: Path, offsets_path: Path, output_dir: Path) -> Non
         audio_url = "voice.mp3"
         print(f"Mixed {len(audio_inputs)} audio tracks -> {out_mp3}")
 
-    # Emit ready-to-load project.json for cell_editor/app/
+    # Emit ready-to-load project.json for apps/cell_editor/app/
     project = {
         "id": spec.get("id", output_dir.name),
         "title": spec.get("title", output_dir.name),

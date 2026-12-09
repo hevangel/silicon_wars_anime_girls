@@ -21,7 +21,7 @@ export function codexArguments(directory, images) {
 }
 
 export class JobManager {
-  constructor(catalog, origin, {launch = spawn, binary = codexBinary, outputRoot = path.join(root, 'pose-costume/output'), timeoutMs = 15 * 60_000} = {}) {
+  constructor(catalog, origin, {launch = spawn, binary = codexBinary, outputRoot = path.join(root, 'apps/pose-costume/output'), timeoutMs = 15 * 60_000} = {}) {
     this.index = referenceIndex(catalog); this.origin = origin; this.launch = launch;
     this.binary = binary; this.outputRoot = outputRoot; this.timeoutMs = timeoutMs;
     this.jobs = new Map(); this.busy = false;
