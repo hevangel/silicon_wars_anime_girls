@@ -7173,7 +7173,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l21/me-l21-g01/me-l21-g01-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/me-l21-g01-v01.mp4"
       },
       {
        "job": "me-l21-g01-v02",
@@ -7215,7 +7221,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l21/me-l21-g01/me-l21-g01-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/me-l21-g01-v02.mp4"
       },
       {
        "job": "me-l21-g01-v03",
@@ -7257,7 +7269,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l21/me-l21-g01/me-l21-g01-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 7.0,
+       "source": "clips/me-l21-g01-v03.mp4"
       },
       {
        "job": "me-l21-g01-v04",
@@ -7299,7 +7317,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l21/me-l21-g01/me-l21-g01-v04.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.5,
+       "source": "clips/me-l21-g01-v04.mp4"
       }
      ]
     },
@@ -7392,7 +7416,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l21/me-l21-g02/me-l21-g02-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/me-l21-g02-v02.mp4"
       },
       {
        "job": "me-l21-g02-v03",
@@ -13073,8 +13103,8 @@
   "lessons": 40,
   "groups": 81,
   "jobs": 263,
-  "produced": 133,
-  "pending": 130,
+  "produced": 138,
+  "pending": 125,
   "controls": 10
  }
 }
