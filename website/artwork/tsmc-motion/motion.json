@@ -6680,7 +6680,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l19/md-l19-g02/md-l19-g02-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/md-l19-g02-v01.mp4"
       },
       {
        "job": "md-l19-g02-v02",
@@ -6722,7 +6728,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l19/md-l19-g02/md-l19-g02-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/md-l19-g02-v02.mp4"
       }
      ]
     }
@@ -6781,7 +6793,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l20/md-l20-g01/md-l20-g01-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/md-l20-g01-v01.mp4"
       },
       {
        "job": "md-l20-g01-v02",
@@ -6823,7 +6841,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l20/md-l20-g01/md-l20-g01-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/md-l20-g01-v02.mp4"
       },
       {
        "job": "md-l20-g01-v03",
@@ -6865,7 +6889,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l20/md-l20-g01/md-l20-g01-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/md-l20-g01-v03.mp4"
       }
      ]
     },
@@ -6916,7 +6946,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l20/md-l20-g02/md-l20-g02-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 1280,
+       "duration": 9.0,
+       "source": "clips/md-l20-g02-v01.mp4"
       },
       {
        "job": "md-l20-g02-v02",
@@ -13001,8 +13037,8 @@
   "lessons": 40,
   "groups": 81,
   "jobs": 263,
-  "produced": 121,
-  "pending": 142,
+  "produced": 127,
+  "pending": 136,
   "controls": 10
  }
 }
