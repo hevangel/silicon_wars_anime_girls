@@ -8044,7 +8044,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l23/me-l23-g02/me-l23-g02-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 7.0,
+       "source": "clips/me-l23-g02-v03.mp4"
       },
       {
        "job": "me-l23-g02-v04",
@@ -8086,7 +8092,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l23/me-l23-g02/me-l23-g02-v04.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.5,
+       "source": "clips/me-l23-g02-v04.mp4"
       }
      ]
     }
@@ -8145,7 +8157,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l24/me-l24-g01/me-l24-g01-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.5,
+       "source": "clips/me-l24-g01-v01.mp4"
       },
       {
        "job": "me-l24-g01-v02",
@@ -8187,7 +8205,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l24/me-l24-g01/me-l24-g01-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/me-l24-g01-v02.mp4"
       },
       {
        "job": "me-l24-g01-v03",
@@ -8229,7 +8253,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l24/me-l24-g01/me-l24-g01-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/me-l24-g01-v03.mp4"
       },
       {
        "job": "me-l24-g01-v04",
@@ -8271,7 +8301,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l24/me-l24-g01/me-l24-g01-v04.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/me-l24-g01-v04.mp4"
       }
      ]
     },
@@ -13169,8 +13205,8 @@
   "lessons": 40,
   "groups": 81,
   "jobs": 263,
-  "produced": 149,
-  "pending": 114,
+  "produced": 155,
+  "pending": 108,
   "controls": 10
  }
 }
