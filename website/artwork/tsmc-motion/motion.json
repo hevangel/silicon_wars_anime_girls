@@ -9707,7 +9707,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l28/mf-l28-g01/mf-l28-g01-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 3.25,
+       "source": "clips/mf-l28-g01-v01.mp4"
       },
       {
        "job": "mf-l28-g01-v02",
@@ -9749,7 +9755,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l28/mf-l28-g01/mf-l28-g01-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 3.25,
+       "source": "clips/mf-l28-g01-v02.mp4"
       }
      ],
      "source": {
@@ -9809,7 +9821,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l28/mf-l28-g02/mf-l28-g02-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 3.25,
+       "source": "clips/mf-l28-g02-v01.mp4"
       },
       {
        "job": "mf-l28-g02-v02",
@@ -9851,7 +9869,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l28/mf-l28-g02/mf-l28-g02-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 3.25,
+       "source": "clips/mf-l28-g02-v02.mp4"
       }
      ]
     }
@@ -9910,7 +9934,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l29/mf-l29-g01/mf-l29-g01-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/mf-l29-g01-v01.mp4"
       },
       {
        "job": "mf-l29-g01-v02",
@@ -9952,7 +9982,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l29/mf-l29-g01/mf-l29-g01-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/mf-l29-g01-v02.mp4"
       },
       {
        "job": "mf-l29-g01-v03",
@@ -9994,7 +10030,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l29/mf-l29-g01/mf-l29-g01-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/mf-l29-g01-v03.mp4"
       },
       {
        "job": "mf-l29-g01-v04",
@@ -10036,7 +10078,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l29/mf-l29-g01/mf-l29-g01-v04.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/mf-l29-g01-v04.mp4"
       },
       {
        "job": "mf-l29-g01-v05",
@@ -10078,7 +10126,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l29/mf-l29-g01/mf-l29-g01-v05.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/mf-l29-g01-v05.mp4"
       },
       {
        "job": "mf-l29-g01-v06",
@@ -10120,7 +10174,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l29/mf-l29-g01/mf-l29-g01-v06.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/mf-l29-g01-v06.mp4"
       }
      ],
      "source": {
@@ -10180,7 +10240,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l29/mf-l29-g02/mf-l29-g02-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/mf-l29-g02-v01.mp4"
       },
       {
        "job": "mf-l29-g02-v02",
@@ -10222,7 +10288,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l29/mf-l29-g02/mf-l29-g02-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.75,
+       "source": "clips/mf-l29-g02-v02.mp4"
       },
       {
        "job": "mf-l29-g02-v03",
@@ -10264,7 +10336,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l29/mf-l29-g02/mf-l29-g02-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/mf-l29-g02-v03.mp4"
       }
      ]
     }
@@ -10323,7 +10401,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l30/mf-l30-g01/mf-l30-g01-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/mf-l30-g01-v01.mp4"
       },
       {
        "job": "mf-l30-g01-v02",
@@ -10365,7 +10449,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l30/mf-l30-g01/mf-l30-g01-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 4.0,
+       "source": "clips/mf-l30-g01-v02.mp4"
       },
       {
        "job": "mf-l30-g01-v03",
@@ -10407,7 +10497,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l30/mf-l30-g01/mf-l30-g01-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.96,
+       "source": "clips/mf-l30-g01-v03.mp4"
       },
       {
        "job": "mf-l30-g01-v04",
@@ -10449,7 +10545,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l30/mf-l30-g01/mf-l30-g01-v04.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 4.0,
+       "source": "clips/mf-l30-g01-v04.mp4"
       }
      ]
     },
@@ -10500,7 +10602,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l30/mf-l30-g02/mf-l30-g02-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 6.0,
+       "source": "clips/mf-l30-g02-v01.mp4"
       },
       {
        "job": "mf-l30-g02-v02",
@@ -10542,7 +10650,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l30/mf-l30-g02/mf-l30-g02-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 964,
+       "duration": 5.0,
+       "source": "clips/mf-l30-g02-v02.mp4"
       }
      ]
     }
@@ -13367,8 +13481,8 @@
   "lessons": 40,
   "groups": 81,
   "jobs": 263,
-  "produced": 182,
-  "pending": 81,
+  "produced": 201,
+  "pending": 62,
   "controls": 10
  }
 }
