@@ -816,5 +816,29 @@
         }
       ]
     }
+,
+    {
+      "id": "talking-with-calypso",
+      "title": "Talking It Through With Calypso",
+      "defaultVariant": "muse",
+      "variants": [
+        {
+          "id": "muse",
+          "model": "muse",
+          "label": "Calm heartbeat",
+          "image": "talking-with-calypso/muse.jpg",
+          "width": 1920,
+          "height": 1280,
+          "alt": "Four-panel comic: Anthropic, worried over a big decision, talks it through in emoji speech bubbles with Calypso, a gentle cream horse with a flower crown, at a sunny Italian stable. Their heartbeats sync, Calypso answers with a calm expression, and Anthropic understands. Inspired by Dario Amodei telling TIME he consults his horse Calypso on big decisions.",
+          "references": [
+            {
+              "path": "characters/anthropic/character_sheet.png",
+              "label": "Anthropic model sheet"
+            }
+          ],
+          "thumbnail": "talking-with-calypso/muse.webp"
+        }
+      ]
+    }
   ]
 }
