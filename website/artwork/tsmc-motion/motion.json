@@ -11801,7 +11801,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l34/mg-l34-g01/mg-l34-g01-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 854,
+       "duration": 9.5,
+       "source": "clips/mg-l34-g01-v02.mp4"
       },
       {
        "job": "mg-l34-g01-v03",
@@ -11843,7 +11849,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l34/mg-l34-g01/mg-l34-g01-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 854,
+       "duration": 9.0,
+       "source": "clips/mg-l34-g01-v03.mp4"
       }
      ]
     },
@@ -11894,7 +11906,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l34/mg-l34-g02/mg-l34-g02-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 1280,
+       "duration": 9.5,
+       "source": "clips/mg-l34-g02-v01.mp4"
       },
       {
        "job": "mg-l34-g02-v02",
@@ -11936,7 +11954,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l34/mg-l34-g02/mg-l34-g02-v02.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 1280,
+       "duration": 9.5,
+       "source": "clips/mg-l34-g02-v02.mp4"
       },
       {
        "job": "mg-l34-g02-v03",
@@ -11978,7 +12002,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l34/mg-l34-g02/mg-l34-g02-v03.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 1280,
+       "duration": 9.5,
+       "source": "clips/mg-l34-g02-v03.mp4"
       }
      ]
     }
@@ -12037,7 +12067,13 @@
         }
        },
        "manifest_status": "pending",
-       "status": "pending"
+       "status": "produced",
+       "clip": "clips/l35/mg-l35-g01/mg-l35-g01-v01.mp4",
+       "kind": "video",
+       "w": 1280,
+       "h": 1920,
+       "duration": 9.5,
+       "source": "clips/mg-l35-g01-v01.mp4"
       },
       {
        "job": "mg-l35-g01-v02",
@@ -13607,8 +13643,8 @@
   "lessons": 40,
   "groups": 81,
   "jobs": 263,
-  "produced": 222,
-  "pending": 41,
+  "produced": 228,
+  "pending": 35,
   "controls": 10
  }
 }
