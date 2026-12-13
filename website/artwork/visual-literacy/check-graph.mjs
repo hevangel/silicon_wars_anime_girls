@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
 import {buildGraph,composePrompt,makeAnalysisPrompt,validateAnalysis} from "./graph-core.mjs";
 const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),"utf8"));
-const graph=buildGraph(...await Promise.all([read("../tsmc-styles/artwork.json"),read("../tsmc-seeing/seeing.json"),read("../tsmc-storytelling/storytelling.json"),read("./concepts.json")]));
+const graph=buildGraph(...await Promise.all([read("../tsmc-styles/artwork.json"),read("../tsmc-seeing/seeing.json"),read("../tsmc-storytelling/storytelling.json"),read("./concepts.json"),read("../tsmc-motion/motion.json")]));
 const ids=new Set(graph.nodes.map(n=>n.id));
 assert.equal(ids.size,graph.nodes.length);
 assert.ok(graph.edges.every(e=>ids.has(e.from)&&ids.has(e.to)));

@@ -1,6 +1,6 @@
 # Visual Literacy Workbench
 
-An interactive companion to the three existing courses. The course data remains the source of truth; the graph is rebuilt in the browser from the published manifests and registry.
+An interactive companion to the four courses (Part IV Motion wired in 2026-12-13: 76 temporal concepts in layer 8, demonstrated_in links to comparison groups, temporal_counterpart_of / may_cause_artifact / can_be_corrected_by relations; graph 1,753 nodes, 2,477 edges). The course data remains the source of truth; the graph is rebuilt in the browser from the published manifests and registry.
 
 - Open `website/artwork/visual-literacy/workbench.html` through a static HTTP server rooted at the repository (for example, `python3 -m http.server 8000`).
 - Search or filter the ontology, inspect examples and typed relationships, and add concepts to the prompt composer. Export the graph as JSON for reuse by other tools.

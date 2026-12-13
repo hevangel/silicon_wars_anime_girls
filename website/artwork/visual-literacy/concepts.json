@@ -35,6 +35,11 @@
    "layer": 7,
    "title": "Pragmatics",
    "parts": "Part III"
+  },
+  {
+   "layer": 8,
+   "title": "Temporal syntax",
+   "parts": "Part IV"
   }
  ],
  "concepts": [
@@ -8480,8 +8485,16 @@
      "label": "Lesson 1 · Implied Line",
      "href": "../tsmc-seeing/#lesson-line-and-shape",
      "img": "../tsmc-seeing/art/implied-line/t1.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 34 · Whose eyes",
+     "href": "../tsmc-motion/#lesson-l34",
+     "img": "../tsmc-motion/clips/controls/m07.webp"
     }
-   ]
+   ],
+   "relations": []
   },
   {
    "id": "polish",
@@ -9227,8 +9240,16 @@
      "label": "Lesson 13 · Rhythm and Repetition",
      "href": "../tsmc-seeing/#lesson-principles-of-design",
      "img": "../tsmc-seeing/art/rhythm-and-repetition/t1.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 3 · Tapping fingers",
+     "href": "../tsmc-motion/#lesson-l03",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
     }
-   ]
+   ],
+   "relations": []
   },
   {
    "id": "ritual-power",
@@ -11109,6 +11130,1509 @@
      "img": "../tsmc-styles/art/chinese-political-pop/t1.webp"
     }
    ]
+  },
+  {
+   "id": "advanced-camera",
+   "name": "advanced camera",
+   "type": "camera movement",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 17 · Scale and instability",
+     "href": "../tsmc-motion/#lesson-l17",
+     "img": "../tsmc-motion/clips/controls/m06.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "anticipation",
+   "name": "anticipation",
+   "type": "animation principle",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 6 · Anticipation before standing",
+     "href": "../tsmc-motion/#lesson-l06",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "arcs-body",
+   "name": "arcs body",
+   "type": "motion trajectory",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 4 · The arm's path",
+     "href": "../tsmc-motion/#lesson-l04",
+     "img": "../tsmc-motion/clips/controls/m01.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "gesture"
+    }
+   ]
+  },
+  {
+   "id": "artifact-correction",
+   "name": "artifact correction",
+   "type": "generation method",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 38 · Corrections",
+     "href": "../tsmc-motion/#lesson-l38",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "attention-motion",
+   "name": "attention motion",
+   "type": "dynamic composition",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 23 · Directing the eye",
+     "href": "../tsmc-motion/#lesson-l23",
+     "img": "../tsmc-motion/clips/controls/m08.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 23 · Attention tricks",
+     "href": "../tsmc-motion/#lesson-l23",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "audio-editing",
+   "name": "audio editing",
+   "type": "audiovisual relationship",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 39 · Sound edits",
+     "href": "../tsmc-motion/#lesson-l39",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "audiovisual",
+   "name": "audiovisual",
+   "type": "audiovisual relationship",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 39 · Same pictures, different sound",
+     "href": "../tsmc-motion/#lesson-l39",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "blocking",
+   "name": "blocking",
+   "type": "blocking",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 21 · Relationships in space I",
+     "href": "../tsmc-motion/#lesson-l21",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 21 · Relationships in space II",
+     "href": "../tsmc-motion/#lesson-l21",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "negative-space"
+    }
+   ]
+  },
+  {
+   "id": "body-language-motion",
+   "name": "body language motion",
+   "type": "character action",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 12 · Stances that develop I",
+     "href": "../tsmc-motion/#lesson-l12",
+     "img": "../tsmc-motion/clips/controls/m01.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 12 · Stances that develop II",
+     "href": "../tsmc-motion/#lesson-l12",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "body-language"
+    }
+   ]
+  },
+  {
+   "id": "camera-emotion",
+   "name": "camera emotion",
+   "type": "camera movement",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 20 · Approaches",
+     "href": "../tsmc-motion/#lesson-l20",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 20 · Movement as meaning",
+     "href": "../tsmc-motion/#lesson-l20",
+     "img": "../tsmc-motion/clips/controls/m02.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "scale"
+    }
+   ]
+  },
+  {
+   "id": "camera-rotation",
+   "name": "camera rotation",
+   "type": "camera movement",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 16 · Rotations",
+     "href": "../tsmc-motion/#lesson-l16",
+     "img": "../tsmc-motion/clips/controls/m08.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "camera-translation",
+   "name": "camera translation",
+   "type": "camera movement",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 16 · Translations",
+     "href": "../tsmc-motion/#lesson-l16",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "capstone",
+   "name": "capstone",
+   "type": "narrative mechanism",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 40 · The five films",
+     "href": "../tsmc-motion/#lesson-l40",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "comic-timing",
+   "name": "comic timing",
+   "type": "narrative mechanism",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 32 · The punchline's timing",
+     "href": "../tsmc-motion/#lesson-l32",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 32 · Comic structures",
+     "href": "../tsmc-motion/#lesson-l32",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "continuity",
+   "name": "continuity",
+   "type": "editing operation",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 28 · The 180-degree rule",
+     "href": "../tsmc-motion/#lesson-l28",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 28 · Eyelines and action",
+     "href": "../tsmc-motion/#lesson-l28",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "cutaway-insert-reaction",
+   "name": "cutaway insert reaction",
+   "type": "editing operation",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 26 · Shots that exist to be cut to",
+     "href": "../tsmc-motion/#lesson-l26",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "cuts",
+   "name": "cuts",
+   "type": "editing operation",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 26 · Basic cuts",
+     "href": "../tsmc-motion/#lesson-l26",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "duration",
+   "name": "duration",
+   "type": "temporal primitive",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 1 · Duration of one action",
+     "href": "../tsmc-motion/#lesson-l01",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "duration-emphasis",
+   "name": "duration emphasis",
+   "type": "temporal primitive",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 1 · Duration and importance",
+     "href": "../tsmc-motion/#lesson-l01",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "dynamic-composition",
+   "name": "dynamic composition",
+   "type": "dynamic composition",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 22 · Composition that changes",
+     "href": "../tsmc-motion/#lesson-l22",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "composition"
+    }
+   ]
+  },
+  {
+   "id": "easing",
+   "name": "easing",
+   "type": "motion curve",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 2 · Easing curves on an object",
+     "href": "../tsmc-motion/#lesson-l02",
+     "img": "../tsmc-motion/clips/controls/m09.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "easing-body",
+   "name": "easing body",
+   "type": "motion curve",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 2 · Easing on the body",
+     "href": "../tsmc-motion/#lesson-l02",
+     "img": "../tsmc-motion/clips/controls/m01.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "emotional-transition",
+   "name": "emotional transition",
+   "type": "facial transition",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 13 · Emotions that become other emotions",
+     "href": "../tsmc-motion/#lesson-l13",
+     "img": "../tsmc-motion/clips/controls/m02.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "environmental-motion",
+   "name": "environmental motion",
+   "type": "temporal primitive",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 24 · Weather",
+     "href": "../tsmc-motion/#lesson-l24",
+     "img": "../tsmc-motion/clips/controls/m06.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 24 · Interior weather",
+     "href": "../tsmc-motion/#lesson-l24",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "may_cause_artifact",
+     "target": "disappearance"
+    }
+   ]
+  },
+  {
+   "id": "exposure",
+   "name": "exposure",
+   "type": "temporal primitive",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 5 · Exposure patterns",
+     "href": "../tsmc-motion/#lesson-l05",
+     "img": "../tsmc-motion/clips/controls/m03.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "eye-behaviour",
+   "name": "eye behaviour",
+   "type": "facial transition",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 13 · Eyes",
+     "href": "../tsmc-motion/#lesson-l13",
+     "img": "../tsmc-motion/clips/controls/m02.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "facial-transition",
+   "name": "facial transition",
+   "type": "facial transition",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 13 · The onset of a smile",
+     "href": "../tsmc-motion/#lesson-l13",
+     "img": "../tsmc-motion/clips/controls/m02.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "expression"
+    }
+   ]
+  },
+  {
+   "id": "focal-length",
+   "name": "focal length",
+   "type": "lens behaviour",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 18 · Field of view",
+     "href": "../tsmc-motion/#lesson-l18",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "focus",
+   "name": "focus",
+   "type": "focus transition",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 18 · Focus as a tool",
+     "href": "../tsmc-motion/#lesson-l18",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "follow-through",
+   "name": "follow through",
+   "type": "animation principle",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 8 · Hair and cloth after the turn",
+     "href": "../tsmc-motion/#lesson-l08",
+     "img": "../tsmc-motion/clips/controls/m01.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "gait",
+   "name": "gait",
+   "type": "character action",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 11 · Gait personalities I",
+     "href": "../tsmc-motion/#lesson-l11",
+     "img": "../tsmc-motion/clips/controls/m03.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 11 · Gait personalities II",
+     "href": "../tsmc-motion/#lesson-l11",
+     "img": "../tsmc-motion/clips/controls/m03.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "body-language"
+    }
+   ]
+  },
+  {
+   "id": "generation-methods",
+   "name": "generation methods",
+   "type": "generation method",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 36 · Conditioning methods",
+     "href": "../tsmc-motion/#lesson-l36",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 36 · Methods with limits",
+     "href": "../tsmc-motion/#lesson-l36",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "may_cause_artifact",
+     "target": "face-drift"
+    },
+    {
+     "relation": "may_cause_artifact",
+     "target": "costume-drift"
+    },
+    {
+     "relation": "may_cause_artifact",
+     "target": "background-change"
+    },
+    {
+     "relation": "may_cause_artifact",
+     "target": "temporal-flicker"
+    }
+   ]
+  },
+  {
+   "id": "generation-methods-motion",
+   "name": "generation methods motion",
+   "type": "generation method",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 9 · Four ways to make one reach",
+     "href": "../tsmc-motion/#lesson-l09",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "genre-motion",
+   "name": "genre motion",
+   "type": "narrative mechanism",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 33 · One event, four genres I",
+     "href": "../tsmc-motion/#lesson-l33",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 33 · One event, four genres II",
+     "href": "../tsmc-motion/#lesson-l33",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "interaction-failures",
+   "name": "interaction failures",
+   "type": "temporal artifact",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 15 · The failure gallery",
+     "href": "../tsmc-motion/#lesson-l15",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "keyframes",
+   "name": "keyframes",
+   "type": "generation method",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 9 · The keyframes themselves",
+     "href": "../tsmc-motion/#lesson-l09",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "kuleshov",
+   "name": "kuleshov",
+   "type": "narrative mechanism",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 29 · The same face, six meanings",
+     "href": "../tsmc-motion/#lesson-l29",
+     "img": "../tsmc-motion/clips/controls/m02.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "long-take",
+   "name": "long take",
+   "type": "temporal structure",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 25 · One unbroken shot",
+     "href": "../tsmc-motion/#lesson-l25",
+     "img": "../tsmc-motion/clips/controls/m03.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 25 · Simultaneity",
+     "href": "../tsmc-motion/#lesson-l25",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "montage",
+   "name": "montage",
+   "type": "editing operation",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 29 · Montage types",
+     "href": "../tsmc-motion/#lesson-l29",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "motion-blur",
+   "name": "motion blur",
+   "type": "temporal primitive",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 5 · Motion blur",
+     "href": "../tsmc-motion/#lesson-l05",
+     "img": "../tsmc-motion/clips/controls/m09.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "motion-path",
+   "name": "motion path",
+   "type": "motion trajectory",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 4 · Paths of a moving point",
+     "href": "../tsmc-motion/#lesson-l04",
+     "img": "../tsmc-motion/clips/controls/m09.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "line"
+    }
+   ]
+  },
+  {
+   "id": "multiplane",
+   "name": "multiplane",
+   "type": "dynamic composition",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 19 · The multiplane idea",
+     "href": "../tsmc-motion/#lesson-l19",
+     "img": "../tsmc-motion/clips/controls/m08.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "depth"
+    }
+   ]
+  },
+  {
+   "id": "object-interaction",
+   "name": "object interaction",
+   "type": "character action",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 15 · Hands and objects",
+     "href": "../tsmc-motion/#lesson-l15",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "may_cause_artifact",
+     "target": "grip-failure"
+    },
+    {
+     "relation": "may_cause_artifact",
+     "target": "interpenetration"
+    }
+   ]
+  },
+  {
+   "id": "overlapping-action",
+   "name": "overlapping action",
+   "type": "animation principle",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 8 · Accessories settle",
+     "href": "../tsmc-motion/#lesson-l08",
+     "img": "../tsmc-motion/clips/controls/m01.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "pacing",
+   "name": "pacing",
+   "type": "temporal structure",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 30 · One event, four clocks",
+     "href": "../tsmc-motion/#lesson-l30",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "parallax",
+   "name": "parallax",
+   "type": "lens behaviour",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 19 · Layers that move",
+     "href": "../tsmc-motion/#lesson-l19",
+     "img": "../tsmc-motion/clips/controls/m08.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "depth"
+    }
+   ]
+  },
+  {
+   "id": "prompt-engineering-video",
+   "name": "prompt engineering video",
+   "type": "generation method",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 37 · Prompt quality",
+     "href": "../tsmc-motion/#lesson-l37",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 37 · Structured direction",
+     "href": "../tsmc-motion/#lesson-l37",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "reaction-timing",
+   "name": "reaction timing",
+   "type": "character action",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 14 · The same startling event",
+     "href": "../tsmc-motion/#lesson-l14",
+     "img": "../tsmc-motion/clips/controls/m02.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "reaction-withheld",
+   "name": "reaction withheld",
+   "type": "character action",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 14 · Reactions withheld",
+     "href": "../tsmc-motion/#lesson-l14",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "revelation",
+   "name": "revelation",
+   "type": "narrative mechanism",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 31 · Revelation shapes",
+     "href": "../tsmc-motion/#lesson-l31",
+     "img": "../tsmc-motion/clips/controls/m07.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "secondary-action",
+   "name": "secondary action",
+   "type": "animation principle",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 10 · Secondary action",
+     "href": "../tsmc-motion/#lesson-l10",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "spacing",
+   "name": "spacing",
+   "type": "animation principle",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 7 · Spacing at equal duration",
+     "href": "../tsmc-motion/#lesson-l07",
+     "img": "../tsmc-motion/clips/controls/m09.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "squash-stretch",
+   "name": "squash stretch",
+   "type": "animation principle",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 6 · The bouncing object",
+     "href": "../tsmc-motion/#lesson-l06",
+     "img": "../tsmc-motion/clips/controls/m09.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "staging-motion",
+   "name": "staging motion",
+   "type": "dynamic composition",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 10 · Clarity of staging",
+     "href": "../tsmc-motion/#lesson-l10",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "composition"
+    }
+   ]
+  },
+  {
+   "id": "subjectivity",
+   "name": "subjectivity",
+   "type": "narrative mechanism",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 34 · Altered perception",
+     "href": "../tsmc-motion/#lesson-l34",
+     "img": "../tsmc-motion/clips/controls/m02.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "suspense",
+   "name": "suspense",
+   "type": "narrative mechanism",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 31 · Who knows what",
+     "href": "../tsmc-motion/#lesson-l31",
+     "img": "../tsmc-motion/clips/controls/m07.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "tempo",
+   "name": "tempo",
+   "type": "temporal primitive",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 3 · Footsteps",
+     "href": "../tsmc-motion/#lesson-l03",
+     "img": "../tsmc-motion/clips/controls/m03.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "temporal-artifacts",
+   "name": "temporal artifacts",
+   "type": "temporal artifact",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 38 · The drift gallery",
+     "href": "../tsmc-motion/#lesson-l38",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "can_be_corrected_by",
+     "target": "artifact-correction"
+    }
+   ]
+  },
+  {
+   "id": "temporal-structure",
+   "name": "temporal structure",
+   "type": "temporal structure",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 30 · Time tricks",
+     "href": "../tsmc-motion/#lesson-l30",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "tracking-shots",
+   "name": "tracking shots",
+   "type": "camera movement",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 17 · Keeping up with the subject",
+     "href": "../tsmc-motion/#lesson-l17",
+     "img": "../tsmc-motion/clips/controls/m03.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "transformation",
+   "name": "transformation",
+   "type": "narrative mechanism",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 35 · Transformation",
+     "href": "../tsmc-motion/#lesson-l35",
+     "img": "../tsmc-motion/clips/controls/m01.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "transitions",
+   "name": "transitions",
+   "type": "editing operation",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 27 · Dissolving time",
+     "href": "../tsmc-motion/#lesson-l27",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    },
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 27 · Graphic transitions",
+     "href": "../tsmc-motion/#lesson-l27",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "visual-hierarchy-motion",
+   "name": "visual hierarchy motion",
+   "type": "dynamic composition",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 22 · Hierarchy in motion",
+     "href": "../tsmc-motion/#lesson-l22",
+     "img": "../tsmc-motion/clips/controls/m04.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "temporal_counterpart_of",
+     "target": "composition"
+    }
+   ]
+  },
+  {
+   "id": "visual-metaphor-motion",
+   "name": "visual metaphor motion",
+   "type": "narrative mechanism",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 35 · Abstract ideas in motion",
+     "href": "../tsmc-motion/#lesson-l35",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "weight-through-timing",
+   "name": "weight through timing",
+   "type": "animation principle",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 7 · Lifting apparent weight",
+     "href": "../tsmc-motion/#lesson-l07",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "zoom-vs-dolly",
+   "name": "zoom vs dolly",
+   "type": "lens behaviour",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 16 · Changing the lens, not the position",
+     "href": "../tsmc-motion/#lesson-l16",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "face-drift",
+   "name": "face drift",
+   "type": "temporal artifact",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 38 · The drift gallery",
+     "href": "../tsmc-motion/#lesson-l38",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "can_be_corrected_by",
+     "target": "reference-conditioning"
+    },
+    {
+     "relation": "can_be_corrected_by",
+     "target": "keyframe-regeneration"
+    }
+   ]
+  },
+  {
+   "id": "costume-drift",
+   "name": "costume drift",
+   "type": "temporal artifact",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 38 · The drift gallery",
+     "href": "../tsmc-motion/#lesson-l38",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "can_be_corrected_by",
+     "target": "reference-conditioning"
+    }
+   ]
+  },
+  {
+   "id": "background-change",
+   "name": "background change",
+   "type": "temporal artifact",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 38 · The drift gallery",
+     "href": "../tsmc-motion/#lesson-l38",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "can_be_corrected_by",
+     "target": "shorter-clip"
+    }
+   ]
+  },
+  {
+   "id": "temporal-flicker",
+   "name": "temporal flicker",
+   "type": "temporal artifact",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 38 · The drift gallery",
+     "href": "../tsmc-motion/#lesson-l38",
+     "img": "../tsmc-motion/clips/controls/m00.webp"
+    }
+   ],
+   "relations": [
+    {
+     "relation": "can_be_corrected_by",
+     "target": "shorter-clip"
+    }
+   ]
+  },
+  {
+   "id": "interpenetration",
+   "name": "interpenetration",
+   "type": "temporal artifact",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 15 · The failure gallery",
+     "href": "../tsmc-motion/#lesson-l15",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "disappearance",
+   "name": "disappearance",
+   "type": "temporal artifact",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 15 · The failure gallery",
+     "href": "../tsmc-motion/#lesson-l15",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "grip-failure",
+   "name": "grip and contact failure",
+   "type": "temporal artifact",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 15 · The failure gallery",
+     "href": "../tsmc-motion/#lesson-l15",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "reference-conditioning",
+   "name": "reference conditioning",
+   "type": "generation method",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 38 · Corrections",
+     "href": "../tsmc-motion/#lesson-l38",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "shorter-clip",
+   "name": "shorter clip",
+   "type": "generation method",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 38 · Corrections",
+     "href": "../tsmc-motion/#lesson-l38",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "id": "keyframe-regeneration",
+   "name": "keyframe regeneration",
+   "type": "generation method",
+   "layer": 8,
+   "layer_title": "Temporal syntax",
+   "refs": [
+    {
+     "course": "Part IV",
+     "kind": "demonstrated_in",
+     "label": "Lesson 38 · Corrections",
+     "href": "../tsmc-motion/#lesson-l38",
+     "img": "../tsmc-motion/clips/controls/m05.webp"
+    }
+   ],
+   "relations": []
   }
  ]
 }

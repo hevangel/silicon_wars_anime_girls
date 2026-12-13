@@ -76,7 +76,7 @@ function renderQuiz(){
   }root.append(choices,feedback);
 }
 async function init(){
-  const [a,b,c,d]=await Promise.all([read("../tsmc-styles/artwork.json"),read("../tsmc-seeing/seeing.json"),read("../tsmc-storytelling/storytelling.json"),read("concepts.json")]);graph=buildGraph(a,b,c,d);byId=new Map(graph.nodes.map(n=>[n.id,n]));
+  const [a,b,c,d,e]=await Promise.all([read("../tsmc-styles/artwork.json"),read("../tsmc-seeing/seeing.json"),read("../tsmc-storytelling/storytelling.json"),read("concepts.json"),read("../tsmc-motion/motion.json")]);graph=buildGraph(a,b,c,d,e);byId=new Map(graph.nodes.map(n=>[n.id,n]));
   $("status").textContent=graph.nodes.length+" nodes · "+graph.edges.length+" relationships · "+graph.unresolvedBridges.length+" unresolved proposed bridges";
   for(const id of ["searchConcept","courseFilter","layerFilter"])$(id).addEventListener("input",()=>{limit=36;renderCatalog();});
   $("more").onclick=()=>{limit+=36;renderCatalog();};$("exportGraph").onclick=downloadGraph;

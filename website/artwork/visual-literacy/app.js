@@ -20,6 +20,12 @@ const COURSES = [
     blurb: "Start from an intended meaning — loneliness, authority, suspense — and choose the decisions that carry it: expressions, gestures, symbols, sequences, captions. Ends with intended vs perceived meaning.",
     counts: d => `${d.coverage.lessons} lessons · ${d.coverage.groups} groups · ${d.coverage.study_accepted + d.coverage.reuse_slots} plates · ${d.coverage.controls} controls`,
     total: d => d.lessons.length },
+  { part: "Part IV", title: "The TSMC Motion Course", sub: "Temporal Vocabulary, Grammar and Semantics",
+    href: "../tsmc-motion/", json: "../tsmc-motion/motion.json",
+    doneKey: "tsmc-motion-course-done-v1",
+    blurb: "The same café, now moving: duration, easing, gait, camera, editing and genre as temporal decisions, each isolated against a control still — closing with one envelope scene filmed five ways.",
+    counts: d => `${d.lessons.length} lessons · ${d.coverage.groups} groups · ${d.coverage.produced} of ${d.coverage.jobs} studies produced`,
+    total: d => d.lessons.length },
 ];
 
 function doneCount(key) {
