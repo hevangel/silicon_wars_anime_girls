@@ -16,3 +16,6 @@
 [submodule "external/poseify"]
 	path = external/poseify
 	url = https://github.com/iamtyroon/poseify.git
+[submodule "external/Spine-AI-Generator"]
+	path = external/Spine-AI-Generator
+	url = https://github.com/funsanity/Spine-AI-Generator
