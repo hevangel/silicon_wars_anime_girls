@@ -4,9 +4,9 @@ window.STUDY = {
  "character": "Arm, the Pocket Architect · Silicon Wars",
  "generated_with": "Seedream",
  "coverage": {
-  "rendered": 83,
+  "rendered": 111,
   "total": 219,
-  "percent": 37.9
+  "percent": 50.7
  },
  "identity": "assets/arm-identity.jpg",
  "lessons": [
@@ -1347,7 +1347,10 @@ window.STUDY = {
        "id": "ancient-egyptian-wall-painting-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/ancient-egyptian-wall-painting-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1373,7 +1376,10 @@ window.STUDY = {
        "id": "greek-vase-painting-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/greek-vase-painting-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1399,7 +1405,10 @@ window.STUDY = {
        "id": "maya-painted-ceramics-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/maya-painted-ceramics-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1425,7 +1434,10 @@ window.STUDY = {
        "id": "medieval-manuscript-illumination-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/medieval-manuscript-illumination-v01.jpg",
+       "w": 720,
+       "h": 960
       }
      ],
      "links": [
@@ -1478,7 +1490,10 @@ window.STUDY = {
        "id": "persian-manuscript-painting-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/persian-manuscript-painting-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1504,7 +1519,10 @@ window.STUDY = {
        "id": "mughal-album-painting-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/mughal-album-painting-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1548,13 +1566,19 @@ window.STUDY = {
        "id": "byzantine-mosaic-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/byzantine-mosaic-v03.jpg",
+       "w": 720,
+       "h": 960
       },
       {
        "id": "byzantine-mosaic-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/byzantine-mosaic-v04.jpg",
+       "w": 720,
+       "h": 960
       }
      ],
      "links": [
@@ -1677,7 +1701,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 9,
+   "plates_done": 17,
    "plates_total": 19,
    "links": [
     {
@@ -1733,13 +1757,19 @@ window.STUDY = {
        "id": "art-nouveau-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/art-nouveau-v03.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "art-nouveau-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/art-nouveau-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1765,7 +1795,10 @@ window.STUDY = {
        "id": "arts-and-crafts-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/arts-and-crafts-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1973,7 +2006,10 @@ window.STUDY = {
        "id": "rococo-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/rococo-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1988,7 +2024,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 2,
+   "plates_done": 6,
    "plates_total": 13,
    "links": [
     {
@@ -2026,25 +2062,37 @@ window.STUDY = {
        "id": "renaissance-perspective-v01",
        "variant": 1,
        "axis": "canonical",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/renaissance-perspective-v01.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "renaissance-perspective-v02",
        "variant": 2,
        "axis": "re-keyed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/renaissance-perspective-v02.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "renaissance-perspective-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/renaissance-perspective-v03.jpg",
+       "w": 720,
+       "h": 960
       },
       {
        "id": "renaissance-perspective-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/renaissance-perspective-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2070,25 +2118,37 @@ window.STUDY = {
        "id": "baroque-v01",
        "variant": 1,
        "axis": "canonical",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/baroque-v01.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "baroque-v02",
        "variant": 2,
        "axis": "re-keyed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/baroque-v02.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "baroque-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/baroque-v03.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "baroque-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/baroque-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2114,25 +2174,37 @@ window.STUDY = {
        "id": "neoclassicism-v01",
        "variant": 1,
        "axis": "canonical",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/neoclassicism-v01.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "neoclassicism-v02",
        "variant": 2,
        "axis": "re-keyed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/neoclassicism-v02.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "neoclassicism-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/neoclassicism-v03.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "neoclassicism-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/neoclassicism-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2158,25 +2230,37 @@ window.STUDY = {
        "id": "trompe-loeil-v01",
        "variant": 1,
        "axis": "canonical",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/trompe-loeil-v01.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "trompe-loeil-v02",
        "variant": 2,
        "axis": "re-keyed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/trompe-loeil-v02.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "trompe-loeil-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/trompe-loeil-v03.jpg",
+       "w": 720,
+       "h": 960
       },
       {
        "id": "trompe-loeil-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/trompe-loeil-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2217,7 +2301,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 0,
+   "plates_done": 16,
    "plates_total": 17,
    "links": [
     {
