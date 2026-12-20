@@ -4,9 +4,9 @@ window.STUDY = {
  "character": "Arm, the Pocket Architect · Silicon Wars",
  "generated_with": "Seedream",
  "coverage": {
-  "rendered": 111,
+  "rendered": 121,
   "total": 219,
-  "percent": 50.7
+  "percent": 55.3
  },
  "identity": "assets/arm-identity.jpg",
  "lessons": [
@@ -1686,7 +1686,10 @@ window.STUDY = {
        "id": "mithila-painting-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/mithila-painting-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1701,7 +1704,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 17,
+   "plates_done": 18,
    "plates_total": 19,
    "links": [
     {
@@ -1824,7 +1827,10 @@ window.STUDY = {
        "id": "rinpa-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/rinpa-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1850,7 +1856,10 @@ window.STUDY = {
        "id": "korean-chaekgeori-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/korean-chaekgeori-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1876,7 +1885,10 @@ window.STUDY = {
        "id": "batik-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/batik-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1902,7 +1914,10 @@ window.STUDY = {
        "id": "narrative-story-quilts-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/narrative-story-quilts-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1928,7 +1943,10 @@ window.STUDY = {
        "id": "ayacucho-retablo-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/ayacucho-retablo-v01.jpg",
+       "w": 720,
+       "h": 960
       }
      ],
      "links": [
@@ -1954,7 +1972,10 @@ window.STUDY = {
        "id": "ceramic-vessel-glazing-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/ceramic-vessel-glazing-v01.jpg",
+       "w": 720,
+       "h": 960
       }
      ],
      "links": [
@@ -1980,7 +2001,10 @@ window.STUDY = {
        "id": "carved-relief-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/carved-relief-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2024,7 +2048,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 6,
+   "plates_done": 13,
    "plates_total": 13,
    "links": [
     {
@@ -2286,7 +2310,10 @@ window.STUDY = {
        "id": "stylized-3d-rendering-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/stylized-3d-rendering-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2301,7 +2328,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 16,
+   "plates_done": 17,
    "plates_total": 17,
    "links": [
     {
@@ -2339,7 +2366,10 @@ window.STUDY = {
        "id": "mexican-muralism-v01",
        "variant": 1,
        "axis": "canonical",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/mexican-muralism-v01.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "mexican-muralism-v02",
@@ -2502,7 +2532,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 0,
+   "plates_done": 1,
    "plates_total": 9,
    "links": [
     {
