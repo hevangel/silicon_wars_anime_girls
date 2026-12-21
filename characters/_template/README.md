@@ -7,9 +7,9 @@ Templates for a character's written profile and for the three design assets each
 | File | Use |
 |---|---|
 | [profile.md](profile.md) | Character profile (README): short roster fields plus character depth |
-| [prompts/model_sheet.prompt.md](prompts/model_sheet.prompt.md) | Four-view turnaround, three close-ups, palette |
+| [prompts/model_sheet.prompt.md](prompts/model_sheet.prompt.md) | Four-view neutral turnaround, separated outfit and accessory breakdown, palette |
 | [prompts/reference_card.prompt.md](prompts/reference_card.prompt.md) | 2:3 painted portrait with a two-line nameplate |
-| [prompts/expressions.prompt.md](prompts/expressions.prompt.md) | One full body plus 12 labeled faces |
+| [prompts/expressions.prompt.md](prompts/expressions.prompt.md) | One full body plus 12 labeled faces (the primary expression reference) |
 | [prompts/chibi_sheet.prompt.md](prompts/chibi_sheet.prompt.md) | Chibi turnarounds, close-ups, palette, with the locked CHIBI tag |
 | [prompts/edit_pass.prompt.md](prompts/edit_pass.prompt.md) | Targeted correction of an accepted image |
 | [layout/](layout/) | Blank layout guides to pass as Image 2 (see below) |
@@ -20,7 +20,7 @@ Templates for a character's written profile and for the three design assets each
 
 | Guide | Size | Matches |
 |---|---|---|
-| ![Model sheet layout](layout/model_sheet_layout.png) [model_sheet_layout.png](layout/model_sheet_layout.png) | 1536 x 1024 | [Intel sheet](../intel/character_sheet.png) |
+| ![Model sheet layout](layout/model_sheet_layout.png) [model_sheet_layout.png](layout/model_sheet_layout.png) | 1536 x 1024 | [Intel sheet](../intel/character_sheet.png) (lower-left band updated in prompts to separated outfit and accessory flat-lay; keep expressions in `expressions.png`) |
 | ![Expression sheet layout](layout/expressions_layout.png) [expressions_layout.png](layout/expressions_layout.png) | 1536 x 1024 | [Intel expressions](../intel/expressions.png) |
 | [sheet_title_lockup.svg](layout/sheet_title_lockup.svg) | 312 x 140 | The locked logo / name / title / sub-title lockup shared by the model, chibi and expression sheets |
 | [expression_cell.svg](layout/expression_cell.svg) | 352 x 238 | One expression cell with its locked label box: gold-bordered cream cell, charcoal plaque on the top edge, same width for all 12 |
@@ -40,9 +40,9 @@ Every character wears at least one recognizable company logo or wordmark on a ga
 
 Generate the assets in this order, because each one is the identity input for the next:
 
-1. **Model sheet.** Image 1 is the design source: a figure cropped from an archived poster, or the character's existing card. Image 2 is the model sheet guide. This sheet becomes the identity reference for everything after it.
+1. **Model sheet.** Image 1 is the design source: a figure cropped from an archived poster, or the character's existing card. Image 2 is the model sheet guide. This sheet becomes the identity reference for everything after it. Keep all four turnaround faces neutral and expressionless, and lay out all garments and accessories separately on the lower left.
 2. **Reference card.** Image 1 is the model sheet; Image 2 is the card guide.
-3. **Expression sheet.** Image 1 is the model sheet; Image 2 is the expression guide.
+3. **Expression sheet.** Image 1 is the model sheet; Image 2 is the expression guide. All facial expression references live here.
 4. **Chibi sheet.** Image 1 is the model sheet; Image 2 is the chibi guide.
 5. **Correction passes**, one flaw at a time, with the edit-pass template.
 
@@ -64,7 +64,8 @@ When the design source is a painted card that has already been approved, as with
 3. Save outputs as `character_sheet.png`, `reference_card.jpg`, and `expressions.png` in the character folder. Don't overwrite files under `scratchpad/originals/`.
 4. Before accepting each image, check it at reading size:
    - Every label is spelled correctly and in order, and there is no extra text.
-   - Accessories that are always worn appear in each view and cell where their placement is visible.
+   - All turnaround poses (including `THREE-QUARTER`) have neutral, expressionless faces.
+   - Every worn garment and accessory appears in the lower-left flat-lay breakdown and in each view where its placement is visible.
    - The company mark is readable on the character in every asset, without moving it to the wrong side for rear views or close-ups.
    - Front-only items are absent from the back view.
    - Hair, headwear, and footwear are inside the frame.
