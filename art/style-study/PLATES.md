@@ -138,19 +138,19 @@
 ## Work and public life
 
 - [x] `mexican-muralism-v01` — Mexican muralism (1/4, canonical)
-- [ ] `mexican-muralism-v02` — Mexican muralism (2/4, re-keyed)
-- [ ] `mexican-muralism-v03` — Mexican muralism (3/4, re-framed)
-- [ ] `mexican-muralism-v04` — Mexican muralism (4/4, material-extreme)
-- [ ] `kalighat-painting-v01` — Kalighat painting (1/1, single study)
-- [ ] `french-realism-v01` — French Realism (1/1, single study)
-- [ ] `harlem-renaissance-mural-v01` — Harlem Renaissance mural and illustration (1/1, single study)
-- [ ] `new-objectivity-v01` — New Objectivity (1/1, single study)
-- [ ] `american-regionalism-v01` — American Regionalism (1/1, single study)
-- [ ] `soviet-socialist-realism-v01` — Soviet Socialist Realism (1/1, single study)
+- [x] `mexican-muralism-v02` — Mexican muralism (2/4, re-keyed)
+- [x] `mexican-muralism-v03` — Mexican muralism (3/4, re-framed)
+- [x] `mexican-muralism-v04` — Mexican muralism (4/4, material-extreme)
+- [x] `kalighat-painting-v01` — Kalighat painting (1/1, single study)
+- [x] `french-realism-v01` — French Realism (1/1, single study)
+- [x] `harlem-renaissance-mural-v01` — Harlem Renaissance mural and illustration (1/1, single study)
+- [x] `new-objectivity-v01` — New Objectivity (1/1, single study)
+- [x] `american-regionalism-v01` — American Regionalism (1/1, single study)
+- [x] `soviet-socialist-realism-v01` — Soviet Socialist Realism (1/1, single study)
 
 ## Light, weather, and landscape
 
-- [ ] `chinese-ink-landscape-v01` — Chinese ink landscape (1/4, canonical)
+- [x] `chinese-ink-landscape-v01` — Chinese ink landscape (1/4, canonical)
 - [ ] `chinese-ink-landscape-v02` — Chinese ink landscape (2/4, re-keyed)
 - [ ] `chinese-ink-landscape-v03` — Chinese ink landscape (3/4, re-framed)
 - [ ] `chinese-ink-landscape-v04` — Chinese ink landscape (4/4, material-extreme)

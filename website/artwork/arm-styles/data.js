@@ -4,9 +4,9 @@ window.STUDY = {
  "character": "Arm, the Pocket Architect · Silicon Wars",
  "generated_with": "Seedream",
  "coverage": {
-  "rendered": 121,
+  "rendered": 131,
   "total": 219,
-  "percent": 55.3
+  "percent": 59.8
  },
  "identity": "assets/arm-identity.jpg",
  "lessons": [
@@ -1660,7 +1660,10 @@ window.STUDY = {
        "id": "kalighat-painting-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/kalighat-painting-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -1704,7 +1707,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 18,
+   "plates_done": 19,
    "plates_total": 19,
    "links": [
     {
@@ -2375,19 +2378,28 @@ window.STUDY = {
        "id": "mexican-muralism-v02",
        "variant": 2,
        "axis": "re-keyed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/mexican-muralism-v02.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "mexican-muralism-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/mexican-muralism-v03.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "mexican-muralism-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/mexican-muralism-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2413,7 +2425,10 @@ window.STUDY = {
        "id": "french-realism-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/french-realism-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2439,7 +2454,10 @@ window.STUDY = {
        "id": "harlem-renaissance-mural-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/harlem-renaissance-mural-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2465,7 +2483,10 @@ window.STUDY = {
        "id": "new-objectivity-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/new-objectivity-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2491,7 +2512,10 @@ window.STUDY = {
        "id": "american-regionalism-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/american-regionalism-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2517,7 +2541,10 @@ window.STUDY = {
        "id": "soviet-socialist-realism-v01",
        "variant": 1,
        "axis": "single study",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/soviet-socialist-realism-v01.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2532,7 +2559,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 1,
+   "plates_done": 9,
    "plates_total": 9,
    "links": [
     {
@@ -2570,7 +2597,10 @@ window.STUDY = {
        "id": "chinese-ink-landscape-v01",
        "variant": 1,
        "axis": "canonical",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/chinese-ink-landscape-v01.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "chinese-ink-landscape-v02",
@@ -2743,7 +2773,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 0,
+   "plates_done": 1,
    "plates_total": 14,
    "links": [
     {
