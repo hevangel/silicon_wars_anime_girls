@@ -4,9 +4,9 @@ window.STUDY = {
  "character": "Arm, the Pocket Architect · Silicon Wars",
  "generated_with": "Seedream",
  "coverage": {
-  "rendered": 131,
+  "rendered": 142,
   "total": 219,
-  "percent": 59.8
+  "percent": 64.8
  },
  "identity": "assets/arm-identity.jpg",
  "lessons": [
@@ -2606,19 +2606,28 @@ window.STUDY = {
        "id": "chinese-ink-landscape-v02",
        "variant": 2,
        "axis": "re-keyed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/chinese-ink-landscape-v02.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "chinese-ink-landscape-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/chinese-ink-landscape-v03.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "chinese-ink-landscape-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/chinese-ink-landscape-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2644,25 +2653,37 @@ window.STUDY = {
        "id": "impressionism-v01",
        "variant": 1,
        "axis": "canonical",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/impressionism-v01.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "impressionism-v02",
        "variant": 2,
        "axis": "re-keyed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/impressionism-v02.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "impressionism-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/impressionism-v03.jpg",
+       "w": 720,
+       "h": 960
       },
       {
        "id": "impressionism-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/impressionism-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2688,25 +2709,37 @@ window.STUDY = {
        "id": "romanticism-v01",
        "variant": 1,
        "axis": "canonical",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/romanticism-v01.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "romanticism-v02",
        "variant": 2,
        "axis": "re-keyed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/romanticism-v02.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "romanticism-v03",
        "variant": 3,
        "axis": "re-framed",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/romanticism-v03.jpg",
+       "w": 720,
+       "h": 1080
       },
       {
        "id": "romanticism-v04",
        "variant": 4,
        "axis": "material-extreme",
-       "status": "pending"
+       "status": "rendered",
+       "src": "assets/romanticism-v04.jpg",
+       "w": 720,
+       "h": 1080
       }
      ],
      "links": [
@@ -2773,7 +2806,7 @@ window.STUDY = {
      ]
     }
    ],
-   "plates_done": 1,
+   "plates_done": 12,
    "plates_total": 14,
    "links": [
     {
