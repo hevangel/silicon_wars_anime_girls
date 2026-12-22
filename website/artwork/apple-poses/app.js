@@ -6,14 +6,12 @@
     query: "",
     category: "all",
     sheet: "all",
-    view: "compare",
     filtered: data.poses,
     activeId: null,
   };
 
   const $ = (id) => document.getElementById(id);
   const poseGrid = $("poseGrid");
-  const sheetsGrid = $("sheetsGrid");
   const searchInput = $("searchInput");
   const statusLine = $("statusLine");
   const categoryFilters = $("categoryFilters");
@@ -83,24 +81,6 @@
     render();
   }
 
-  // View toggle
-  document.querySelectorAll(".view-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.view = btn.dataset.view;
-      document.querySelectorAll(".view-btn").forEach((b) => b.classList.toggle("is-active", b.dataset.view === state.view));
-      if (state.view === "sheets") {
-        poseGrid.hidden = true;
-        sheetsGrid.hidden = false;
-        renderSheets();
-      } else {
-        sheetsGrid.hidden = true;
-        poseGrid.hidden = false;
-        poseGrid.classList.toggle("is-apple-only", state.view === "apple");
-        render();
-      }
-    });
-  });
-
   searchInput.addEventListener("input", () => {
     state.query = searchInput.value.trim().toLowerCase();
     render();
@@ -115,32 +95,7 @@
     } catch {}
   }
 
-  function renderSheets() {
-    if (sheetsGrid.childElementCount > 0) {
-      statusLine.textContent = "Showing all 9 original reference sheets (12 poses per sheet, 108 total).";
-      return;
-    }
-    for (let s = 1; s <= 9; s++) {
-      const start = (s - 1) * 12 + 1;
-      const end = s * 12;
-      const fig = document.createElement("figure");
-      fig.className = "sheet-card";
-      fig.innerHTML = `
-        <a href="refs/sheets/sheet-${String(s).padStart(2, "0")}.jpg" target="_blank" rel="noopener noreferrer">
-          <img src="refs/sheets/sheet-${String(s).padStart(2, "0")}.jpg" loading="lazy" alt="Original reference sheet ${s} of 9 covering poses #${start} to #${end}">
-        </a>
-        <figcaption>
-          <span>Sheet ${s}/9</span>
-          <span>Poses #${start}–#${end}</span>
-        </figcaption>
-      `;
-      sheetsGrid.appendChild(fig);
-    }
-    statusLine.textContent = "Showing all 9 original reference sheets (12 poses per sheet, 108 total).";
-  }
-
   function render() {
-    if (state.view === "sheets") return;
     const q = state.query;
     const filtered = data.poses.filter((p) => {
       if (state.category !== "all" && p.category !== state.category) return false;
@@ -167,10 +122,6 @@
 
       card.innerHTML = `
         <div class="pose-card__media" role="button" tabindex="0" aria-label="Inspect pose #${p.id}: ${p.tags}">
-          <div class="media-slot media-slot--ref">
-            <span class="slot-label">Ref</span>
-            <img src="${p.ref_pose}" loading="lazy" alt="Original clipped reference for pose #${p.id}: ${p.tags}">
-          </div>
           <div class="media-slot media-slot--apple">
             <span class="slot-label">Apple</span>
             <span class="slot-num">#${String(p.id).padStart(3, "0")}</span>
@@ -220,9 +171,6 @@
     $("modalJa").textContent = p.label_ja;
     $("modalScene").textContent = p.scene;
     $("modalPrompt").textContent = p.prompt;
-
-    $("modalRefImg").src = p.ref_pose;
-    $("modalRefImg").alt = `Original clipped reference for pose #${p.id}: ${p.tags}`;
 
     const appleImg = $("modalAppleImg");
     const placeholder = $("modalApplePlaceholder");

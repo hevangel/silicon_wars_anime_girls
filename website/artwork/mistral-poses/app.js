@@ -5,14 +5,12 @@
   const state = {
     query: "",
     category: "all",
-    view: "compare",
     filtered: data.poses,
     activeId: null,
   };
 
   const $ = (id) => document.getElementById(id);
   const poseGrid = $("poseGrid");
-  const sheetsGrid = $("sheetsGrid");
   const searchInput = $("searchInput");
   const statusLine = $("statusLine");
   const categoryFilters = $("categoryFilters");
@@ -57,24 +55,6 @@
     categoryFilters.appendChild(btn);
   });
 
-  // View mode
-  document.querySelectorAll(".view-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.view = btn.dataset.view;
-      document.querySelectorAll(".view-btn").forEach((b) => b.classList.toggle("is-active", b.dataset.view === state.view));
-      if (state.view === "sheets") {
-        poseGrid.hidden = true;
-        sheetsGrid.hidden = false;
-        renderSheets();
-      } else {
-        sheetsGrid.hidden = true;
-        poseGrid.hidden = false;
-        poseGrid.classList.toggle("is-mistral-only", state.view === "mistral");
-        render();
-      }
-    });
-  });
-
   searchInput.addEventListener("input", () => {
     state.query = searchInput.value.trim().toLowerCase();
     render();
@@ -89,33 +69,7 @@
     } catch {}
   }
 
-  function renderSheets() {
-    if (sheetsGrid.childElementCount > 0) {
-      statusLine.textContent = "Showing all 4 original pose-name sheets (6 poses per sheet, 24 total).";
-      return;
-    }
-    const labels = [
-      "Sheet 1/4 · Sitting (座りポーズ 6選)",
-      "Sheet 2/4 · Lying & Floor (寝・床ポーズ 6選)",
-      "Sheet 3/4 · Standing (立ちポーズ 6選)",
-      "Sheet 4/4 · Scene (場面ポーズ 6選)",
-    ];
-    for (let s = 1; s <= 4; s++) {
-      const fig = document.createElement("figure");
-      fig.className = "sheet-card";
-      fig.innerHTML = `
-        <a href="refs/sheets/sheet-${String(s).padStart(2, "0")}.jpg" target="_blank" rel="noopener noreferrer">
-          <img src="refs/sheets/sheet-${String(s).padStart(2, "0")}.jpg" loading="lazy" alt="${labels[s - 1]}">
-        </a>
-        <figcaption><span>${labels[s - 1]}</span></figcaption>
-      `;
-      sheetsGrid.appendChild(fig);
-    }
-    statusLine.textContent = "Showing all 4 original pose-name sheets (6 poses per sheet, 24 total).";
-  }
-
   function render() {
-    if (state.view === "sheets") return;
     const q = state.query;
     const filtered = data.poses.filter((p) => {
       if (state.category !== "all" && p.category !== state.category) return false;
@@ -141,10 +95,6 @@
 
       card.innerHTML = `
         <div class="pose-card__media" role="button" tabindex="0" aria-label="Inspect pose #${p.id}: ${p.tag}">
-          <div class="media-slot media-slot--ref">
-            <span class="slot-label">Ref</span>
-            <img src="${p.ref_pose}" loading="lazy" alt="Clipped reference card for pose #${p.id}: ${p.tag} (${p.label_ja})">
-          </div>
           <div class="media-slot media-slot--mistral">
             <span class="slot-label">Mistral</span>
             <span class="slot-num">#${String(p.id).padStart(2, "0")}</span>
@@ -195,9 +145,6 @@
     $("modalTag").textContent = p.tag;
     $("modalScene").textContent = p.scene;
     $("modalPrompt").textContent = p.prompt;
-
-    $("modalRefImg").src = p.ref_pose;
-    $("modalRefImg").alt = `Clipped reference for ${p.tag}`;
 
     const img = $("modalMistralImg");
     const placeholder = $("modalPlaceholder");

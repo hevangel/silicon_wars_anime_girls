@@ -5,14 +5,12 @@
   const state = {
     query: "",
     volume: "all",
-    view: "compare",
     filtered: data.compositions,
     activeId: null,
   };
 
   const $ = (id) => document.getElementById(id);
   const compGrid = $("compGrid");
-  const sheetsGrid = $("sheetsGrid");
   const searchInput = $("searchInput");
   const statusLine = $("statusLine");
   const volumeFilters = $("volumeFilters");
@@ -55,24 +53,6 @@
     volumeFilters.appendChild(btn);
   });
 
-  // View toggle
-  document.querySelectorAll(".view-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.view = btn.dataset.view;
-      document.querySelectorAll(".view-btn").forEach((b) => b.classList.toggle("is-active", b.dataset.view === state.view));
-      if (state.view === "sheets") {
-        compGrid.hidden = true;
-        sheetsGrid.hidden = false;
-        renderSheets();
-      } else {
-        sheetsGrid.hidden = true;
-        compGrid.hidden = false;
-        compGrid.classList.toggle("is-samsung-only", state.view === "samsung");
-        render();
-      }
-    });
-  });
-
   searchInput.addEventListener("input", () => {
     state.query = searchInput.value.trim().toLowerCase();
     render();
@@ -87,35 +67,7 @@
     } catch {}
   }
 
-  function renderSheets() {
-    if (sheetsGrid.childElementCount > 0) {
-      statusLine.textContent = "Showing all 6 original composition sheets (9 compositions per sheet, 54 total).";
-      return;
-    }
-    const labels = [
-      "Vol.01 · 美しく見せる構図 (#01–#09)",
-      "Vol.02 · 視線を操る構図 (#10–#18)",
-      "Vol.03 · 洗練されて見える構図 (#19–#27)",
-      "Vol.04 · 物語を伝える構図 (#28–#36)",
-      "Vol.05 · 色気を出す構図 (#37–#45)",
-      "Vol.06 · 彼氏目線・距離感 (#46–#54)",
-    ];
-    for (let s = 1; s <= 6; s++) {
-      const fig = document.createElement("figure");
-      fig.className = "sheet-card";
-      fig.innerHTML = `
-        <a href="refs/sheets/sheet-${String(s).padStart(2, "0")}.jpg" target="_blank" rel="noopener noreferrer">
-          <img src="refs/sheets/sheet-${String(s).padStart(2, "0")}.jpg" loading="lazy" alt="${labels[s - 1]}">
-        </a>
-        <figcaption><span>${labels[s - 1]}</span></figcaption>
-      `;
-      sheetsGrid.appendChild(fig);
-    }
-    statusLine.textContent = "Showing all 6 original composition sheets (9 compositions per sheet, 54 total).";
-  }
-
   function render() {
-    if (state.view === "sheets") return;
     const q = state.query;
     const filtered = data.compositions.filter((c) => {
       if (state.volume !== "all" && c.volume !== state.volume) return false;
@@ -141,10 +93,6 @@
 
       card.innerHTML = `
         <div class="comp-card__media" role="button" tabindex="0" aria-label="Inspect composition #${c.id}: ${c.name_en}">
-          <div class="media-slot media-slot--ref">
-            <span class="slot-label">Ref</span>
-            <img src="${c.ref_pose}" loading="lazy" alt="Clipped reference for #${c.id}: ${c.name_en} (${c.name_ja})">
-          </div>
           <div class="media-slot media-slot--samsung">
             <span class="slot-label">Samsung</span>
             <span class="slot-num">#${String(c.id).padStart(2, "0")}</span>
@@ -192,9 +140,6 @@
     $("modalEffect").textContent = c.effect_ja;
     $("modalGuide").textContent = c.guide_lines;
     $("modalPrompt").textContent = c.prompt;
-
-    $("modalRefImg").src = c.ref_pose;
-    $("modalRefImg").alt = `Clipped reference for ${c.name_en}`;
 
     const img = $("modalSamsungImg");
     const placeholder = $("modalPlaceholder");

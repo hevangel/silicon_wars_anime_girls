@@ -20,7 +20,7 @@ Templates for a character's written profile and for the three design assets each
 
 | Guide | Size | Matches |
 |---|---|---|
-| ![Model sheet layout](layout/model_sheet_layout.png) [model_sheet_layout.png](layout/model_sheet_layout.png) | 1536 x 1024 | [Intel sheet](../intel/character_sheet.png) (lower-left band updated in prompts to separated outfit and accessory flat-lay; keep expressions in `expressions.png`) |
+| ![Model sheet layout](layout/model_sheet_layout.png) [model_sheet_layout.png](layout/model_sheet_layout.png) | 1536 x 1024 | [Intel sheet](../intel/character_sheet.png) (lower-left band shows separated outfit and accessory flat-lay; keep expressions in `expressions.png`) |
 | ![Expression sheet layout](layout/expressions_layout.png) [expressions_layout.png](layout/expressions_layout.png) | 1536 x 1024 | [Intel expressions](../intel/expressions.png) |
 | [sheet_title_lockup.svg](layout/sheet_title_lockup.svg) | 312 x 140 | The locked logo / name / title / sub-title lockup shared by the model, chibi and expression sheets |
 | [expression_cell.svg](layout/expression_cell.svg) | 352 x 238 | One expression cell with its locked label box: gold-bordered cream cell, charcoal plaque on the top edge, same width for all 12 |

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f7fc">
-  <meta name="description" content="24 essential named poses across Sitting, Lying/Floor, Standing, and Scene categories demonstrated with Mistral AI (The Tiny Titan of Europe), paired side-by-side with clipped pose references and generated via Gemini Web.">
+  <meta name="description" content="24 essential named poses across Sitting, Lying/Floor, Standing, and Scene categories demonstrated with Mistral AI (The Tiny Titan of Europe), generated via Gemini Web.">
   <title>Mistral: 24 Named Poses Dictionary (Gemini) — Silicon Wars</title>
   <link rel="icon" href="../../comics/chip.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -31,9 +31,7 @@
         <p class="eyebrow">Pose Dictionary · Gemini Web · 4 Sheets · 24 Named Poses</p>
         <h1 id="hero-title">Mistral: <span>24 Named Poses.</span></h1>
         <p class="hero__lead">
-          Instead of writing long, tangled descriptions for a pose, one crisp English pose name unlocks the exact silhouette—and pairing it with light and setting brings it to life. Every plate pairs the clipped pose card from
-          <a href="https://x.com/comback_nao6/status/2125543019265069095" target="_blank" rel="noopener noreferrer">ナオミチ (@comback_nao6)</a>
-          with a dedicated <strong>Gemini Web</strong> illustration of <strong>Mistral AI — The Tiny Titan of Europe</strong>, generated one pose per image using her official character sheet as reference.
+          Instead of writing long, tangled descriptions for a pose, one crisp English pose name unlocks the exact silhouette—and pairing it with light and setting brings it to life. Every plate features a dedicated <strong>Gemini Web</strong> illustration of <strong>Mistral AI — The Tiny Titan of Europe</strong>, generated one pose per image using her official character sheet as reference.
         </p>
 
         <div class="hero__stats" aria-live="polite">
@@ -68,12 +66,6 @@
           <span class="sr-only">Search pose names, Japanese labels, or scenes</span>
           <input id="searchInput" type="search" placeholder="Search pose tags (wariza, contrapposto, cat stretch, seiza, 頬杖)…">
         </label>
-
-        <div class="view-group" role="group" aria-label="Display mode">
-          <button type="button" class="view-btn is-active" data-view="compare">Side-by-Side</button>
-          <button type="button" class="view-btn" data-view="mistral">Mistral Only</button>
-          <button type="button" class="view-btn" data-view="sheets">Original 4 Sheets</button>
-        </div>
       </div>
 
       <div class="filter-bar">
@@ -84,7 +76,6 @@
     </section>
 
     <section id="poseGrid" class="pose-grid" aria-label="24 named poses gallery"></section>
-    <section id="sheetsGrid" class="sheets-grid" hidden aria-label="Original 4 reference sheets"></section>
   </main>
 
   <dialog id="poseDialog" class="modal" aria-labelledby="modalTitle">
@@ -103,10 +94,6 @@
 
       <div class="modal__body">
         <div class="modal__compare">
-          <figure class="compare-pane">
-            <span class="pane-badge">Original Clip · Ref</span>
-            <img id="modalRefImg" src="" alt="">
-          </figure>
           <figure class="compare-pane">
             <span class="pane-badge pane-badge--mistral">Mistral · Gemini Web</span>
             <img id="modalMistralImg" src="" alt="">

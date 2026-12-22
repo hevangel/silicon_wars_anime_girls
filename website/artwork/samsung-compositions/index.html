@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1120">
-  <meta name="description" content="54 photo composition techniques across 6 volumes demonstrated with Samsung (The Everything Empress), complete with overlaid geometric composition guide lines and clipped original references.">
+  <meta name="description" content="54 photo composition techniques across 6 volumes demonstrated with Samsung (The Everything Empress), complete with overlaid geometric composition guide lines.">
   <title>Samsung: 54 Photo Compositions Guide (Gemini) — Silicon Wars</title>
   <link rel="icon" href="../../comics/chip.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -31,9 +31,7 @@
         <p class="eyebrow">Composition Atlas · Gemini Web · 6 Volumes · 54 Patterns</p>
         <h1 id="hero-title">Samsung: <span>54 Photo Compositions.</span></h1>
         <p class="hero__lead">
-          Good visual taste isn't magic—it's a vocabulary of <strong>54 repeatable composition patterns</strong>. Every plate below pairs the clipped composition reference from
-          <a href="https://x.com/comback_nao6/status/2127175789502144845" target="_blank" rel="noopener noreferrer">ナオミチ (@comback_nao6)</a>
-          with a dedicated <strong>Gemini Web</strong> render of <strong>Samsung — The Everything Empress</strong>, preserving the <strong>overlaid golden-yellow composition guide lines</strong> directly inside each image so you can see exactly how the eye moves.
+          Good visual taste isn't magic—it's a vocabulary of <strong>54 repeatable composition patterns</strong>. Every plate below features a dedicated <strong>Gemini Web</strong> render of <strong>Samsung — The Everything Empress</strong>, preserving the <strong>overlaid golden-yellow composition guide lines</strong> directly inside each image so you can see exactly how the eye moves.
         </p>
 
         <div class="hero__stats" aria-live="polite">
@@ -68,12 +66,6 @@
           <span class="sr-only">Search compositions, Japanese names, effects, or guide lines</span>
           <input id="searchInput" type="search" placeholder="Search #1–54, composition (Rule of Thirds, Golden Spiral, S-Curve, POV, 三分割)…">
         </label>
-
-        <div class="view-group" role="group" aria-label="Display mode">
-          <button type="button" class="view-btn is-active" data-view="compare">Side-by-Side</button>
-          <button type="button" class="view-btn" data-view="samsung">Samsung Only</button>
-          <button type="button" class="view-btn" data-view="sheets">Original 6 Sheets</button>
-        </div>
       </div>
 
       <div class="filter-bar">
@@ -84,7 +76,6 @@
     </section>
 
     <section id="compGrid" class="comp-grid" aria-label="54 compositions gallery"></section>
-    <section id="sheetsGrid" class="sheets-grid" hidden aria-label="Original 6 composition sheets"></section>
   </main>
 
   <dialog id="compDialog" class="modal" aria-labelledby="modalTitle">
@@ -103,10 +94,6 @@
 
       <div class="modal__body">
         <div class="modal__compare">
-          <figure class="compare-pane">
-            <span class="pane-badge">Original Clip · Ref</span>
-            <img id="modalRefImg" src="" alt="">
-          </figure>
           <figure class="compare-pane">
             <span class="pane-badge pane-badge--samsung">Samsung · Gemini Web</span>
             <img id="modalSamsungImg" src="" alt="">

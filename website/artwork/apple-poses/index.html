@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f6f8">
-  <meta name="description" content="108 two-tag camera angle and composition prompts demonstrated with Apple (The Silver Perfectionist), paired side-by-side with clipped original pose references and generated via Gemini Web.">
+  <meta name="description" content="108 two-tag camera angle and composition prompts demonstrated with Apple (The Silver Perfectionist), generated via Gemini Web.">
   <title>Apple: 108 Camera Angles &amp; Poses (Gemini) — Silicon Wars</title>
   <link rel="icon" href="../../comics/chip.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -31,9 +31,7 @@
         <p class="eyebrow">Composition Atlas · Gemini Web · 9 Sheets · 108 Poses</p>
         <h1 id="hero-title">Apple: <span>108 Angles &amp; Poses.</span></h1>
         <p class="hero__lead">
-          Combining <strong>two camera/angle tags</strong> with a concrete pose and location breaks AI art out of monotonous standing shots. Every plate below pairs the clipped original pose reference from
-          <a href="https://x.com/comback_nao6/status/2130044687297749092" target="_blank" rel="noopener noreferrer">ナオミチ (@comback_nao6)</a>
-          with a dedicated <strong>Gemini Web</strong> illustration of <strong>Apple — The Silver Perfectionist</strong>, generated one pose per image using her official character sheet as reference.
+          Combining <strong>two camera/angle tags</strong> with a concrete pose and location breaks AI art out of monotonous standing shots. Every plate below features a dedicated <strong>Gemini Web</strong> illustration of <strong>Apple — The Silver Perfectionist</strong>, generated one pose per image using her official character sheet as reference.
         </p>
 
         <div class="hero__stats" id="heroStats" aria-live="polite">
@@ -44,10 +42,6 @@
           <div class="stat-card">
             <span class="stat-val" id="statGenerated">0</span>
             <span class="stat-label">Apple Renders</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-val">9</span>
-            <span class="stat-label">Reference Sheets</span>
           </div>
         </div>
       </div>
@@ -68,24 +62,17 @@
           <span class="sr-only">Search poses, tags, Japanese labels, or scenes</span>
           <input id="searchInput" type="search" placeholder="Search #1–108, tags (fisheye, bokeh, dutch angle, from below), or scene…">
         </label>
-
-        <div class="view-group" role="group" aria-label="Display mode">
-          <button type="button" class="view-btn is-active" data-view="compare">Side-by-Side</button>
-          <button type="button" class="view-btn" data-view="apple">Apple Only</button>
-          <button type="button" class="view-btn" data-view="sheets">Original 9 Sheets</button>
-        </div>
       </div>
 
       <div class="filter-bar">
         <div class="filter-group" id="categoryFilters" role="group" aria-label="Filter by composition category"></div>
-        <div class="sheet-group" id="sheetFilters" role="group" aria-label="Filter by reference sheet"></div>
+        <div class="sheet-group" id="sheetFilters" role="group" aria-label="Filter by set"></div>
       </div>
 
       <p class="status-line" id="statusLine" aria-live="polite"></p>
     </section>
 
     <section id="poseGrid" class="pose-grid" aria-label="108 pose gallery"></section>
-    <section id="sheetsGrid" class="sheets-grid" hidden aria-label="Original 9 reference sheets"></section>
   </main>
 
   <dialog id="poseDialog" class="modal" aria-labelledby="modalTitle">
@@ -104,10 +91,6 @@
 
       <div class="modal__body">
         <div class="modal__compare">
-          <figure class="compare-pane">
-            <span class="pane-badge">Original Clip · Ref</span>
-            <img id="modalRefImg" src="" alt="">
-          </figure>
           <figure class="compare-pane compare-pane--apple">
             <span class="pane-badge pane-badge--apple">Apple · Gemini Web</span>
             <img id="modalAppleImg" src="" alt="">
