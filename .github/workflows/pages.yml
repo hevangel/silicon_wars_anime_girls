@@ -34,8 +34,8 @@ jobs:
       - name: Stage site tree
         run: |
           # Publish ONLY what the site serves: the root redirect page, the
-          # website/ tree, and the two outside files that website pages link
-          # to (the ED Walk panorama original and the Microsoft character
+          # website/ tree, and the outside files that website pages link
+          # to (the ED Walk panorama, racing drivers and Microsoft character
           # sheet). The full repo tree is ~1.6 GB and GitHub rejects Pages
           # artifacts over 1 GB (run 47562982378, 2026-12-05); this staging
           # is ~780 MB and preserves every existing URL.
@@ -44,6 +44,10 @@ jobs:
           rsync -a website/ _site/website/
           rsync -a art/ed-walk/ _site/art/ed-walk/
           cp characters/microsoft/character_sheet.png _site/characters/microsoft/
+          for driver in intel amd nvidia; do
+            mkdir -p "_site/characters/$driver"
+            cp characters/"$driver"/{character_sheet,expressions}.png "_site/characters/$driver/"
+          done
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
