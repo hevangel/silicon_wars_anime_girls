@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="24 charming anime poses and gestures across Classic Cuteness, Heart-Fluttering, Cute Reactions, and Full of Charm demonstrated with Google (The Rainbow Polymath), generated via Gemini Web.">
+  <title>Google: 24 Charming Poses &amp; Gestures (Gemini) — Silicon Wars</title>
+  <link rel="icon" href="../../comics/chip.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to 24 poses</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="brand" href="../../../">
+        <img src="../../comics/chip.svg" width="24" height="24" alt="">
+        <span>Silicon Wars</span>
+      </a>
+      <nav class="site-bar__nav" aria-label="Breadcrumb">
+        <a href="../">← Artwork</a>
+        <button type="button" id="themeToggle" class="pill-btn" aria-pressed="false">Dark gallery</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">Pose Dictionary · Gemini Web · 4 Sets · 24 Charming Poses</p>
+        <h1 id="hero-title">Google: <span>24 Charming Poses.</span></h1>
+        <p class="hero__lead">
+          Same character, same outfit—24 expressive anime gestures and poses adapted from <strong>@yukijiokuribito</strong>'s 4-sheet pose guide. Every plate features a dedicated <strong>Gemini Web</strong> illustration of <strong>Google — The Rainbow Polymath</strong>, generated one pose per image using her official character sheet as reference.
+        </p>
+
+        <div class="hero__stats" aria-live="polite">
+          <div class="stat-card">
+            <span class="stat-val" id="statTotal">24</span>
+            <span class="stat-label">Charming Poses</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val" id="statGenerated">0</span>
+            <span class="stat-label">Google Renders</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val">4</span>
+            <span class="stat-label">Categories</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__anchor" aria-label="Google character reference">
+        <figure class="anchor-card">
+          <img src="images/ref-google-sheet.webp" alt="Google official Silicon Wars character turnaround sheet showing her messy dark high ponytail with rainbow streaks, gold star hairpin, white oversized G sweatshirt, rainbow crossbody satchel, Waymo belt charm, and green Android plush.">
+          <figcaption>
+            <strong>Character Anchor · Google</strong> — Messy dark high ponytail with rainbow streaks, gold star hairpin, sparkling teal-green eyes, white oversized G sweatshirt, rainbow crossbody satchel, Waymo belt charm, and green Android plush.
+          </figcaption>
+        </figure>
+      </aside>
+    </section>
+
+    <section class="controls" aria-label="Filter and search poses">
+      <div class="controls__row">
+        <label class="search-box" for="searchInput">
+          <span class="sr-only">Search pose names, Japanese labels, or scenes</span>
+          <input id="searchInput" type="search" placeholder="Search pose tags (Sleeve Cover, Looking Up, Wink, 萌え袖, 上目遣い)…">
+        </label>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group" id="categoryFilters" role="group" aria-label="Filter by pose category"></div>
+      </div>
+
+      <p class="status-line" id="statusLine" aria-live="polite"></p>
+    </section>
+
+    <section id="poseGrid" class="pose-grid" aria-label="24 charming poses gallery"></section>
+  </main>
+
+  <dialog id="poseDialog" class="modal" aria-labelledby="modalTitle">
+    <div class="modal__shell">
+      <header class="modal__head">
+        <div>
+          <p class="modal__kicker" id="modalKicker"></p>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <div class="modal__nav">
+          <button type="button" id="prevBtn" class="icon-btn" title="Previous pose (←)">← Prev</button>
+          <button type="button" id="nextBtn" class="icon-btn" title="Next pose (→)">Next →</button>
+          <button type="button" id="closeModalBtn" class="icon-btn" aria-label="Close dialog">✕</button>
+        </div>
+      </header>
+
+      <div class="modal__body">
+        <div class="modal__compare">
+          <figure class="compare-pane">
+            <span class="pane-badge pane-badge--mistral">Google · Gemini Web</span>
+            <img id="modalGoogleImg" src="" alt="">
+            <div id="modalPlaceholder" class="mistral-placeholder" hidden>
+              <span>Generation queued</span>
+            </div>
+          </figure>
+        </div>
+
+        <div class="modal__details">
+          <div class="detail-meta">
+            <span class="tag-pill" id="modalCategory"></span>
+            <span class="ja-label" id="modalJa"></span>
+          </div>
+
+          <div class="detail-block">
+            <div class="prompt-head">
+              <h3>Pose Name Tag</h3>
+              <button type="button" id="modalCopyTagBtn" class="pill-btn">Copy tag</button>
+            </div>
+            <pre class="prompt-code prompt-code--short" id="modalTag"></pre>
+          </div>
+
+          <div class="detail-block">
+            <h3>Scene &amp; Pose Direction</h3>
+            <p id="modalScene"></p>
+          </div>
+
+          <div class="detail-block">
+            <div class="prompt-head">
+              <h3>Full Gemini Prompt</h3>
+              <button type="button" id="modalCopyBtn" class="pill-btn">Copy prompt</button>
+            </div>
+            <pre class="prompt-code" id="modalPrompt"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>Fictional fan art unaffiliated with the companies depicted. Pose list adapted from <a href="https://x.com/yukijiokuribito/status/2134958332540571987" target="_blank" rel="noopener noreferrer">@yukijiokuribito</a>.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

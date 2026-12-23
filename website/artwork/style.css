@@ -70,6 +70,7 @@ button:hover { background: #f4f2ec; }
 .work--grok-qc,
 .work--apple-poses,
 .work--mistral-poses,
+.work--google-poses,
 .work--samsung-compositions { max-width: 38rem; }
 .painting-styles-page { --style-column-gap: clamp(.75rem, 3vw, 1.5rem); }
 .painting-styles-page .piece-header { max-width: 65rem; }

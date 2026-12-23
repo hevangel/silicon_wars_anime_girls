@@ -104,3 +104,14 @@ Use a 1280 × 1920 portrait 2:3 canvas. Draw one coherent scene and character po
 **CHROME (locked):** Match Image 2's frame and nameplate exactly. Frame: a thin gold outer border with a fine darker-gold inner hairline, one small gold diamond at top center, uniform on all four sides, with no art crossing it. Nameplate: a dark charcoal hexagon-ended plate across the bottom with a thin gold outline, a gold diamond at each end and one centered below it, holding exactly two centered lines of serif capitals in cream: the name large, the title smaller between two short gold rules. **LOGO RULE (locked):** no company logo, emblem or brand mark anywhere outside the character's own costume and props as described in the model sheet. None in the frame, none in the nameplate, none as a header, and no watermark, tagline, banner, profile panel or any text beyond the two nameplate lines.
 
 Render exactly "AMD" and "THE CRIMSON CHALLENGER" on the two centered nameplate lines.
+
+## Layer-split model sheet update
+
+- Output: [character_sheet.png](character_sheet.png) (2496 × 1664 render exported at 1920 × 1280)
+- Input: Previous [character_sheet.png](character_sheet.png)
+- Generator: `aao` Gemini web CLI (`https://gemini.google.com/image`, model `4 Neon` / Nano Banana 3)
+- Session: `https://gemini.google.com/app/27440b2d80a6970d`
+
+### Prompt
+
+Update the attached Silicon Wars character model sheet for AMD (THE CRIMSON CHALLENGER) to include a clear OUTFIT LAYER SPLIT breakdown while preserving her exact identity, face, art style, and sheet chrome from Image 1. Landscape 3:2 canvas on warm off-white paper (#F4F1EC) with a thin charcoal outer frame and fine gold inner hairline. Keep the exact top-left title lockup: AMD arrow-mark wordmark, 'THE CRIMSON CHALLENGER', and 'SILICON WARS' inside the bottom gold rule. Across the upper area, show four full-body standing figures at the exact same scale and baseline with dark charcoal plaques: 'FRONT' (full outfit with off-shoulder red/black cropped jacket), 'INNER LAYER' (jacket removed, showing her black tactical crop top with red AMD mark, gold-buckled shoulder/chest harness, bare athletic shoulders and arms, fingerless gloves, chiplet belt, cargo trousers, and boots), 'SIDE' (full outfit), and 'BACK' (full outfit). Below the thin gold horizontal divider with centered diamond, divide the lower area cleanly: on the left half, show a crisp 'LAYER SPLIT' exploded costume breakdown displaying the separated clothing and gear pieces floating neatly apart with small labels ('CROPPED JACKET', 'CROP TOP & HARNESS', 'CHIPLET POUCH & BELT', 'HEADPHONES', 'COMBAT BOOTS'); on the right half, keep the three head-and-shoulders expression close-ups ('SMUG', 'FOCUSED', 'SURPRISED') and the six plain square color swatches at the lower right. Match Image 1's exact anime linework, cel shading, fire-red high ponytail with gold-banded side braid, amber eyes, gold diamond earrings, and crimson/black/gold palette.
