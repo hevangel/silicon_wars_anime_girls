@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0b16">
+  <meta name="description" content="Play Silicon Wars games in your browser. Race Intel, AMD and NVIDIA along Sunset Coast in Cyber Circuit.">
+  <title>Games — Silicon Wars</title>
+  <link rel="icon" href="../comics/chip.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="../"><img src="../comics/chip.svg" width="29" height="29" alt="">Silicon Wars</a>
+      <nav aria-label="Silicon Wars">
+        <a href="../">Characters</a>
+        <a href="../comics/">Comics</a>
+        <a href="../artwork/">Artwork</a>
+        <a href="./" aria-current="page">Games</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Games</h1>
+    <article aria-labelledby="game-title">
+      <div class="feature">
+        <a class="cover" href="../artwork/key-art/#cyber-circuit-gp" aria-label="Explore Cyber Circuit key art and machine designs">
+          <img src="../artwork/key-art/cyber-circuit-grid.webp" width="2720" height="1530" fetchpriority="high" alt="Intel, AMD and NVIDIA stand with their blue, red and green race cars on the Cyber Circuit starting grid.">
+        </a>
+        <div class="details">
+          <p class="genre">Arcade racing</p>
+          <h2 id="game-title">Cyber <span>Circuit</span></h2>
+          <p class="description">Choose Intel, AMD or NVIDIA and race 5.4 km along Sunset Coast. Dodge traffic, hit boost pads and beat both rivals to the finish.</p>
+          <div class="actions">
+            <a class="play" href="cyber-circuit/">
+              <svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M1 1v16l14-8z" fill="currentColor"/></svg>
+              Play now
+            </a>
+            <a class="garage" href="cyber-circuit/garage/">3D Garage <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <section aria-labelledby="screens">
+        <h3 id="screens">Screenshots</h3>
+        <div class="screenshots">
+          <a href="cyber-circuit/race.jpg">
+            <img src="cyber-circuit/race.jpg" width="1280" height="800" alt="AMD chases Intel and NVIDIA past palm trees on Sunset Coast.">
+            <span>Racing through Palm Bay</span>
+          </a>
+          <a href="cyber-circuit/drivers.jpg">
+            <img src="cyber-circuit/drivers.jpg" width="1280" height="800" alt="Cyber Circuit driver selection with AMD and the red AX-02 Redstone.">
+            <span>Driver selection</span>
+          </a>
+        </div>
+      </section>
+    </article>
+  </main>
+  <dialog aria-label="Full-size screenshot">
+    <form method="dialog"><button aria-label="Close screenshot" autofocus>×</button></form>
+    <img alt="">
+  </dialog>
+  <script>
+    const viewer = document.querySelector("dialog");
+    if (viewer.showModal) {
+      const image = viewer.querySelector("img");
+      for (const link of document.querySelectorAll(".screenshots a")) {
+        link.addEventListener("click", event => {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          image.src = link.href;
+          image.alt = link.querySelector("img").alt;
+          viewer.showModal();
+        });
+      }
+      viewer.addEventListener("click", event => {
+        if (event.target === viewer) viewer.close();
+      });
+    }
+  </script>
+</body>
+</html>
