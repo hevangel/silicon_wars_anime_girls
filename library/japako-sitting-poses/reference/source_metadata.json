@@ -1,0 +1,304 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/japako_jp/status/2135338359459582295",
+    "id": "2135338359459582295",
+    "text": "ただ座るだけじゃもったいない😌☝️🏻\n\n【手の置き方～美脚効果】まで\nおすすめポーズと合わせて参考にしてみてね🔎\n\n自撮り 他撮り 顔出し 全身 座り ポーズ 現場 写真 撮り方 かわいい 盛れる まとめ",
+    "raw_text": {
+      "text": "ただ座るだけじゃもったいない😌☝️🏻\n\n【手の置き方～美脚効果】まで\nおすすめポーズと合わせて参考にしてみてね🔎\n\n自撮り 他撮り 顔出し 全身 座り ポーズ 現場 写真 撮り方 かわいい 盛れる まとめ https://t.co/Xc2BkkzIB9",
+      "display_text_range": [
+        0,
+        102
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "2135338344863432704",
+          "display": "pic.x.com/Xc2BkkzIB9",
+          "original": "https://t.co/Xc2BkkzIB9",
+          "replacement": "https://x.com/japako_jp/status/2135338359459582295/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "2135338344813129728",
+          "display": "pic.x.com/Xc2BkkzIB9",
+          "original": "https://t.co/Xc2BkkzIB9",
+          "replacement": "https://x.com/japako_jp/status/2135338359459582295/photo/2"
+        },
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "2135338344951566336",
+          "display": "pic.x.com/Xc2BkkzIB9",
+          "original": "https://t.co/Xc2BkkzIB9",
+          "replacement": "https://x.com/japako_jp/status/2135338359459582295/photo/3"
+        },
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "2135338344896921600",
+          "display": "pic.x.com/Xc2BkkzIB9",
+          "original": "https://t.co/Xc2BkkzIB9",
+          "replacement": "https://x.com/japako_jp/status/2135338359459582295/photo/4"
+        },
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "2135338350450229248",
+          "display": "pic.x.com/Xc2BkkzIB9",
+          "original": "https://t.co/Xc2BkkzIB9",
+          "replacement": "https://x.com/japako_jp/status/2135338359459582295/photo/5"
+        },
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "2135338350504738816",
+          "display": "pic.x.com/Xc2BkkzIB9",
+          "original": "https://t.co/Xc2BkkzIB9",
+          "replacement": "https://x.com/japako_jp/status/2135338359459582295/photo/6"
+        },
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "2135338351016415232",
+          "display": "pic.x.com/Xc2BkkzIB9",
+          "original": "https://t.co/Xc2BkkzIB9",
+          "replacement": "https://x.com/japako_jp/status/2135338359459582295/photo/7"
+        },
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "2135338350890594304",
+          "display": "pic.x.com/Xc2BkkzIB9",
+          "original": "https://t.co/Xc2BkkzIB9",
+          "replacement": "https://x.com/japako_jp/status/2135338359459582295/photo/8"
+        },
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "2135338354703208448",
+          "display": "pic.x.com/Xc2BkkzIB9",
+          "original": "https://t.co/Xc2BkkzIB9",
+          "replacement": "https://x.com/japako_jp/status/2135338359459582295/photo/9"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "japako_jp",
+      "url": "https://x.com/japako_jp",
+      "id": "1673834186187350016",
+      "followers": 6775,
+      "following": 9,
+      "likes": 5032,
+      "media_count": 503,
+      "name": "公式｜じゃぱ子ちゃん🌸",
+      "description": "じゃぱんSNS案内キャラクターじゃぱ子です🌸盛れるポーズや自撮りテクニックなど🤳可愛く撮れる情報をお届けします💝",
+      "raw_description": {
+        "text": "じゃぱんSNS案内キャラクターじゃぱ子です🌸盛れるポーズや自撮りテクニックなど🤳可愛く撮れる情報をお届けします💝",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1673834186187350016/1787204944",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2105977682735583232/LQOFlF5n_200x200.jpg",
+      "joined": "Tue Jun 27 23:24:00 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "https://marshmallow-qa.com/kfyhd8oth196pmo",
+        "display_url": "marshmallow-qa.com/kfyhd8oth196pmo"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 11,
+    "likes": 144,
+    "bookmarks": 94,
+    "quotes": 1,
+    "created_at": "Tue Dec 22 11:35:12 +0000 2026",
+    "created_timestamp": 1797939312,
+    "possibly_sensitive": false,
+    "views": 7939,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "ja",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2135338344863432704",
+          "url": "https://pbs.twimg.com/media/HaI-6UDbAAA1jBE.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338344813129728",
+          "url": "https://pbs.twimg.com/media/HaI-6T3bcAAvuE-.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338344951566336",
+          "url": "https://pbs.twimg.com/media/HaI-6UYb0AASIky.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338344896921600",
+          "url": "https://pbs.twimg.com/media/HaI-6ULaAAA5UGh.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338350450229248",
+          "url": "https://pbs.twimg.com/media/HaI-6o3awAAk-M9.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338350504738816",
+          "url": "https://pbs.twimg.com/media/HaI-6pEagAAhhBk.png?name=orig",
+          "width": 1087,
+          "height": 1447
+        },
+        {
+          "type": "photo",
+          "id": "2135338351016415232",
+          "url": "https://pbs.twimg.com/media/HaI-6q-aEAAzJN7.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338350890594304",
+          "url": "https://pbs.twimg.com/media/HaI-6qgaMAAH3xR.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338354703208448",
+          "url": "https://pbs.twimg.com/media/HaI-64taEAAARN_.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2135338344863432704",
+          "url": "https://pbs.twimg.com/media/HaI-6UDbAAA1jBE.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338344813129728",
+          "url": "https://pbs.twimg.com/media/HaI-6T3bcAAvuE-.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338344951566336",
+          "url": "https://pbs.twimg.com/media/HaI-6UYb0AASIky.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338344896921600",
+          "url": "https://pbs.twimg.com/media/HaI-6ULaAAA5UGh.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338350450229248",
+          "url": "https://pbs.twimg.com/media/HaI-6o3awAAk-M9.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338350504738816",
+          "url": "https://pbs.twimg.com/media/HaI-6pEagAAhhBk.png?name=orig",
+          "width": 1087,
+          "height": 1447
+        },
+        {
+          "type": "photo",
+          "id": "2135338351016415232",
+          "url": "https://pbs.twimg.com/media/HaI-6q-aEAAzJN7.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338350890594304",
+          "url": "https://pbs.twimg.com/media/HaI-6qgaMAAH3xR.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "type": "photo",
+          "id": "2135338354703208448",
+          "url": "https://pbs.twimg.com/media/HaI-64taEAAARN_.png?name=orig",
+          "width": 1086,
+          "height": 1448
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2135338359459582295/HaI-6UDbAAA1jBE/HaI-6T3bcAAvuE-/HaI-6UYb0AASIky/HaI-6ULaAAA5UGh",
+          "webp": "https://mosaic.fxtwitter.com/webp/2135338359459582295/HaI-6UDbAAA1jBE/HaI-6T3bcAAvuE-/HaI-6UYb0AASIky/HaI-6ULaAAA5UGh"
+        }
+      }
+    },
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

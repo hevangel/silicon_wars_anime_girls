@@ -1,0 +1,97 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/kawai_design/status/2135352156127707452",
+    "id": "2135352156127707452",
+    "text": "「もっと高級感を出して」\n「なんかダサい」\n「いい感じにして」\n\nこれ、デザイナーなら\nAIにどう伝えるか？\n\nたとえば「高級感」なら、\n「濃紺と生成りを基調に、ブランド名だけ金色にして」\n\nAIに伝わるデザインの言語化辞典120選。\n配色と書体の見本つきで、1枚にまとめました。",
+    "raw_text": {
+      "text": "「もっと高級感を出して」\n「なんかダサい」\n「いい感じにして」\n\nこれ、デザイナーなら\nAIにどう伝えるか？\n\nたとえば「高級感」なら、\n「濃紺と生成りを基調に、ブランド名だけ金色にして」\n\nAIに伝わるデザインの言語化辞典120選。\n配色と書体の見本つきで、1枚にまとめました。 https://t.co/rJxKylQ85O",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            141,
+            164
+          ],
+          "id": "2134989997753372672",
+          "display": "pic.x.com/rJxKylQ85O",
+          "original": "https://t.co/rJxKylQ85O",
+          "replacement": "https://x.com/kawai_design/status/2135352156127707452/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "kawai_design",
+      "url": "https://x.com/kawai_design",
+      "id": "1292995835966312448",
+      "followers": 46402,
+      "following": 979,
+      "likes": 90250,
+      "media_count": 8012,
+      "name": "KAWAI",
+      "description": "AI活用講師・デザイナー｜SHIFT AI デザイン責任者・講師｜Google Cloud 画像生成プロンプトガイド監修｜ベイジ AIデザイン顧問｜NewsPicksプロピッカー｜デイトラ 講師｜著書『AIでゼロからデザイン』翔泳社｜登壇・出演100回以上／法人研修計8社｜AI活用を支援。法人研修・顧問のご相談はDMへ",
+      "raw_description": {
+        "text": "AI活用講師・デザイナー｜SHIFT AI デザイン責任者・講師｜Google Cloud 画像生成プロンプトガイド監修｜ベイジ AIデザイン顧問｜NewsPicksプロピッカー｜デイトラ 講師｜著書『AIでゼロからデザイン』翔泳社｜登壇・出演100回以上／法人研修計8社｜AI活用を支援。法人研修・顧問のご相談はDMへ",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1292995835966312448/1774782673",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1817366332549238784/hwaybon__200x200.jpg",
+      "joined": "Tue Aug 11 01:26:54 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "https://kawai-official.pages.dev/",
+        "display_url": "kawai-official.pages.dev"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 17,
+    "likes": 359,
+    "bookmarks": 359,
+    "quotes": 8,
+    "created_at": "Tue Dec 22 12:30:01 +0000 2026",
+    "created_timestamp": 1797942601,
+    "possibly_sensitive": false,
+    "views": 25527,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "ja",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2134989997753372672",
+          "url": "https://pbs.twimg.com/media/HaECF18aEAAnD44.jpg?name=orig",
+          "width": 3277,
+          "height": 4096
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2134989997753372672",
+          "url": "https://pbs.twimg.com/media/HaECF18aEAAnD44.jpg?name=orig",
+          "width": 3277,
+          "height": 4096
+        }
+      ]
+    },
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

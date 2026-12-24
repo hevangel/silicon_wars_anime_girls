@@ -3,7 +3,7 @@
   "source_post": "https://x.com/yukijiokuribito/status/2134958332540571987",
   "source_author": "@yukijiokuribito",
   "total": 24,
-  "generated_count": 2,
+  "generated_count": 24,
   "poses": [
     {
       "id": 1,
@@ -39,7 +39,7 @@
       "label_ja": "小首かしげ",
       "scene": "Charming waist-up pose tilting her head slightly to one side (head tilt) with her messy rainbow-streaked high ponytail swaying gently, holding her cute little green robot plush beside her shoulder with an inquisitive smile.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #03: Head Tilt (小首かしげ). Scene & pose: Charming waist-up pose tilting her head slightly to one side (head tilt) with her messy rainbow-streaked high ponytail swaying gently, holding her cute little green robot plush beside her shoulder with an inquisitive smile.",
-      "image": null
+      "image": "images/pose-03.webp"
     },
     {
       "id": 4,
@@ -51,7 +51,7 @@
       "label_ja": "指ハート",
       "scene": "Bright sunlit portrait making a cute finger heart with her thumb and index finger held near her cheek, winking lightly with a cheerful grin and colorful bracelets visible on her wrist.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #04: Finger Heart (指ハート). Scene & pose: Bright sunlit portrait making a cute finger heart with her thumb and index finger held near her cheek, winking lightly with a cheerful grin and colorful bracelets visible on her wrist.",
-      "image": null
+      "image": "images/pose-04.webp"
     },
     {
       "id": 5,
@@ -63,7 +63,7 @@
       "label_ja": "猫パンチ",
       "scene": "Playful waist-up pose curling both hands softly into cute cat-paw fists near her cheeks (nyan-nyan cat paw pose) with a lively, mischievous grin in a bright studio-like sunlit library.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #05: Cat Paw Pose (猫パンチ). Scene & pose: Playful waist-up pose curling both hands softly into cute cat-paw fists near her cheeks (nyan-nyan cat paw pose) with a lively, mischievous grin in a bright studio-like sunlit library.",
-      "image": null
+      "image": "images/pose-05.webp"
     },
     {
       "id": 6,
@@ -75,7 +75,7 @@
       "label_ja": "内緒のポーズ",
       "scene": "Close-up portrait pressing one index finger gently against her smiling lips in a playful shushing secret pose, leaning slightly forward as if sharing an unreleased research paper.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #06: Shushing Pose (内緒のポーズ). Scene & pose: Close-up portrait pressing one index finger gently against her smiling lips in a playful shushing secret pose, leaning slightly forward as if sharing an unreleased research paper.",
-      "image": null
+      "image": "images/pose-06.webp"
     },
     {
       "id": 7,
@@ -87,7 +87,7 @@
       "label_ja": "照れ隠し",
       "scene": "Sweet waist-up portrait covering her mouth shyly with the back of her oversized white sweatshirt sleeve, cheeks lightly blushing and sparkling teal-green eyes looking warmly at the viewer.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #07: Shy Mouth Cover (照れ隠し). Scene & pose: Sweet waist-up portrait covering her mouth shyly with the back of her oversized white sweatshirt sleeve, cheeks lightly blushing and sparkling teal-green eyes looking warmly at the viewer.",
-      "image": null
+      "image": "images/pose-07.webp"
     },
     {
       "id": 8,
@@ -99,7 +99,7 @@
       "label_ja": "ほっぺぷくっ",
       "scene": "Adorable close-up portrait puffing out her cheeks playfully in a cute pout, eyebrows slightly raised and hands resting on her rainbow crossbody strap in bright morning light.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #08: Puffing Cheeks (ほっぺぷくっ). Scene & pose: Adorable close-up portrait puffing out her cheeks playfully in a cute pout, eyebrows slightly raised and hands resting on her rainbow crossbody strap in bright morning light.",
-      "image": null
+      "image": "images/pose-08.webp"
     },
     {
       "id": 9,
@@ -111,7 +111,7 @@
       "label_ja": "見返り笑顔",
       "scene": "Three-quarter view walking along a sunlit tree-lined campus path, turning her head smoothly to look back over her shoulder with a radiant smile and her rainbow-streaked ponytail catching the breeze.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #09: Looking Back Smile (見返り笑顔). Scene & pose: Three-quarter view walking along a sunlit tree-lined campus path, turning her head smoothly to look back over her shoulder with a radiant smile and her rainbow-streaked ponytail catching the breeze.",
-      "image": null
+      "image": "images/pose-09.webp"
     },
     {
       "id": 10,
@@ -123,7 +123,7 @@
       "label_ja": "ウインク",
       "scene": "Vibrant portrait giving a bright, energetic wink with one eye closed and a beaming smile, tilting her head lightly under warm golden-hour sunlight.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #10: Wink (ウインク). Scene & pose: Vibrant portrait giving a bright, energetic wink with one eye closed and a beaming smile, tilting her head lightly under warm golden-hour sunlight.",
-      "image": null
+      "image": "images/pose-10.webp"
     },
     {
       "id": 11,
@@ -135,7 +135,7 @@
       "label_ja": "横ピース",
       "scene": "Cheerful waist-up pose holding a crisp horizontal peace sign next to her eye (side peace sign) with a bright carefree smile in a sunlit outdoor plaza.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #11: Side Peace Sign (横ピース). Scene & pose: Cheerful waist-up pose holding a crisp horizontal peace sign next to her eye (side peace sign) with a bright carefree smile in a sunlit outdoor plaza.",
-      "image": null
+      "image": "images/pose-11.webp"
     },
     {
       "id": 12,
@@ -147,7 +147,7 @@
       "label_ja": "両手ハート",
       "scene": "Full-hearted waist-up pose forming a big symmetrical heart shape with both hands in front of her oversized white sweatshirt, beaming happily at the camera.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #12: Two-Hand Heart (両手ハート). Scene & pose: Full-hearted waist-up pose forming a big symmetrical heart shape with both hands in front of her oversized white sweatshirt, beaming happily at the camera.",
-      "image": null
+      "image": "images/pose-12.webp"
     },
     {
       "id": 13,
@@ -159,7 +159,7 @@
       "label_ja": "びっくり",
       "scene": "Expressive portrait with wide sparkling teal-green eyes and an adorable surprised 'oh!' expression, hands raised slightly near her shoulders as if she just discovered an unexpected result.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #13: Surprised Expression (びっくり). Scene & pose: Expressive portrait with wide sparkling teal-green eyes and an adorable surprised 'oh!' expression, hands raised slightly near her shoulders as if she just discovered an unexpected result.",
-      "image": null
+      "image": "images/pose-13.webp"
     },
     {
       "id": 14,
@@ -171,7 +171,7 @@
       "label_ja": "舌ペロ",
       "scene": "Cheeky, upbeat portrait sticking the tip of her tongue out playfully (tehepero) while lightly tapping her head with one hand and grinning brightly.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #14: Playful Tongue Out (舌ペロ). Scene & pose: Cheeky, upbeat portrait sticking the tip of her tongue out playfully (tehepero) while lightly tapping her head with one hand and grinning brightly.",
-      "image": null
+      "image": "images/pose-14.webp"
     },
     {
       "id": 15,
@@ -183,7 +183,7 @@
       "label_ja": "横目でチラッ",
       "scene": "Candid portrait glancing sideways toward the viewer out of the corner of her eyes with a subtle, amused half-smile in soft sunlit window light.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #15: Side Glance (横目でチラッ). Scene & pose: Candid portrait glancing sideways toward the viewer out of the corner of her eyes with a subtle, amused half-smile in soft sunlit window light.",
-      "image": null
+      "image": "images/pose-15.webp"
     },
     {
       "id": 16,
@@ -195,7 +195,7 @@
       "label_ja": "鼻くしゃ笑顔",
       "scene": "Joyful close-up portrait laughing with a cute nose-scrunch smile, eyes crinkled happily and both hands hugging her cute little green robot plush.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #16: Nose Scrunch Smile (鼻くしゃ笑顔). Scene & pose: Joyful close-up portrait laughing with a cute nose-scrunch smile, eyes crinkled happily and both hands hugging her cute little green robot plush.",
-      "image": null
+      "image": "images/pose-16.webp"
     },
     {
       "id": 17,
@@ -207,7 +207,7 @@
       "label_ja": "片手ガッツポーズ",
       "scene": "Energetic waist-up pose pumping one fist cheerfully in the air in a spirited victory fist-pump, beaming with excitement in a bright sunlit courtyard.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #17: Fist Pump (片手ガッツポーズ). Scene & pose: Energetic waist-up pose pumping one fist cheerfully in the air in a spirited victory fist-pump, beaming with excitement in a bright sunlit courtyard.",
-      "image": null
+      "image": "images/pose-17.webp"
     },
     {
       "id": 18,
@@ -219,7 +219,7 @@
       "label_ja": "うるうる",
       "scene": "Tender close-up portrait with big glistening, slightly teary sparkling eyes (uruuru) and a soft pleading expression, clutching the strap of her rainbow satchel.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #18: Teary Eyes (うるうる). Scene & pose: Tender close-up portrait with big glistening, slightly teary sparkling eyes (uruuru) and a soft pleading expression, clutching the strap of her rainbow satchel.",
-      "image": null
+      "image": "images/pose-18.webp"
     },
     {
       "id": 19,
@@ -231,7 +231,7 @@
       "label_ja": "片足を後ろに曲げる",
       "scene": "Full-body sunlit standing pose lifting one mismatched high-top sneaker playfully behind her (playful leg lift), leaning forward slightly with a cheerful smile and her tiny white car plush charm visible on her navy belt.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #19: Playful Leg Lift (片足を後ろに曲げる). Scene & pose: Full-body sunlit standing pose lifting one mismatched high-top sneaker playfully behind her (playful leg lift), leaning forward slightly with a cheerful smile and her tiny white car plush charm visible on her navy belt.",
-      "image": null
+      "image": "images/pose-19.webp"
     },
     {
       "id": 20,
@@ -243,7 +243,7 @@
       "label_ja": "髪を耳にかける",
       "scene": "Graceful waist-up portrait gently tucking a rainbow-streaked strand of hair behind her ear with one hand, revealing her gold star hairpin and smiling softly in warm afternoon light.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #20: Hair Tuck (髪を耳にかける). Scene & pose: Graceful waist-up portrait gently tucking a rainbow-streaked strand of hair behind her ear with one hand, revealing her gold star hairpin and smiling softly in warm afternoon light.",
-      "image": null
+      "image": "images/pose-20.webp"
     },
     {
       "id": 21,
@@ -255,7 +255,7 @@
       "label_ja": "スカートふわり",
       "scene": "Full-body joyful mid-twirl pose in a sunlit park plaza, her oversized white sweatshirt hem, rainbow crossbody satchel, and high ponytail swirling lightly in the motion as she smiles brightly.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #21: Gentle Twirl (スカートふわり). Scene & pose: Full-body joyful mid-twirl pose in a sunlit park plaza, her oversized white sweatshirt hem, rainbow crossbody satchel, and high ponytail swirling lightly in the motion as she smiles brightly.",
-      "image": null
+      "image": "images/pose-21.webp"
     },
     {
       "id": 22,
@@ -267,7 +267,7 @@
       "label_ja": "後ろ手で前かがみ",
       "scene": "Full-body pose clasping both hands behind her back and leaning forward toward the camera with a curious, friendly smile, her dark indigo cropped pants and mismatched sneakers clearly visible.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #22: Leaning Forward (後ろ手で前かがみ). Scene & pose: Full-body pose clasping both hands behind her back and leaning forward toward the camera with a curious, friendly smile, her dark indigo cropped pants and mismatched sneakers clearly visible.",
-      "image": null
+      "image": "images/pose-22.webp"
     },
     {
       "id": 23,
@@ -279,7 +279,7 @@
       "label_ja": "手招き",
       "scene": "Inviting waist-up pose waving one hand gently forward in a playful beckoning gesture, inviting the viewer closer with a bright, welcoming grin.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #23: Beckoning Gesture (手招き). Scene & pose: Inviting waist-up pose waving one hand gently forward in a playful beckoning gesture, inviting the viewer closer with a bright, welcoming grin.",
-      "image": null
+      "image": "images/pose-23.webp"
     },
     {
       "id": 24,
@@ -291,7 +291,7 @@
       "label_ja": "両手でばいばい",
       "scene": "Full-body cheerful goodbye pose waving both hands high in the air in an energetic double hand wave, smiling widely under a clear blue sky.",
       "prompt": "Maintain the exact facial features, hairstyle, hair color, eye color, outfit, and proportions of the girl from the attached character reference sheet: a cheerful adult anime girl with a messy dark high ponytail with rainbow streaks (red, orange, yellow, green, blue), a gold star hairpin, and sparkling teal-green eyes. Fully clothed in her white oversized sweatshirt with its colorful chest design, rainbow crossbody strap and satchel, colorful bracelets, dark navy belt with gold buckle and one small white car plush charm, dark indigo cropped pants with colorful stitch accents, and mismatched colorful high-top sneakers. No sunglasses on her head and no headphones around her neck. Clean anime cel shading, bright natural daylight, no text, no watermarks, no borders, square 1:1 composition. Pose #24: Double Hand Wave (両手でばいばい). Scene & pose: Full-body cheerful goodbye pose waving both hands high in the air in an energetic double hand wave, smiling widely under a clear blue sky.",
-      "image": null
+      "image": "images/pose-24.webp"
     }
   ]
 }

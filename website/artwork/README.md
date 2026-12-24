@@ -51,4 +51,8 @@ video-game eras from NES to PS5 ray tracing.
 
 `google-poses/` is a 24-pose dictionary showcasing expressive anime gestures across four categories (Classic Cuteness, Heart-Fluttering, Cute Reactions, and Full of Charm), adapted from [@yukijiokuribito](https://x.com/yukijiokuribito/status/2134958332540571987). Every plate is generated via Gemini Web (`aao web image gemini`) reusing a single chat (`--chat`) anchored to [`characters/google/character_sheet.png`](../../characters/google/character_sheet.png) for character consistency and token efficiency.
 
+## Oracle 24 hair rendering techniques
+
+`oracle-hair-styles/` is a 24-plate controlled hair study demonstrating Strand Expressions, Coloring & Shading, Highlights, and Texture & Finish, adapted from [@yukijiokuribito](https://x.com/yukijiokuribito/status/2135269111563432016) (`library/yukijiokuribito-24-hair-styles/`). Every plate is generated via Gemini Web (`aao web image gemini`) in 5-image chat batches with a logo-free temporary copy of [`characters/oracle/character_sheet.png`](../../characters/oracle/character_sheet.png) attached on every turn so face, glasses, outfit, and backdrop stay locked while only hair rendering changes.
+
 To add work, create a directory with an `index.html`, add an index entry with descriptive alt text, and record its source here. Keep page-specific styles scoped to a body class in `style.css` (or a separate stylesheet).

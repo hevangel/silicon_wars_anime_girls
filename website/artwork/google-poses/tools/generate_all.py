@@ -1,4 +1,4 @@
-"""Batch-generate all 24 Google pose images via `aao web image gemini` on one chat (resumable)."""
+"""Batch-generate Google pose images via `aao web image gemini` with reference always attached."""
 
 from __future__ import annotations
 
@@ -17,6 +17,7 @@ REPO_ROOT = ROOT.parents[2]
 IMAGES_DIR = ROOT / "images"
 RAW_DIR = ROOT / "raw"
 CHAT_STATE_PATH = ROOT / "chat_state.json"
+AAO_CWD = r"B:\any-agent-orchestrator"
 AAO_EXE = Path(r"B:\any-agent-orchestrator\.venv\Scripts\aao.exe")
 GOOGLE_REF = REPO_ROOT / "characters" / "google" / "character_sheet.png"
 
@@ -28,6 +29,22 @@ def rebuild_data() -> None:
         capture_output=True,
         text=True,
     )
+
+
+def parse_json_output(stdout: str) -> dict | None:
+    stdout = (stdout or "").strip()
+    if not stdout:
+        return None
+    try:
+        return json.loads(stdout)
+    except json.JSONDecodeError:
+        idx = stdout.rfind("{")
+        if idx != -1:
+            try:
+                return json.loads(stdout[idx:])
+            except json.JSONDecodeError:
+                pass
+    return None
 
 
 def extract_chat_id(url: str | None) -> str | None:
@@ -58,12 +75,76 @@ def save_chat_state(chat_id: str, url: str) -> None:
     )
 
 
-def short_prompt(pose: dict) -> str:
+def get_top_library_thumb() -> str | None:
+    proc = subprocess.run(
+        [str(AAO_EXE), "web", "library", "gemini", "--type", "media", "--limit", "1", "--json"],
+        cwd=AAO_CWD,
+        capture_output=True,
+        text=True,
+    )
+    parsed = parse_json_output(proc.stdout)
+    if parsed and parsed.get("ok") and parsed.get("media"):
+        return parsed["media"][0].get("thumbnail")
+    return None
+
+
+def download_from_library(pose_raw_dir: Path, prev_thumb: str | None) -> Path | None:
+    for _ in range(4):
+        thumb = get_top_library_thumb()
+        if thumb and (prev_thumb is None or thumb != prev_thumb):
+            break
+        time.sleep(4.0)
+    else:
+        return None
+
+    proc = subprocess.run(
+        [
+            str(AAO_EXE),
+            "web",
+            "download",
+            "gemini",
+            "--item",
+            "1",
+            "--out",
+            str(pose_raw_dir),
+            "--json",
+        ],
+        cwd=AAO_CWD,
+        capture_output=True,
+        text=True,
+    )
+    parsed = parse_json_output(proc.stdout)
+    if parsed and parsed.get("ok") and parsed.get("files"):
+        p = Path(parsed["files"][0])
+        if p.exists():
+            return p
+    return None
+
+
+def looks_like_ready_reply(reason: str) -> bool:
+    low = (reason or "").lower()
     return (
-        f"Draw the same girl from the previous images in this chat, keeping her exact face, "
-        f"hairstyle, rainbow hair streaks, eye color, outfit, accessories, and anime cel-shaded art style unchanged. "
-        f"Square 1:1 composition, bright natural daylight, no text, no watermarks, no borders. "
-        f"Pose #{pose['id']:02d} — {pose['tag']} ({pose['label_ja']}): {pose['scene']}"
+        "your image is ready" in low
+        or "create a reusable style" in low
+        or low.endswith(": edit")
+        or "timed out waiting for download button" in low
+    )
+
+
+def looks_like_rate_limit(reason: str) -> bool:
+    low = (reason or "").lower()
+    return any(
+        k in low
+        for k in (
+            "rate limit",
+            "usage limit",
+            "reached your limit",
+            "image generation limit",
+            "limit reached",
+            "quota",
+            "try again later",
+            "daily limit",
+        )
     )
 
 
@@ -73,16 +154,21 @@ def generate_one(pose: dict, chat_id: str | None, ref_path: Path, timeout_s: int
     pose_raw_dir = RAW_DIR / slug
     pose_raw_dir.mkdir(parents=True, exist_ok=True)
 
+    prev_thumb = get_top_library_thumb()
+
+    # ALWAYS attach --reference and full character lock so Gemini never drops visual conditioning.
     cmd = [
         str(AAO_EXE),
         "web",
         "image",
         "gemini",
+        "--reference",
+        str(ref_path),
+        "--prompt",
+        pose["prompt"],
     ]
     if chat_id:
-        cmd += ["--chat", chat_id, "--prompt", short_prompt(pose)]
-    else:
-        cmd += ["--reference", str(ref_path), "--prompt", pose["prompt"]]
+        cmd += ["--chat", chat_id]
 
     cmd += [
         "-o",
@@ -92,59 +178,59 @@ def generate_one(pose: dict, chat_id: str | None, ref_path: Path, timeout_s: int
         "--json",
     ]
 
-    proc = subprocess.run(cmd, cwd=r"B:\any-agent-orchestrator", capture_output=True, text=True)
+    proc = subprocess.run(cmd, cwd=AAO_CWD, capture_output=True, text=True)
     stdout = (proc.stdout or "").strip()
     stderr = (proc.stderr or "").strip()
+    parsed = parse_json_output(stdout)
 
-    parsed = None
-    if stdout:
-        try:
-            parsed = json.loads(stdout)
-        except json.JSONDecodeError:
-            idx = stdout.rfind("{")
-            if idx != -1:
-                try:
-                    parsed = json.loads(stdout[idx:])
-                except json.JSONDecodeError:
-                    pass
+    returned_url = (parsed or {}).get("url")
+    returned_chat_id = extract_chat_id(returned_url)
+    # Only accept a chat ID change if we were starting a new chat; never adopt a stray chat ID.
+    if chat_id is None and returned_chat_id and returned_url:
+        chat_id = returned_chat_id
+        save_chat_state(chat_id, returned_url)
 
-    if not parsed or not parsed.get("ok"):
+    src_path: Path | None = None
+    if parsed and parsed.get("ok"):
+        files = parsed.get("files") or []
+        src_path = Path(files[0]) if files else None
+        if not src_path or not src_path.exists():
+            candidates = sorted(
+                [p for p in pose_raw_dir.iterdir() if p.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}],
+                key=lambda p: p.stat().st_mtime,
+                reverse=True,
+            )
+            src_path = candidates[0] if candidates else None
+    else:
         reason = (parsed or {}).get("reason") or (parsed or {}).get("error") or stderr or stdout or f"exit {proc.returncode}"
-        return False, reason, chat_id
-
-    returned_url = parsed.get("url")
-    new_chat_id = extract_chat_id(returned_url) or chat_id
-    if new_chat_id and returned_url:
-        save_chat_state(new_chat_id, returned_url)
-
-    files = parsed.get("files") or []
-    src_path = Path(files[0]) if files else None
-    if not src_path or not src_path.exists():
-        candidates = sorted(
-            [p for p in pose_raw_dir.iterdir() if p.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}],
-            key=lambda p: p.stat().st_mtime,
-            reverse=True,
-        )
-        src_path = candidates[0] if candidates else None
+        if looks_like_ready_reply(reason):
+            print(f"[{pose['id']:02d}/24] Image reported ready in UI; rescuing via Gemini Library...", flush=True)
+            src_path = download_from_library(pose_raw_dir, prev_thumb)
+            if not src_path:
+                return False, f"{reason} (and no new image found in Library)", chat_id
+        else:
+            return False, reason, chat_id
 
     if not src_path or not src_path.exists():
-        return False, "No output file downloaded", new_chat_id
+        return False, "No output file downloaded", chat_id
 
     im = Image.open(src_path)
     im.thumbnail((1200, 1200), Image.Resampling.LANCZOS)
     im.save(out_webp, "WEBP", quality=90)
     shutil.rmtree(pose_raw_dir, ignore_errors=True)
-    return True, str(out_webp), new_chat_id
+    return True, str(out_webp), chat_id
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--start", type=int, default=1)
     parser.add_argument("--end", type=int, default=24)
-    parser.add_argument("--retries", type=int, default=3)
-    parser.add_argument("--delay", type=float, default=2.0)
+    parser.add_argument("--ids", type=str, default=None, help="Comma-separated pose IDs to process")
+    parser.add_argument("--retries", type=int, default=2)
+    parser.add_argument("--delay", type=float, default=3.0)
     parser.add_argument("--chat", type=str, default=None)
     parser.add_argument("--new-chat", action="store_true")
+    parser.add_argument("--max-per-chat", type=int, default=5, help="Rotate to a fresh chat after N generated images")
     parser.add_argument("--ref", type=str, default=str(GOOGLE_REF))
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args()
@@ -154,12 +240,18 @@ def main() -> None:
     RAW_DIR.mkdir(parents=True, exist_ok=True)
 
     data = json.loads((ROOT / "prompts.json").read_text(encoding="utf-8"))
-    poses = [p for p in data["poses"] if args.start <= p["id"] <= args.end]
-    chat_id = load_chat_id(args.chat, args.new_chat)
-    if chat_id:
-        print(f"Continuing Gemini chat: {chat_id}", flush=True)
+    if args.ids:
+        wanted = {int(x.strip()) for x in args.ids.split(",") if x.strip()}
+        poses = [p for p in data["poses"] if p["id"] in wanted]
     else:
-        print("Starting a new Gemini chat with character reference sheet.", flush=True)
+        poses = [p for p in data["poses"] if args.start <= p["id"] <= args.end]
+
+    chat_id = load_chat_id(args.chat, args.new_chat)
+    in_chat_count = 0
+    if chat_id:
+        print(f"Continuing Gemini chat: {chat_id} (with --reference always attached)", flush=True)
+    else:
+        print("Starting a fresh Gemini chat with clean character reference sheet.", flush=True)
 
     done = 0
     failed: list[tuple[int, str]] = []
@@ -170,15 +262,21 @@ def main() -> None:
             done += 1
             continue
 
+        if chat_id and args.max_per_chat > 0 and in_chat_count >= args.max_per_chat:
+            print(f"Rotating to a fresh Gemini chat after {in_chat_count} poses.", flush=True)
+            chat_id = None
+            in_chat_count = 0
+
         ok = False
         msg = ""
         for attempt in range(1, args.retries + 1):
-            mode = f"chat={chat_id}" if chat_id else "new-chat+ref"
+            mode = f"chat={chat_id}+ref" if chat_id else "new-chat+ref"
             print(f"[{p['id']:02d}/24] Generating ({attempt}/{args.retries}, {mode}): {p['tag']} ({p['label_ja']}) ...", flush=True)
             ok, msg, chat_id = generate_one(p, chat_id, ref_path)
             if ok:
                 print(f"[{p['id']:02d}/24] OK -> {msg} (chat={chat_id})", flush=True)
                 done += 1
+                in_chat_count += 1
                 rebuild_data()
                 break
             print(f"[{p['id']:02d}/24] WARN: {msg}", flush=True)
@@ -186,6 +284,10 @@ def main() -> None:
                 print("Stopping early due to CAPTCHA or login gate.", flush=True)
                 rebuild_data()
                 sys.exit(2)
+            if looks_like_rate_limit(msg):
+                print("Stopping early due to Gemini rate limit.", flush=True)
+                rebuild_data()
+                sys.exit(3)
             time.sleep(args.delay * attempt)
 
         if not ok:
@@ -194,7 +296,7 @@ def main() -> None:
         time.sleep(args.delay)
 
     rebuild_data()
-    print(f"Finished range {args.start}..{args.end}: {done} ready, {len(failed)} failed.", flush=True)
+    print(f"Finished batch: {done} ready, {len(failed)} failed.", flush=True)
     if failed:
         for pid, reason in failed:
             print(f"  FAILED #{pid:02d}: {reason}", flush=True)

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <meta name="description" content="Marvell · 108 Camera Angles with copyable image and video prompts.">
+  <title>Marvell · 108 Camera Angles — Silicon Wars</title>
+  <link rel="icon" href="../../comics/chip.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../apple-poses/style.css">
+  <link rel="stylesheet" href="../prompt-gallery.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to 108 poses</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="brand" href="../../../">
+        <img src="../../comics/chip.svg" width="24" height="24" alt="">
+        <span>Silicon Wars</span>
+      </a>
+      <nav class="site-bar__nav" aria-label="Breadcrumb">
+        <a href="../">← Artwork</a>
+        <button type="button" id="themeToggle" class="pill-btn" aria-pressed="false">Dark gallery</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">Prompt library · Gemini Web</p>
+        <h1 id="hero-title">Marvell <span>108 Camera Angles</span></h1>
+        <p class="hero__lead">Compare Marvell from different viewpoints, from a straight-on portrait to a reflection in a puddle. Filter by camera angle, action, or setting.</p>
+        <p>Copy an image prompt from a card or choose Inspect for the video prompt. Attach the character sheet when generating an image.</p>
+        <div class="hero__stats" id="heroStats" aria-live="polite">
+          <div class="stat-card">
+            <span class="stat-val" id="statTotal">108</span>
+            <span class="stat-label">Image prompts</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val" id="statGenerated">108</span>
+            <span class="stat-label">Video prompts</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__anchor" aria-label="Marvell character reference">
+        <figure class="anchor-card">
+          <a href="character_sheet.png"><img src="character_sheet.png" alt="Marvell character sheet"></a>
+          <figcaption><a href="character_sheet.png" download="marvell-108-angles-reference.png">Download Marvell character sheet</a></figcaption>
+        </figure>
+      </aside>
+    </section>
+
+    <section class="controls" aria-label="Filter and search poses">
+      <div class="controls__row">
+        <label class="search-box" for="searchInput">
+          <span class="sr-only">Search poses, tags, Japanese labels, or scenes</span>
+          <input id="searchInput" type="search" placeholder="Search by number, English or Japanese label, or scene…">
+        </label>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group" id="categoryFilters" role="group" aria-label="Filter by category"></div>
+      </div>
+
+      <p class="status-line" id="statusLine" aria-live="polite"></p>
+    </section>
+
+    <section id="poseGrid" class="pose-grid" aria-label="108 pose gallery"></section>
+  </main>
+
+  <dialog id="poseDialog" class="modal" aria-labelledby="modalTitle">
+    <div class="modal__shell">
+      <header class="modal__head">
+        <div>
+          <p class="modal__kicker" id="modalKicker"></p>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <div class="modal__nav">
+          <button type="button" id="prevBtn" class="icon-btn" title="Previous pose (←)">← Prev</button>
+          <button type="button" id="nextBtn" class="icon-btn" title="Next pose (→)">Next →</button>
+          <button type="button" id="closeModalBtn" class="icon-btn icon-btn--close" aria-label="Close dialog">✕</button>
+        </div>
+      </header>
+
+      <div class="modal__body">
+        <div class="modal__compare">
+          <figure class="compare-pane compare-pane--apple">
+            <span class="pane-badge pane-badge--apple">Marvell · Gemini Web</span>
+            <img id="modalImg" alt="">
+          </figure>
+        </div>
+
+        <div class="modal__details">
+          <div class="detail-meta">
+            <span class="tag-pill" id="modalCategory"></span>
+            <span class="ja-label" id="modalJa"></span>
+          </div>
+
+          <div class="detail-block">
+            <h3>Shot details</h3>
+            <p id="modalScene"></p>
+          </div>
+
+          <div class="detail-block">
+            <div class="prompt-head">
+              <h3>Image prompt</h3>
+              <button type="button" id="modalCopyBtn" class="pill-btn">Copy prompt</button>
+            </div>
+            <pre class="prompt-code" id="modalPrompt"></pre>
+          </div>
+          <div class="detail-block">
+            <div class="prompt-head">
+              <h3>Video prompt</h3>
+              <button type="button" id="copyVideo" class="pill-btn">Copy video prompt</button>
+            </div>
+            <pre class="prompt-code" id="videoPrompt"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>Fictional fan art unaffiliated with the companies depicted. Pose taxonomy adapted from <a href="https://x.com/comback_nao6/status/2131509332332220500" target="_blank" rel="noopener noreferrer">@comback_nao6</a>.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="../prompt-gallery.js"></script>
+</body>
+</html>

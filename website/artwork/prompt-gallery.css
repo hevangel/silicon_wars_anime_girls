@@ -1,0 +1,13 @@
+.media-slot { aspect-ratio: 3 / 4; }
+.media-slot img, .compare-pane img { object-fit: contain; }
+.compare-pane { aspect-ratio: auto; }
+.compare-pane img { height: auto; max-height: 75vh; }
+.anchor-card a { color: inherit; }
+.modal__details, .modal__compare { min-width: 0; }
+.modal__head, .prompt-head { flex-wrap: wrap; }
+.prompt-code { overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .modal__head { gap: .4rem; padding: .7rem; }
+  .modal__body { padding: .7rem; }
+  .modal__head h2 { font-size: 1rem; }
+}
