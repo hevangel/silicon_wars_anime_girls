@@ -1,12 +1,14 @@
 name: Deploy GitHub Pages
 
-# The site is deployed from an artifact so that Git LFS files (the Motion
-# Course videos) are resolved at checkout and published as real binaries.
-# Classic branch deployment cannot serve LFS content.
+# The site is hosted at https://horace.org/silicon_wars_anime_girls/, a mirror
+# that pulls this repository nightly. GitHub Pages only publishes redirect
+# pages so existing github.io links keep working. Keep the redirect here, not in
+# the repository's index.html: horace.org serves that file and would loop.
 
 on:
   push:
     branches: [main]
+    paths: [.github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -25,29 +27,30 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout (with LFS)
-        uses: actions/checkout@v4
-        with:
-          lfs: true
-          submodules: false
-
-      - name: Stage site tree
+      - name: Write redirect pages
         run: |
-          # Publish ONLY what the site serves: the root redirect page, the
-          # website/ tree, and the outside files that website pages link
-          # to (the ED Walk panorama, racing drivers and Microsoft character
-          # sheet). The full repo tree is ~1.6 GB and GitHub rejects Pages
-          # artifacts over 1 GB (run 47562982378, 2026-12-05); this staging
-          # is ~780 MB and preserves every existing URL.
-          mkdir -p _site/art _site/characters/microsoft
-          cp index.html _site/
-          rsync -a website/ _site/website/
-          rsync -a art/ed-walk/ _site/art/ed-walk/
-          cp characters/microsoft/character_sheet.png _site/characters/microsoft/
-          for driver in intel amd nvidia; do
-            mkdir -p "_site/characters/$driver"
-            cp characters/"$driver"/{character_sheet,expressions}.png "_site/characters/$driver/"
-          done
+          mkdir _site
+          # 404.html answers every other path, so deep links keep their path,
+          # query and #fragment.
+          cat > _site/index.html <<'HTML'
+          <!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <title>Silicon Wars has moved</title>
+            <link rel="canonical" href="https://horace.org/silicon_wars_anime_girls/">
+            <script>
+              var path = location.pathname.replace(/^\/silicon_wars_anime_girls\/?/, "").replace(/^\/+/, "");
+              location.replace("https://horace.org/silicon_wars_anime_girls/" + path + location.search + location.hash);
+            </script>
+            <noscript><meta http-equiv="refresh" content="0; url=https://horace.org/silicon_wars_anime_girls/"></noscript>
+          </head>
+          <body>
+            <p><a href="https://horace.org/silicon_wars_anime_girls/">Silicon Wars now lives at horace.org</a></p>
+          </body>
+          </html>
+          HTML
+          cp _site/index.html _site/404.html
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
