@@ -55,4 +55,8 @@ video-game eras from NES to PS5 ray tracing.
 
 `oracle-hair-styles/` is a 24-plate controlled hair study demonstrating Strand Expressions, Coloring & Shading, Highlights, and Texture & Finish, adapted from [@yukijiokuribito](https://x.com/yukijiokuribito/status/2135269111563432016) (`library/yukijiokuribito-24-hair-styles/`). Every plate is generated via Gemini Web (`aao web image gemini`) in 5-image chat batches with a logo-free temporary copy of [`characters/oracle/character_sheet.png`](../../characters/oracle/character_sheet.png) attached on every turn so face, glasses, outfit, and backdrop stay locked while only hair rendering changes.
 
+## AMD 24 body-part focus & framing studies
+
+`amd-body-focus/` is a 24-plate framing and anatomy study across six focus themes (Foot, Leg, Arm & Shoulder, Nape, Collarbone, and Hand), adapted from [@icemilk007](https://x.com/icemilk007/status/2135533636330152095) (`library/icemilk007-body-focus-angles/`). Before generating the 24 plates, an off-duty crimson-and-black lounge wardrobe reference (`images/ref-amd-casual.webp`) was pre-generated from a logo-free crop of [`characters/amd/expressions.png`](../../characters/amd/expressions.png) in the soft sunlit Japanese slice-of-life drawing style of the references and attached on every turn across 4-image Gemini Web chats.
+
 To add work, create a directory with an `index.html`, add an index entry with descriptive alt text, and record its source here. Keep page-specific styles scoped to a body class in `style.css` (or a separate stylesheet).

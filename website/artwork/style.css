@@ -74,6 +74,7 @@ button:hover { background: #f4f2ec; }
 .work--huggingface-64-poses,
 .work--marvell-108-angles,
 .work--oracle-hair-styles,
+.work--amd-body-focus,
 .work--samsung-compositions { max-width: 38rem; }
 .painting-styles-page { --style-column-gap: clamp(.75rem, 3vw, 1.5rem); }
 .painting-styles-page .piece-header { max-width: 65rem; }

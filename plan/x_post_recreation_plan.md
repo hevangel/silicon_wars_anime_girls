@@ -33,7 +33,7 @@ Status key: `[ ] Pending` · `[~] In progress` · `[x] Done`
 | # | Status | X Post URL | Author | Text & Media Downloaded | Translated | Character | Regenerated | Library Folder | Notes |
 |---:|:---:|---|---|:---:|:---:|---|:---:|---|---|
 | 1 | [x] Done | https://x.com/yukijiokuribito/status/2135269111563432016?a=l7HX9DfSd-Q31s6Ob2k&s=20 | `@yukijiokuribito` | [x] | [x] | Oracle | [x] | [yukijiokuribito-24-hair-styles](../library/yukijiokuribito-24-hair-styles/) | 4 photos (`01.jpg`–`04.jpg`); 24 hair rendering techniques (`website/artwork/oracle-hair-styles/`) |
-| 2 | [~] In progress | https://x.com/icemilk007/status/2135533636330152095?a=pOp3eTDIdqLbGnmlo3Q&s=20 | `@icemilk007` | [x] | [x] | — | [ ] | [icemilk007-body-focus-angles](../library/icemilk007-body-focus-angles/) | 6 photos (`01.jpg`–`06.jpg`); body-part focus framing |
+| 2 | [x] Done | https://x.com/icemilk007/status/2135533636330152095?a=pOp3eTDIdqLbGnmlo3Q&s=20 | `@icemilk007` | [x] | [x] | AMD | [x] | [icemilk007-body-focus-angles](../library/icemilk007-body-focus-angles/) | 6 photos (`01.jpg`–`06.jpg`); 24 body-part focus framing studies (`website/artwork/amd-body-focus/`) |
 | 3 | [~] In progress | https://x.com/japako_jp/status/2135338359459582295?a=r_Z60YVD_CNNOaNpbAM&s=20 | `@japako_jp` | [x] | [x] | — | [ ] | [japako-sitting-poses](../library/japako-sitting-poses/) | 9 PNGs (`01.png`–`09.png`); sitting poses guide |
 | 4 | [~] In progress | https://x.com/G8k9jrh5T580304/status/2135310626843144330?a=WjqO2UzbTJFfIKyZ8vg&s=20 | `@G8k9jrh5T580304` | [x] | [x] | — | [ ] | [g8k9jrh5t580304-composition-grids](../library/g8k9jrh5t580304-composition-grids/) | 3 photos (`01.jpg`–`03.jpg`); composition grid sheets |
 | 5 | [~] In progress | https://x.com/shinopo_xq/status/2135492222149919095?a=c7pkjEzwjHVIwLqKQxE&s=20 | `@shinopo_xq` | [x] | [x] | — | [ ] | [shinopo-48-manga-panels](../library/shinopo-48-manga-panels/) | 4 photos (`01.jpg`–`04.jpg`); 48 manga panels (quotes `@uniyume`) |
@@ -51,12 +51,12 @@ Status key: `[ ] Pending` · `[~] In progress` · `[x] Done`
   - [x] Translate prompt to English (`prompt.en.md`)
   - [x] Assign character (`Oracle`)
   - [x] Regenerate image with character (`website/artwork/oracle-hair-styles/`, 24/24 verified)
-- [ ] **2. `@icemilk007`** — [icemilk007-body-focus-angles](../library/icemilk007-body-focus-angles/)
+- [x] **2. `@icemilk007`** — [icemilk007-body-focus-angles](../library/icemilk007-body-focus-angles/)
   - [x] Read post
   - [x] Download text and images (`reference/01.jpg`–`06.jpg`)
   - [x] Translate post to English (`prompt.en.md`)
-  - [ ] Assign character
-  - [ ] Regenerate image with character
+  - [x] Assign character (`AMD`)
+  - [x] Regenerate image with character (`website/artwork/amd-body-focus/`, pre-generated casual ref + 24/24 verified)
 - [ ] **3. `@japako_jp`** — [japako-sitting-poses](../library/japako-sitting-poses/)
   - [x] Read post
   - [x] Download text and images (`reference/01.png`–`09.png`)
