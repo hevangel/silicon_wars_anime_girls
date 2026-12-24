@@ -6,10 +6,11 @@ These submodules pin the default-branch commits verified when the production lay
 | --- | --- | --- |
 | `external/manga-studio` | `main` | [`2ac3cf4e3d1a`](https://github.com/ahmet360/manga-studio/commit/2ac3cf4e3d1aaec7dd39ff44498e4e8a186733c4) |
 | `external/comic-pipeline` | `main` | [`24a4d658a271`](https://github.com/adachi0130/comic-pipeline/commit/24a4d658a271199832344fa31e3668e1e9e0174e) |
-| `external/open-pose-costume` | `main` | [`578461c57598`](https://github.com/hongye007/open-pose-costume/commit/578461c575987ef1a4223fdac3144692d1c123e6) |
+| `external/open-pose-costume` | `main` | [`5e21404631e8`](https://github.com/hongye007/open-pose-costume/commit/5e21404631e81d16a6727db774afe5b36812f252) |
 | `external/open-pose-costume-skill` | `main` | [`5004fbdb4248`](https://github.com/hongye007/open-pose-costume-skill/commit/5004fbdb42487cdfe95351b6a41ee11938b33a23) |
 | `external/ComfyUI-PH3-Manga` | `main` | [`41ad375f58b4`](https://github.com/sepiablue-ai/ComfyUI-PH3-Manga/commit/41ad375f58b482da98389f4ad4fc363845f26bd1) |
-| `external/poseify` | `main` | [`93a7128a059b`](https://github.com/iamtyroon/poseify/commit/93a7128a059bde66817cd4fcd7e7771c1e293404) |
+| `external/poseify` | `main` | [`ad531c89ca6e`](https://github.com/iamtyroon/poseify/commit/ad531c89ca6e0f444a32d6ce31faa0427250de34) |
+| `external/Spine-AI-Generator` | `main` | [`ad966c337919`](https://github.com/funsanity/Spine-AI-Generator/commit/ad966c337919dd9725a21de88463adb01226107a) |
 
 Initialize the smaller tools together.
 

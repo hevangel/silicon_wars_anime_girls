@@ -1,62 +1,58 @@
 # Daily X Posting Plan
 
-## Phase 1 — Art style quad (complete)
+Previous completed phases (Phase 1 art style quad & Phase 2 trio key art) are archived in [archive/x_daily_art_style_plan_archive.md](../archive/x_daily_art_style_plan_archive.md).
 
-Daily posting schedule featuring one art style per day across **Microsoft**, **ARM**, **TSMC**, and **Broadcom**. **22 / 22 posted** (2026-11-26 through 2026-12-15). See [tracker archive](#phase-1-art-style-tracker-archive) below.
+## Phase 3 — Apple 108 Camera Angles & Poses (active)
 
-## Phase 2 — Trio key art (active)
-
-One showcase plate per day featuring **Intel**, **AMD**, and **Nvidia** from `website/artwork/key-art/`. Acts follow the [Key art](../website/artwork/key-art/index.html) exhibition (Acts I–VIII).
+Daily posting schedule featuring **4 images per day** from [Apple: 108 Camera Angles & Poses](../website/artwork/apple-poses/index.html) (`website/artwork/apple-poses/images/pose-001.webp` through `pose-108.webp`), covering all **108 poses** across **27 days**.
 
 ### Posting Rules & Template
 
-- **Skill to Use:** Always use [skills/post-image-to-x](../skills/post-image-to-x/SKILL.md) (`.\skills\post-image-to-x\scripts\post_image.ps1`) with the single plate path passed to `-ImagePath`.
+- **Skill to Use:** Always use [skills/post-image-to-x](../skills/post-image-to-x/SKILL.md) (`.\skills\post-image-to-x\scripts\post_image.ps1`) with the 4 image paths passed as an array to `-ImagePath @(...)`.
 - **Publish Reminder:** Make sure to **click the Post button** (do not stop at draft/preview or pass `-DryRun`), verify the published `https://x.com/.../status/...` URL, and close the `playwright-cli` session afterward so `%USERPROFILE%\.playwright-x-profile` is unlocked for the next day.
-- **Cadence:** 1 act per day (1 trio key-art image per post).
+- **Cadence:** 4 poses per day (27 days total).
 - **Required Hashtag:** Always include `#what_if_ai_companies_are_anime_girls` on every X post from this repo.
+- **Prompt Source:** `website/artwork/apple-poses/prompts.json` (`tags` field for each pose).
 - **Suggested Post Copy:**
-  `Act [N]: [Act Title] — Intel, AMD & Nvidia #what_if_ai_companies_are_anime_girls`
-- **Coverage:** 8 trio key-art acts in `website/artwork/key-art/`.
-- **Progress:** 7 / 8 posted.
+  ```text
+  Apple: 108 Camera Angles & Poses — Day [D]/27 (#[Start]–#[End])
+  1. [prompt tags 1]
+  2. [prompt tags 2]
+  3. [prompt tags 3]
+  4. [prompt tags 4]
+  #what_if_ai_companies_are_anime_girls
+  ```
+- **Coverage:** 108 images (27 daily 4-image posts).
+- **Progress:** 0 / 27 posted (0 / 108 images).
 
-### Trio Key Art Tracker
+### Apple 108 Angles & Poses Tracker
 
-| Act | Status | Title | Image | Posted Date | X Post URL |
-|---:|:---:|---|---|---|---|
-| I | [x] Posted | Concert Encore | website/artwork/key-art/key-art.jpg | 2026-12-16 | https://x.com/horaceorg/status/2133088910742020581 |
-| II | [x] Posted | Cyber Circuit GP | website/artwork/key-art/cyber-circuit-grid.webp | 2026-12-17 | https://x.com/horaceorg/status/2133441955946438998 |
-| III | [x] Posted | Fantasy Adventurers | website/artwork/key-art/fantasy-adventurers.webp | 2026-12-18 | https://x.com/horaceorg/status/2133831704246902994 |
-| IV | [x] Posted | Knights of the Realm | website/artwork/key-art/castle-knights.webp | 2026-12-19 | https://x.com/horaceorg/status/2134145214046736391 |
-| V | [x] Posted | Arena Rock Live | website/artwork/key-art/rock-arena-live.webp | 2026-12-20 | https://x.com/horaceorg/status/2134551417201582171 |
-| VI | [x] Posted | Alpine Cycling GP | website/artwork/key-art/alpine-cycling-gp.webp | 2026-12-21 | https://x.com/horaceorg/status/2135101225058332994 |
-| VII | [x] Posted | Magical Girls | website/artwork/key-art/magical-girls.webp | 2026-12-22 | https://x.com/horaceorg/status/2135626197111623872 |
-| VIII | [ ] Pending | Classical Chamber Trio | website/artwork/key-art/chamber-trio.webp | — | — |
-
----
-
-## Phase 1 art style tracker (archive)
-
-| Day | Status | Art Style | Microsoft | ARM | TSMC | Broadcom | Posted Date | X Post URL |
-|---:|:---:|---|---|---|---|---|---|---|
-| 1 | [x] Posted | Woodblock Print | website/artwork/microsoft-styles/images/woodblock-studies.png | website/artwork/arm-styles/assets/woodblock-inspired-print-v01.jpg | website/artwork/tsmc-styles/art/woodblock/1.webp | website/artwork/broadcom-styles/images/woodblock-inspired-print-v01.webp | 2026-11-26 | https://x.com/horaceorg/status/2126195554036404725 |
-| 2 | [x] Posted | Paper Collage | website/artwork/microsoft-styles/images/collage-studies.png | website/artwork/arm-styles/assets/paper-collage-v01.jpg | website/artwork/tsmc-styles/art/paper-collage/1.webp | website/artwork/broadcom-styles/images/paper-collage-v01.webp | 2026-11-28 | https://x.com/horaceorg/status/2126579809539215577 |
-| 3 | [x] Posted | SNES 16-bit Era | website/artwork/microsoft-styles/images/game-snes-studies.png | website/artwork/arm-styles/assets/snes-era-v01.jpg | website/artwork/tsmc-styles/art/snes-16bit/1.webp | website/artwork/broadcom-styles/images/snes-era.webp | 2026-11-29 | https://x.com/horaceorg/status/2126912250183291357 |
-| 4 | [x] Posted | Gouache | website/artwork/microsoft-styles/images/gouache-studies.png | website/artwork/arm-styles/assets/gouache-v01.jpg | website/artwork/tsmc-styles/art/gouache/1.webp | website/artwork/broadcom-styles/images/gouache-v01.webp | 2026-11-30 | https://x.com/horaceorg/status/2127242779030134863 |
-| 5 | [x] Posted | Byzantine Mosaic | website/artwork/microsoft-styles/images/byzantine-mosaic-studies.png | website/artwork/arm-styles/assets/byzantine-mosaic-v01.jpg | website/artwork/tsmc-styles/art/byzantine-mosaic/1.webp | website/artwork/broadcom-styles/images/byzantine-mosaic-v01.webp | 2026-11-30 | https://x.com/horaceorg/status/2127424829410160922 |
-| 6 | [x] Posted | Oil Painting | website/artwork/microsoft-styles/images/oil-studies.png | website/artwork/arm-styles/assets/oil-painting-v01.jpg | website/artwork/tsmc-styles/art/oil-painting/1.webp | website/artwork/broadcom-styles/images/oil-painting-v01.webp | 2026-12-01 | https://x.com/horaceorg/status/2127910669660086689 |
-| 7 | [x] Posted | Art Nouveau | website/artwork/microsoft-styles/images/art-nouveau-studies.png | website/artwork/arm-styles/assets/art-nouveau-v01.jpg | website/artwork/tsmc-styles/art/art-nouveau/1.webp | website/artwork/broadcom-styles/images/art-nouveau-v01.webp | 2026-12-02 | https://x.com/horaceorg/status/2128258686275748163 |
-| 8 | [x] Posted | Charcoal Drawing | website/artwork/microsoft-styles/images/charcoal-studies.png | website/artwork/arm-styles/assets/charcoal-drawing-v01.jpg | website/artwork/tsmc-styles/art/charcoal/1.webp | website/artwork/broadcom-styles/images/charcoal-drawing-v01.webp | 2026-12-03 | https://x.com/horaceorg/status/2128388881720676483 |
-| 9 | [x] Posted | PS1 2D | website/artwork/microsoft-styles/images/game-playstation-2d-studies.png | website/artwork/arm-styles/assets/ps1-2d-v01.jpg | website/artwork/tsmc-styles/art/ps1-2d/1.webp | website/artwork/broadcom-styles/images/ps1-2d.webp | 2026-12-05 | https://x.com/horaceorg/status/2129122191774265745 |
-| 10 | [x] Posted | Colored Pencil | website/artwork/microsoft-styles/images/pencil-studies.png | website/artwork/arm-styles/assets/colored-pencil-v01.jpg | website/artwork/tsmc-styles/art/colored-pencil/1.webp | website/artwork/broadcom-styles/images/colored-pencil-v01.webp | 2026-12-06 | https://x.com/horaceorg/status/2129378032070861293 |
-| 11 | [x] Posted | Persian Manuscript Painting | website/artwork/microsoft-styles/images/persian-manuscript-studies.webp | website/artwork/arm-styles/assets/persian-manuscript-painting-v01.jpg | website/artwork/tsmc-styles/art/persian-manuscript/1.webp | website/artwork/broadcom-styles/images/persian-manuscript-painting-v01.webp | 2026-12-06 | https://x.com/horaceorg/status/2129645549632860196 |
-| 12 | [x] Posted | Ukiyo-e | website/artwork/microsoft-styles/images/ukiyo-e-studies.webp | website/artwork/arm-styles/assets/ukiyo-e-v01.jpg | website/artwork/tsmc-styles/art/ukiyo-e/1.webp | website/artwork/broadcom-styles/images/ukiyo-e-v01.webp | 2026-12-07 | https://x.com/horaceorg/status/2130068621493940675 |
-| 13 | [x] Posted | Soft Pastel | website/artwork/microsoft-styles/images/pastel-studies.webp | website/artwork/arm-styles/assets/soft-pastel-v01.jpg | website/artwork/tsmc-styles/art/soft-pastel/1.webp | website/artwork/broadcom-styles/images/soft-pastel-v01.webp | 2026-12-08 | https://x.com/horaceorg/status/2130323348400075052 |
-| 14 | [x] Posted | Manga Ink & Screentone | website/artwork/microsoft-styles/images/manga-studies.webp | website/artwork/arm-styles/assets/manga-ink-and-screentone-v01.jpg | website/artwork/tsmc-styles/art/manga-ink/1.webp | website/artwork/broadcom-styles/images/manga-ink-and-screentone-v01.webp | 2026-12-09 | https://x.com/horaceorg/status/2130528081047953600 |
-| 15 | [x] Posted | Anime Cel Shading | website/artwork/microsoft-styles/images/cel-studies.webp | website/artwork/arm-styles/assets/anime-cel-shading-v01.jpg | website/artwork/tsmc-styles/art/anime-cel/1.webp | website/artwork/broadcom-styles/images/anime-cel-shading-v01.webp | 2026-12-09 | https://x.com/horaceorg/status/2130680803470586286 |
-| 16 | [x] Posted | PS5 Era Raytracing | website/artwork/microsoft-styles/images/game-ps5-ray-tracing-studies.webp | website/artwork/arm-styles/assets/ps5-era-raytracing-v01.jpg | website/artwork/tsmc-styles/art/ps5-raytraced/1.webp | website/artwork/broadcom-styles/images/ps5-era-raytracing.webp | 2026-12-10 | https://x.com/horaceorg/status/2130911422536417729 |
-| 17 | [x] Posted | Watercolor | website/artwork/microsoft-styles/images/watercolor-studies.webp | website/artwork/arm-styles/assets/watercolor-v01.jpg | website/artwork/tsmc-styles/art/watercolor/1.webp | website/artwork/broadcom-styles/images/watercolor-v01.webp | 2026-12-11 | https://x.com/horaceorg/status/2131278437474279819 |
-| 18 | [x] Posted | Digital Painting | website/artwork/microsoft-styles/images/digital-studies.webp | website/artwork/arm-styles/assets/digital-painting-v01.jpg | website/artwork/tsmc-styles/art/digital-painting/1.webp | website/artwork/broadcom-styles/images/digital-painting-v01.webp | 2026-12-12 | https://x.com/horaceorg/status/2131585619881238881 |
-| 19 | [x] Posted | Stained Glass | website/artwork/microsoft-styles/images/stained-glass-studies.webp | website/artwork/arm-styles/assets/stained-glass-v01.jpg | website/artwork/tsmc-styles/art/stained-glass/1.webp | website/artwork/broadcom-styles/images/stained-glass-v01.webp | 2026-12-13 | https://x.com/horaceorg/status/2132137467776303353 |
-| 20 | [x] Posted | PS3 / PS4 Era 3D | website/artwork/microsoft-styles/images/game-ps3-ps4-studies.webp | website/artwork/arm-styles/assets/ps3-ps4-era-3d-v01.jpg | website/artwork/tsmc-styles/art/ps3-ps4-3d/1.webp | website/artwork/broadcom-styles/images/ps3-ps4-era-3d.webp | 2026-12-14 | https://x.com/horaceorg/status/2132330931012927607 |
-| 21 | [x] Posted | PS1 3D Low-Poly | website/artwork/microsoft-styles/images/game-playstation-low-poly-studies.webp | website/artwork/arm-styles/assets/ps1-3d-lowpoly-v01.jpg | website/artwork/tsmc-styles/art/ps1-3d-lowpoly/1.webp | website/artwork/broadcom-styles/images/ps1-3d-lowpoly.webp | 2026-12-15 | https://x.com/horaceorg/status/2132686866390598102 |
-| 22 | [x] Posted | Pixel Art | website/artwork/microsoft-styles/images/pixel-studies.webp | website/artwork/arm-styles/assets/pixel-art-v01.jpg | website/artwork/tsmc-styles/art/pixel-art/1.webp | website/artwork/broadcom-styles/images/pixel-art-v01.webp | 2026-12-15 | https://x.com/horaceorg/status/2132912896514683339 |
+| Day | Status | Poses | Prompts (tags) | Image 1 | Image 2 | Image 3 | Image 4 | Posted Date | X Post URL |
+|---:|:---:|:---:|---|---|---|---|---|---|---|
+| 1 | [ ] Pending | 001–004 | 1) from below, looking back; 2) from above, looking up; 3) from behind, looking back; 4) dutch angle, full body | website/artwork/apple-poses/images/pose-001.webp | website/artwork/apple-poses/images/pose-002.webp | website/artwork/apple-poses/images/pose-003.webp | website/artwork/apple-poses/images/pose-004.webp | — | — |
+| 2 | [ ] Pending | 005–008 | 1) pov, close-up; 2) from side, cowboy shot; 3) fisheye, from above; 4) foreshortening, from below | website/artwork/apple-poses/images/pose-005.webp | website/artwork/apple-poses/images/pose-006.webp | website/artwork/apple-poses/images/pose-007.webp | website/artwork/apple-poses/images/pose-008.webp | — | — |
+| 3 | [ ] Pending | 009–012 | 1) wide shot, from behind; 2) dutch angle, upper body; 3) close-up, from below; 4) full body, from above | website/artwork/apple-poses/images/pose-009.webp | website/artwork/apple-poses/images/pose-010.webp | website/artwork/apple-poses/images/pose-011.webp | website/artwork/apple-poses/images/pose-012.webp | — | — |
+| 4 | [ ] Pending | 013–016 | 1) front view, full body; 2) worm's eye view, looking at viewer; 3) bokeh, upper body; 4) over the shoulder, looking back | website/artwork/apple-poses/images/pose-013.webp | website/artwork/apple-poses/images/pose-014.webp | website/artwork/apple-poses/images/pose-015.webp | website/artwork/apple-poses/images/pose-016.webp | — | — |
+| 5 | [ ] Pending | 017–020 | 1) fisheye, pov; 2) from side, close-up; 3) pov, medium shot; 4) dutch angle, from behind | website/artwork/apple-poses/images/pose-017.webp | website/artwork/apple-poses/images/pose-018.webp | website/artwork/apple-poses/images/pose-019.webp | website/artwork/apple-poses/images/pose-020.webp | — | — |
+| 6 | [ ] Pending | 021–024 | 1) from above, looking down; 2) motion blur, full body; 3) extreme close-up, looking up; 4) from below, upper body | website/artwork/apple-poses/images/pose-021.webp | website/artwork/apple-poses/images/pose-022.webp | website/artwork/apple-poses/images/pose-023.webp | website/artwork/apple-poses/images/pose-024.webp | — | — |
+| 7 | [ ] Pending | 025–028 | 1) reflection, cowboy shot; 2) wide shot, looking back; 3) silhouette, worm's eye view; 4) from side, looking away | website/artwork/apple-poses/images/pose-025.webp | website/artwork/apple-poses/images/pose-026.webp | website/artwork/apple-poses/images/pose-027.webp | website/artwork/apple-poses/images/pose-028.webp | — | — |
+| 8 | [ ] Pending | 029–032 | 1) foreshortening, reaching out; 2) bird's eye view, wide shot; 3) face focus, looking down; 4) fisheye, hand up | website/artwork/apple-poses/images/pose-029.webp | website/artwork/apple-poses/images/pose-030.webp | website/artwork/apple-poses/images/pose-031.webp | website/artwork/apple-poses/images/pose-032.webp | — | — |
+| 9 | [ ] Pending | 033–036 | 1) from behind, cowboy shot; 2) depth of field, medium shot; 3) close-up, looking at viewer; 4) dutch angle, foreshortening | website/artwork/apple-poses/images/pose-033.webp | website/artwork/apple-poses/images/pose-034.webp | website/artwork/apple-poses/images/pose-035.webp | website/artwork/apple-poses/images/pose-036.webp | — | — |
+| 10 | [ ] Pending | 037–040 | 1) front view, looking away; 2) depth of field, bird's eye view; 3) over the shoulder, extreme close-up; 4) bokeh, reaching out | website/artwork/apple-poses/images/pose-037.webp | website/artwork/apple-poses/images/pose-038.webp | website/artwork/apple-poses/images/pose-039.webp | website/artwork/apple-poses/images/pose-040.webp | — | — |
+| 11 | [ ] Pending | 041–044 | 1) from above, face focus; 2) silhouette, hand up; 3) from below, looking up; 4) motion blur, reflection | website/artwork/apple-poses/images/pose-041.webp | website/artwork/apple-poses/images/pose-042.webp | website/artwork/apple-poses/images/pose-043.webp | website/artwork/apple-poses/images/pose-044.webp | — | — |
+| 12 | [ ] Pending | 045–048 | 1) three-quarter view, full body; 2) dutch angle, fisheye; 3) from below, reflection; 4) medium shot, looking at viewer | website/artwork/apple-poses/images/pose-045.webp | website/artwork/apple-poses/images/pose-046.webp | website/artwork/apple-poses/images/pose-047.webp | website/artwork/apple-poses/images/pose-048.webp | — | — |
+| 13 | [ ] Pending | 049–052 | 1) over the shoulder, motion blur; 2) worm's eye view, cowboy shot; 3) close-up, reaching out; 4) fisheye, from below | website/artwork/apple-poses/images/pose-049.webp | website/artwork/apple-poses/images/pose-050.webp | website/artwork/apple-poses/images/pose-051.webp | website/artwork/apple-poses/images/pose-052.webp | — | — |
+| 14 | [ ] Pending | 053–056 | 1) from side, wide shot; 2) upper body, silhouette; 3) bird's eye view, looking up; 4) extreme close-up, from above | website/artwork/apple-poses/images/pose-053.webp | website/artwork/apple-poses/images/pose-054.webp | website/artwork/apple-poses/images/pose-055.webp | website/artwork/apple-poses/images/pose-056.webp | — | — |
+| 15 | [ ] Pending | 057–060 | 1) from behind, looking down; 2) full body, bokeh; 3) pov, depth of field; 4) foreshortening, hand up | website/artwork/apple-poses/images/pose-057.webp | website/artwork/apple-poses/images/pose-058.webp | website/artwork/apple-poses/images/pose-059.webp | website/artwork/apple-poses/images/pose-060.webp | — | — |
+| 16 | [ ] Pending | 061–064 | 1) front view, extreme close-up; 2) wide shot, depth of field; 3) three-quarter view, looking back; 4) cowboy shot, motion blur | website/artwork/apple-poses/images/pose-061.webp | website/artwork/apple-poses/images/pose-062.webp | website/artwork/apple-poses/images/pose-063.webp | website/artwork/apple-poses/images/pose-064.webp | — | — |
+| 17 | [ ] Pending | 065–068 | 1) from above, looking away; 2) close-up, hand up; 3) over the shoulder, face focus; 4) bird's eye view, foreshortening | website/artwork/apple-poses/images/pose-065.webp | website/artwork/apple-poses/images/pose-066.webp | website/artwork/apple-poses/images/pose-067.webp | website/artwork/apple-poses/images/pose-068.webp | — | — |
+| 18 | [ ] Pending | 069–072 | 1) from side, looking up; 2) bokeh, reflection; 3) worm's eye view, looking down; 4) pov, upper body | website/artwork/apple-poses/images/pose-069.webp | website/artwork/apple-poses/images/pose-070.webp | website/artwork/apple-poses/images/pose-071.webp | website/artwork/apple-poses/images/pose-072.webp | — | — |
+| 19 | [ ] Pending | 073–076 | 1) face focus, reaching out; 2) silhouette, looking away; 3) front view, looking at viewer; 4) from behind, medium shot | website/artwork/apple-poses/images/pose-073.webp | website/artwork/apple-poses/images/pose-074.webp | website/artwork/apple-poses/images/pose-075.webp | website/artwork/apple-poses/images/pose-076.webp | — | — |
+| 20 | [ ] Pending | 077–080 | 1) low angle, full body; 2) telephoto, looking down; 3) upper body, walking toward viewer; 4) eye level, looking back | website/artwork/apple-poses/images/pose-077.webp | website/artwork/apple-poses/images/pose-078.webp | website/artwork/apple-poses/images/pose-079.webp | website/artwork/apple-poses/images/pose-080.webp | — | — |
+| 21 | [ ] Pending | 081–084 | 1) medium close-up, foreshortening; 2) diagonal composition, looking at viewer; 3) high angle, cowboy shot; 4) back view, motion blur | website/artwork/apple-poses/images/pose-081.webp | website/artwork/apple-poses/images/pose-082.webp | website/artwork/apple-poses/images/pose-083.webp | website/artwork/apple-poses/images/pose-084.webp | — | — |
+| 22 | [ ] Pending | 085–088 | 1) extreme close-up, looking to the side; 2) profile view, reflection; 3) long shot, dutch angle; 4) negative space, hand up | website/artwork/apple-poses/images/pose-085.webp | website/artwork/apple-poses/images/pose-086.webp | website/artwork/apple-poses/images/pose-087.webp | website/artwork/apple-poses/images/pose-088.webp | — | — |
+| 23 | [ ] Pending | 089–092 | 1) three-quarter view, medium close-up; 2) from side, telephoto; 3) wide shot, walking toward viewer; 4) dynamic angle, looking up | website/artwork/apple-poses/images/pose-089.webp | website/artwork/apple-poses/images/pose-090.webp | website/artwork/apple-poses/images/pose-091.webp | website/artwork/apple-poses/images/pose-092.webp | — | — |
+| 24 | [ ] Pending | 093–096 | 1) over the shoulder, medium full shot; 2) depth of field, facing away; 3) low angle, looking away; 4) front view, wide angle | website/artwork/apple-poses/images/pose-093.webp | website/artwork/apple-poses/images/pose-094.webp | website/artwork/apple-poses/images/pose-095.webp | website/artwork/apple-poses/images/pose-096.webp | — | — |
+| 25 | [ ] Pending | 097–100 | 1) bird's eye view, diagonal composition; 2) high angle, silhouette; 3) worm's eye view, long shot; 4) pov, facing away | website/artwork/apple-poses/images/pose-097.webp | website/artwork/apple-poses/images/pose-098.webp | website/artwork/apple-poses/images/pose-099.webp | website/artwork/apple-poses/images/pose-100.webp | — | — |
+| 26 | [ ] Pending | 101–104 | 1) medium full shot, fisheye; 2) back view, close-up; 3) three-quarter view, looking to the side; 4) eye level, reaching out | website/artwork/apple-poses/images/pose-101.webp | website/artwork/apple-poses/images/pose-102.webp | website/artwork/apple-poses/images/pose-103.webp | website/artwork/apple-poses/images/pose-104.webp | — | — |
+| 27 | [ ] Pending | 105–108 | 1) wide angle, face focus; 2) profile view, medium shot; 3) dynamic angle, bokeh; 4) three-quarter view, negative space | website/artwork/apple-poses/images/pose-105.webp | website/artwork/apple-poses/images/pose-106.webp | website/artwork/apple-poses/images/pose-107.webp | website/artwork/apple-poses/images/pose-108.webp | — | — |
