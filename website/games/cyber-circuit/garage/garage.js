@@ -1,5 +1,7 @@
 import * as T from './three.min.js'
 
+import {aeroRig} from './aero.js'
+
 const cars = [
   ['Intel','FX-01','Arcflow','1,200 PS · Hybrid Turbo V6','#1177dc'],
   ['AMD','AX-02','Redstone','1,250 PS · Twin-Turbo V6','#ed1735'],
@@ -11,7 +13,14 @@ const scene = new T.Scene()
 const camera = new T.PerspectiveCamera(30,1,.05,80)
 const loader = new T.GLTFLoader()
 const models = new Map()
-let renderer, controls, active, current
+let renderer, controls, active, current, deploy
+const aero=$('#aero')
+function setAero(enabled){
+  deploy?.(enabled?1:0)
+  aero.setAttribute('aria-pressed',enabled)
+  renderer?.render(scene,camera)
+}
+aero.onclick=()=>setAero(aero.getAttribute('aria-pressed')!=='true')
 
 function reset(){
   const distance = Math.max(7.95,11.9/camera.aspect)
@@ -70,6 +79,7 @@ async function show(car){
   const [team,code,name,power,color] = car
   const id = code.toLowerCase().replace('-','')
   current = car
+  aero.hidden=true
   document.body.style.setProperty('--accent',color)
   $('#team').textContent = team+' Racing Team  /  '+code
   $('h1').textContent = name
@@ -86,6 +96,9 @@ async function show(car){
     const model = await models.get(id)
     if(current!==car) return
     active = model.scene
+    deploy = aeroRig(active,model.animations)
+    aero.hidden = !deploy
+    setAero(false)
     scene.add(active)
     renderer.render(scene,camera)
     status.textContent = ''

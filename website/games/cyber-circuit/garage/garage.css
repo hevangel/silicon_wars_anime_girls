@@ -31,3 +31,8 @@ nav{gap:6px}nav b{display:block;margin-bottom:6px;font-size:11px}
 .tools{font-size:12px}.tools a,.tools button{padding:10px 7px}
 #spec{font-size:10px}h1{font-size:11vw}
 }
+@media(max-width:480px){
+  .tools{flex-wrap:wrap;gap:8px}
+  .tools div{flex:auto}
+  .tools button,.tools a{flex:auto;text-align:center}
+}

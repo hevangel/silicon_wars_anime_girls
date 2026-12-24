@@ -1,5 +1,7 @@
 import * as T from './garage/three.min.js'
-import {drivers,roadX,roadY,pads,split,length} from './race.js'
+import {aeroRig,aeroTracks} from './garage/aero.js'
+import {traffic} from './traffic.js'
+import {drivers,courses,pads,split,length} from './race.js'
 import {backdrop,palm} from './sky.js'
 
 function texture(w,h,draw){
@@ -39,20 +41,31 @@ function shadow(w,h,color=0x090719){
 
 async function prototype(driver){
   const file=driver.code.toLowerCase().replace('-','')
-  const {scene}=await new T.GLTFLoader().loadAsync('./garage/'+file+'.glb')
+  const {scene,animations}=await new T.GLTFLoader().loadAsync('./garage/'+file+'.glb')
   // Batch the small suspension and wheel parts into a draw per finish.
   scene.updateMatrixWorld()
-  const finishes=new Map()
+  const group=new T.Group()
+  const batches=new Map()
+  // Preserve animated sections while batching static bodywork by material.
+  const moving=new Set(aeroTracks(animations).map(track=>track.name.split('.')[0]))
   scene.traverse(o=>{
     if(!o.isMesh)return
+    const section=moving.has(o.parent.name)?o.parent.name:'Chassis'
+    if(!batches.has(section))batches.set(section,new Map())
+    const finishes=batches.get(section)
     const g=o.geometry.index?o.geometry.toNonIndexed():o.geometry.clone()
     g.deleteAttribute('uv')
     g.applyMatrix4(o.matrixWorld)
     if(!finishes.has(o.material))finishes.set(o.material,[])
     finishes.get(o.material).push(g)
   })
-  const group=new T.Group()
-  for(const [material,geoms] of finishes)group.add(new T.Mesh(T.mergeGeometries(geoms),material))
+  for(const [name,finishes] of batches){
+    const part=new T.Group()
+    part.name=name
+    for(const [material,geoms] of finishes)part.add(new T.Mesh(T.mergeGeometries(geoms),material))
+    group.add(part)
+  }
+  group.userData.deploy=aeroRig(group,animations)
   const shade=shadow(7.7,3.7)
   shade.position.y=.024
   group.add(shade)
@@ -62,19 +75,6 @@ async function prototype(driver){
   glow.position.y=.035
   group.add(glow)
   return group
-}
-
-function traffic(color){
-  const body=new T.Group()
-  addBox(body,color,1.83,.66,4.15,0,.54,0)
-  addBox(body,0x232441,1.62,.54,2.32,0,1,.03)
-  addBox(body,color,1.65,.08,2.36,0,1.28,.03)
-  addBox(body,0x161331,1.85,.19,.14,0,.36,2.04)
-  addBox(body,0xff0059,1.74,.13,.06,0,.73,2.09)
-  addBox(body,0xffe4ac,.42,.135,.06,0,.52,2.09)
-  for(let x of [-.8,.8])for(let z of [-1.28,1.28])addBox(body,0x100e20,.36,.57,.72,x,.31,z)
-  body.add(shadow(3.9,6.5))
-  return body
 }
 
 // A streamed ribbon with longitudinal texture coordinates fixed in track space.
@@ -91,7 +91,7 @@ function ribbon(parent,tex,x0,x1,y0,y1,period){
   const mesh=new T.Mesh(geo,basic(0xffffff,{map:tex,side:T.DoubleSide}))
   mesh.frustumCulled=false
   parent.add(mesh)
-  return function update(at,start){
+  function update(at,start){
     for(let i=0;i<90;i++){
       const d=start+5*i
       const {x,y,z}=at(d)
@@ -102,6 +102,7 @@ function ribbon(parent,tex,x0,x1,y0,y1,period){
     }
     uv.needsUpdate=pos.needsUpdate=true
   }
+  return {update,material:mesh.material}
 }
 function asphalt(c){
   const g=c.createLinearGradient(0,0,1024,0)
@@ -125,12 +126,12 @@ function asphalt(c){
   c.fillStyle='#ffd460'
   for(let x of [64,952])c.fillRect(x,0,8,1024)
 }
-function barrier(c){
+function barrier(c,level){
   c.fillStyle='#1c2044'
   c.fillRect(0,0,512,64)
   c.fillStyle='#a04d9f'
   c.fillRect(0,15,512,4)
-  c.fillStyle='#ff70a7'
+  c.fillStyle=['#ff70a7','#ffb950','#52fce8'][level]
   c.fillRect(0,0,512,9)
   c.fillStyle='#4c5486'
   c.fillRect(0,40,512,15)
@@ -190,7 +191,12 @@ function billboards(parent,base){
 function scenery(parent,base){
   const signs=billboards(parent,base)
   const segments=[ribbon(parent,texture(1024,1024,asphalt),-8,8,0,0,15)]
-  const wall=texture(64,512,c=>{c.rotate(Math.PI/2);c.translate(0,-64);barrier(c)})
+  const walls=courses.map((_,level)=>texture(64,512,c=>{
+    c.rotate(Math.PI/2)
+    c.translate(0,-64)
+    barrier(c,level)
+  }))
+  const wall=walls[0]
   for(let s of [-1,1])segments.push(ribbon(parent,wall,s*7.96,s*7.96,0,.97,40))
   const pier=texture(32,32,c=>{
     c.fillStyle='#282442'
@@ -198,10 +204,30 @@ function scenery(parent,base){
     c.fillStyle='#393158'
     c.fillRect(0,0,7,32)
   })
+  const ground=[pier,...['#d88c50','#b8deeb'].map(color=>texture(128,128,c=>{
+    c.fillStyle=color
+    c.fillRect(0,0,128,128)
+    for(let n=0;n<400;n++){
+      c.fillStyle=n%2?'#fff3':'#64333520'
+      c.fillRect(Math.random()*128,Math.random()*128,3,1)
+    }
+  }))]
   for(const s of [-1,1]){
     segments.push(ribbon(parent,pier,s*8,s*8,0,-18,22))
     segments.push(ribbon(parent,pier,s*8,s*17,-.04,-.04,22))
     segments.push(ribbon(parent,pier,s*17,s*17,-.04,-18,22))
+  }
+  // Switch the textures on the existing road strips without allocating new geometry.
+  const stripMaterials=segments.map(segment=>segment.material)
+  let lastLevel=-1
+  function styleRoad(level){
+    if(lastLevel===level)return
+    lastLevel=level
+    for(const map of [walls[level],ground[level]])map.wrapT=T.RepeatWrapping
+    stripMaterials[0].color.set([0xffffff,0xffe4ce,0xb8ddff][level])
+    for(const material of stripMaterials.slice(1)){
+      material.map=walls.includes(material.map)?walls[level]:ground[level]
+    }
   }
   const treeMap=texture(256,320,c=>{c.translate(108,320);palm(c)})
   const windows=texture(128,512,c=>{
@@ -224,12 +250,72 @@ function scenery(parent,base){
   const trees=batch(new T.PlaneGeometry(),basic(0xffffff,{map:treeMap,alphaTest:.4,side:T.DoubleSide}),60)
   const towers=batch(new T.BoxGeometry(),basic(0xffffff,{map:windows}),60)
   const beams=batch(new T.BoxGeometry(),basic(0xffffff),400)
-  function put(batch,x,y,z,w,h,l,color){
+  function put(batch,x,y,z,w,h,l,color,rz=0,rx=0){
+    dummy.rotation.set(rx,0,rz)
     dummy.position.set(x,y,z)
     dummy.scale.set(w,h,l)
     dummy.updateMatrix()
-    if(color)batch.setColorAt(batch.count,new T.Color(color))
+    if(color)batch.setColorAt(batch.count,tint.set(color))
     batch.setMatrixAt(batch.count++,dummy.matrix)
+  }
+  const tint=new T.Color()
+  const ice=batch(new T.CylinderGeometry(.08,1,1,6),new T.MeshStandardMaterial({roughness:.65,flatShading:true}),21*2*20)
+  const rocks=batch(new T.CylinderGeometry(.74,1,1,7),new T.MeshStandardMaterial({roughness:.95,flatShading:true}),320)
+  const stems=batch(new T.CylinderGeometry(.78,1,1,9),new T.MeshStandardMaterial({roughness:.8}),390)
+
+  function desert(x,y,z,i,s,section,time,nearSign){
+    const variant=Math.sin(i*9+s*4)
+    const h=(section===1?28:14)+variant*7
+    const base=x+s*(section===1?21:34+variant*5)
+    for(let j=0;j<4;j++){
+      const radius=(9-j)*(section===1?1:1.28)
+      put(rocks,base,y+(j+.5)*h/4-1,z,radius,h*.29,radius*1.24,['#9d4629','#d9733a','#ae4d24','#eb8a44'][j])
+    }
+    if(nearSign)return
+    const cx=x+s*(11.5+variant)
+    if(section===2 && i%4===0){
+      const height=16+variant*3
+      put(stems,cx,y+height/2,z,.47,height,.47,'#e5ddd7')
+      put(stems,cx,y+height,z+.52,.73,1,.73,'#ff6733',0,Math.PI/2)
+      for(let j=0;j<3;j++){
+        const a=j*Math.PI*2/3+time*1.6+i
+        put(stems,cx-3.8*Math.sin(a),y+height+3.8*Math.cos(a),z+.8,.31,7.6,.15,'#faf8dd',a)
+      }
+    }else{
+      const size=1+variant*.37
+      put(stems,cx,y+1.95*size,z,.31,4*size,.31,'#347554')
+      for(const arm of [-1,1]){
+        const dy=size*(1.7+arm*.42)
+        put(stems,cx+arm*.43,y+dy,z,.22,1.12,.22,'#2c6d50',Math.PI/2)
+        put(stems,cx+arm*.89,y+dy+.6,z,.22,1.5,.22,'#36815b')
+      }
+      put(rocks,cx+s*2,y+.32,z+2,1.6,1.3,1.5,'#bf5529')
+    }
+  }
+  function alpine(x,y,z,i,s,section,nearSign){
+    const variant=Math.sin(i*7+s)
+    const count=section===2?1:3
+    for(let j=0;j<count;j++){
+      if(nearSign && !j)continue
+      const px=x+s*(12+j*3+variant),pz=z-j*5
+      const h=8+Math.cos(i+j*s)*3
+      put(stems,px,y+.95,pz,.39,2.1,.39,'#202947')
+      for(let k=0;k<3;k++){
+        const dy=h*(.33+.22*k),r=h*(.29-k*.05)
+        put(ice,px,y+dy,pz,r,h*.46,r,'#103453')
+        put(ice,px,y+dy+h*.074,pz,r*.88,h*.36,r*.88,'#c0ebff')
+      }
+    }
+    if(section!==0){
+      put(ice,x+s*22,y+4,z,6,15+variant*5,7,'#6db5e8')
+      put(ice,x+s*26,y+8,z-7,8,25+variant*8,9,'#9bddf4')
+    }
+    if(section===1){
+      put(beams,x+s*8.55,y+4.6,z,.8,9.3,.84,'#1a3867')
+      put(beams,x+s*6.63,y+9,z,.85,6.14,.85,'#6ac6ef',s*.8)
+      put(beams,x+s*6.46,y+8.94,z+.45,.16,6,.08,'#7bffea',s*.8)
+      if(s===1)put(beams,x,y+11,z,9,.52,.8,'#b4e8ff')
+    }
   }
   const arrow=texture(128,256,c=>{
     c.fillStyle='#00eaff77'
@@ -269,10 +355,12 @@ function scenery(parent,base){
     parent.add(frame)
     return {frame,d}
   })
-  return (at,d)=>{
+  return (at,d,level,time)=>{
+    styleRoad(level)
     signs(at,d)
-    segments.forEach(update=>update(at,d-20))
-    trees.count=towers.count=beams.count=0
+    segments.forEach(segment=>segment.update(at,d-20))
+    const batches=[trees,towers,beams,rocks,stems,ice]
+    for(const batch of batches)batch.count=0
     for(let i=Math.floor(d/20);i<=Math.floor(d/20)+20;i++){
       const p=i*20,{x,y,z}=at(p)
       const nearSign=Math.abs(((p-79+90)%180)-90)<12
@@ -282,6 +370,15 @@ function scenery(parent,base){
         const edge=x+s*8.34
         put(beams,edge,y+1,z,.28,2,.28,'#171934')
         put(beams,edge,y+2,z,.34,.42,.34,'#ffdd7c')
+        const section=Math.min(2,Math.floor(p/split))
+        if(level===1){
+          desert(x,y,z,i,s,section,time,nearSign)
+          continue
+        }
+        if(level===2){
+          alpine(x,y,z,i,s,section,nearSign)
+          continue
+        }
         if(city && !nearSign){
           const h=18+24*Math.abs(Math.sin(i*s*1.07+s))
           put(towers,x+s*(19+5*Math.cos(i+s)),y+h/2-7,z,10,h,13)
@@ -297,13 +394,17 @@ function scenery(parent,base){
           put(beams,edge-s*2,y+h-.12,z,1.8,.1,.42,'#fff3c2')
         }
       }
-      if(bridge && i%2===0){
+      if(level===0 && bridge && i%2===0){
         put(beams,x,y+10,z,17,.7,.7,'#1f163a')
         put(beams,x,y+9.7,z+.4,16,.21,.14,'#ff67ac')
       }
     }
-    for(let batch of [beams,trees,towers])batch.instanceMatrix.needsUpdate=true
-    beams.instanceColor.needsUpdate=true
+    for(const batch of batches){
+      batch.visible=batch.count>0
+      if(!batch.visible)continue
+      batch.instanceMatrix.needsUpdate=true
+      if(batch.instanceColor)batch.instanceColor.needsUpdate=true
+    }
     const next=pads.find(o=>o.d>d-7)
     pad.visible=!!next
     if(next){
@@ -339,44 +440,75 @@ export async function createWorld(base){
   const roadway=new T.Group()
   scene.add(roadway,...cars)
   const updateRoad=scenery(roadway,base)
-  const trafficCars=Array.from({length:6},(_,i)=>traffic([0xff9244,0x64c9dc,0xff536a,0x9f83fb,0xe7dacf,0xf9cc51][i]))
-  roadway.add(...trafficCars)
-  const jets=new T.Group()
-  for(const s of [-1,1]){
-    for(const [radius,color] of [[.136,0x29deff],[.078,0xffffff]]){
-      const jet=new T.Mesh(new T.CylinderGeometry(radius,.002,1.7,12),basic(color,{transparent:true,opacity:.82,blending:T.AdditiveBlending}))
-      jet.rotation.x=-Math.PI/2
-      jet.position.set(s*.266,0,.85)
-      jets.add(jet)
-    }
+  const garage=Array.from({length:6},(_,i)=>traffic(i))
+  const trafficCars=[]
+  function makeTraffic(i){
+    const car=garage[i%garage.length].clone()
+    const shade=shadow(3.9,6.5)
+    shade.position.y=.015
+    car.add(shade)
+    car.visible=false
+    roadway.add(car)
+    return car
   }
-  roadway.add(jets)
+  // Mount each jet on its nozzle so the flame follows the GLB's boost animation.
+  // Coordinates are relative to the chassis, with positive X pointing aft.
+  const outlets={
+    'FX-01':{part:'Rear_turbine',x:2.37,y:.421,offsets:[0],radius:.136,color:0x29deff},
+    'AX-02':{x:2.36,y:.454,offsets:[-.266,.266],radius:.136,color:0x29deff},
+    'NV-09':{part:'Jet_nozzles',x:2.107,y:.719,offsets:[-.351,.351],radius:.111,color:0x52ff46}
+  }
+  const exhausts=cars.map((car,index)=>{
+    const {part,x,y,offsets,radius,color}=outlets[drivers[index].code]
+    const plume=new T.Group()
+    for(const z of offsets){
+      for(const [width,tint] of [[radius,color],[radius*.57,0xffffff]]){
+        const jet=new T.Mesh(new T.CylinderGeometry(width,.002,1.7,16),
+          basic(tint,{transparent:true,depthWrite:false,opacity:.82,blending:T.AdditiveBlending}))
+        jet.rotation.z=Math.PI/2
+        jet.position.set(.85,0,z)
+        plume.add(jet)
+      }
+    }
+    plume.visible=false
+    plume.position.set(x,y,0)
+    const mount=(part && car.getObjectByName(part)) || car
+    mount.add(plume)
+    return plume
+  })
   const sky=document.querySelector('#sky')
-  let current=0,showroom=true,scale=1,slowFrames=0
+  let current=0,level=0,showroom=true,scale=1,slowFrames=0
   function resize(){
     const w=innerWidth,h=innerHeight
     renderer.setPixelRatio(Math.min(devicePixelRatio,1.6,Math.sqrt(1850000/(w*h)))*(showroom?1:scale))
     renderer.setSize(w,h,false)
-    backdrop(sky,showroom,drivers[current].color)
+    backdrop(sky,showroom,drivers[current].color,level)
     camera.clearViewOffset()
     camera.aspect=w/h
     if(showroom){
-      const narrow=w<=760 && h>w
+      const narrow=h>w
+      const compact=!narrow && h<=550
       const dx=narrow?0:.167
-      camera.setViewOffset(w,h,-w*dx,h*(narrow?.035:.019),w,h)
+      camera.setViewOffset(w,h,-w*dx,h*(narrow?.073:compact?.092:.043),w,h)
       camera.fov=31
-      const distance=Math.max(6.6,(narrow?10.5:15.3)*h/w)
+      const distance=Math.max(compact?8:7.45,(narrow?10.5:15.3)*h/w)
       camera.position.set(-.71,.35,.83).normalize().multiplyScalar(distance)
       camera.lookAt(0,.43,0)
     }
     camera.updateProjectionMatrix()
-    renderer.render(scene,camera)
+    if(showroom)renderer.render(scene,camera)
   }
-  function select(index,menu){
+  function select(index,menu,course){
+    level=course
+    scene.fog.color.set(courses[level].fog)
+    rim.color.set(courses[level].rim)
+    key.color.set(level===2?0xbedeff:0xffe2ca)
     current=index
     showroom=menu
     roadway.visible=!menu
+    exhausts.forEach(plume=>plume.visible=false)
     cars.forEach((car,i)=>{
+      car.userData.deploy?.(0)
       car.visible=menu?i===index:true
       car.rotation.set(0,0,0)
       car.position.set(0,0,0)
@@ -385,27 +517,29 @@ export async function createWorld(base){
   }
   function render(r){
     if(showroom)return
+    const {x:roadX,y:roadY}=r.course
     const d=r.d
     const baseX=roadX(d), baseY=roadY(d)
     const slopeX=(roadX(d+1)-roadX(d-1))/2,slopeY=(roadY(d+1)-roadY(d-1))/2
     function at(m){
       return {x:roadX(m)-baseX-(m-d)*slopeX,y:roadY(m)-baseY-(m-d)*slopeY,z:d-m}
     }
-    updateRoad(at,d)
+    updateRoad(at,d,level,r.time)
     const car=cars[current]
     car.position.set(r.x,.043,0)
     car.rotation.set(0,-Math.PI/2-r.side*.014,-r.side*.003,'YXZ')
-    jets.visible=!!r.boosting
-    jets.position.set(r.x,.49,2.36)
-    jets.scale.z=1+.27*Math.sin(r.time*63)
+    const plume=exhausts[current]
+    plume.visible=!!r.boosting
+    plume.scale.x=1+.27*Math.sin(r.time*63)
+    car.userData.deploy?.(r.deployment)
     let slot=0
     trafficCars.forEach(o=>o.visible=false)
     for(const v of r.vehicles){
       const near=v.d>d-9 && v.d<d+345
       if(v.id>=0)cars[v.id].visible=near
+      const index=v.id<0?slot++:v.id
       if(!near)continue
-      const obj=v.id<0?trafficCars[slot++]:cars[v.id]
-      if(!obj)continue
+      const obj=v.id<0?(trafficCars[index]??=makeTraffic(index)):cars[index]
       obj.visible=true
       const {x,y,z}=at(v.d)
       obj.position.set(x+v.x,y+.04,z)
