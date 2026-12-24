@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+body{margin:0;color:#14181c;background:#eef0f1;font:600 14px Arial,sans-serif}
+header,.tools,nav,.tools div{display:flex;align-items:center;justify-content:space-between}
+header{background:#13171c;color:white;padding:0 5vw;height:64px}
+header strong{font:italic 1000 18px Arial;letter-spacing:-.6px;text-transform:uppercase}
+i{display:inline-block;transform:skew(-22deg);background:linear-gradient(90deg,#409fff 28%,transparent 28% 36%,#ff3046 36% 64%,transparent 64% 72%,#91eb20 72%);width:32px;height:14px;margin-right:6px}
+a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer;border:0;background:none;padding:12px}
+a:hover,button:hover,button[aria-pressed=true]{background:#14181c;color:white}
+header a{margin-left:-12px}
+main{padding:0 5vw 4vh;display:flex;flex-direction:column;min-height:calc(100svh - 64px);position:relative;background:radial-gradient(ellipse at center,#fff,#e1e5e8)}
+section{position:absolute;top:5vh;pointer-events:none;z-index:1}
+#team,header span,#spec,small{font: bold 12px monospace;letter-spacing:1px;text-transform:uppercase}
+#team{border-left:24px solid var(--accent);padding-left:10px}
+h1{font:italic 1000 clamp(46px,6vw,100px)/1 Arial;letter-spacing:-.065em;text-transform:uppercase;margin:10px 0}
+#spec,small{color:#505b65}
+#stage{position:relative;flex:1;min-height:450px;margin:100px -5vw 0}
+canvas{display:block;width:100%;height:100%;position:absolute;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+[role=status]{position:absolute;top:50%;width:100%;text-align:center;pointer-events:none}
+.tools{padding:8px 0 18px}
+.tools div{border:1px solid #bbc1c6;border-radius:6px;overflow:hidden}
+.tools div>*+*{border-left:1px solid #bbc1c6}
+nav{gap:14px}
+nav button{flex:1;text-align:left;border-top:5px solid var(--color);background:#ffffffab;padding:18px 2vw;font-size:clamp(14px,1.5vw,24px);font-weight:800;letter-spacing:-.04em}
+nav b{font: bold 13px monospace;letter-spacing:.05em;margin-right:1vw}
+@media(max-width:760px){
+header{height:54px}header span,small{display:none}header strong{font-size:15px}
+main{min-height:calc(100svh - 54px)}section{top:4vh}
+#stage{min-height:300px;margin-top:120px}
+nav{gap:6px}nav b{display:block;margin-bottom:6px;font-size:11px}
+.tools{font-size:12px}.tools a,.tools button{padding:10px 7px}
+#spec{font-size:10px}h1{font-size:11vw}
+}
+@media(max-width:480px){
+  .tools{flex-wrap:wrap;gap:8px}
+  .tools div{flex:auto}
+  .tools button,.tools a{flex:auto;text-align:center}
+}
