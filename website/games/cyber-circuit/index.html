@@ -22,12 +22,20 @@
 </header>
 <main class="menu">
   <section class="title">
-    <div class="route"><i></i> Sunset Coast &nbsp; / &nbsp; 5.4 km</div>
+    <div class="route"><i></i> <span id="courseName">Sunset Coast</span> &nbsp; / &nbsp; 5.4 km</div>
     <h1>CYBER<span>CIRCUIT</span></h1>
     <div id="spec"></div>
   </section>
   <section class="select">
-    <div class="selectTitle">Select driver <span></span><button id="profile">Character sheet <span aria-hidden="true">↗</span></button></div>
+    <div class="settings">
+      <label>Course<select id="level" aria-label="Course"></select></label>
+      <label>Controls<select id="controls" aria-label="Control mode">
+        <option value="drag">Analog Drag</option>
+        <option value="classic">Classic Arcade</option>
+        <option value="tilt">Tilt</option>
+      </select></label>
+      <button id="profile">Character sheet</button>
+    </div>
     <div class="grid"><nav aria-label="Select driver"></nav>
     <button class="primary" id="start" disabled>Loading…</button></div>
   </section>
@@ -39,10 +47,9 @@
   <div id="driver"><div class="face"></div><b></b></div>
   <div id="gauges"><div><strong id="speed">000</strong> KM/H</div><div class="meter"><b></b></div><small>Boost <span id="energy"></span></small></div>
   <div id="toast"></div>
-  <div id="touch">
-    <button data-key="ArrowLeft" aria-label="Left"><svg width="18" height="20" viewBox="0 0 18 20"><path fill="currentColor" d="M1 10L16 1v18Z"/></svg></button><button data-key="ArrowRight" aria-label="Right"><svg width="18" height="20" viewBox="0 0 18 20"><path fill="currentColor" d="M17 10L2 1v18Z"/></svg></button>
-    <button data-key="ArrowDown">Brake</button><button data-key="Space">Boost</button>
-  </div>
+  <div id="touchHint">Hold left or right to steer<br>Slide up to boost · Down to brake</div>
+  <div id="stick" hidden aria-hidden="true"><span></span></div>
+  <div id="gesture" aria-hidden="true"></div>
 </div>
 <dialog>
   <button id="close" aria-label="Close">×</button>

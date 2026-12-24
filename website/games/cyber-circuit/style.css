@@ -65,11 +65,12 @@ body:not([data-state=menu]) #vignette{background:linear-gradient(#0e0d3577,trans
 .meter{width:clamp(142px,17vw,290px);height:.65em;background:#ffffff44;mask-image:repeating-linear-gradient(90deg,#000 0% 8%,transparent 8% 10%);margin:.25em 0}
 .meter b{display:block;background:var(--yellow);height:100%}
 #toast{top:23%;left:50%;transform:translateX(-50%);text-align:center;font-size:1.5em;color:var(--yellow);text-shadow:0 3px #131330,0 0 18px #0d102e;white-space:nowrap}
-#touch{display:none;bottom:3vh;left:4vw;right:4vw;gap:10px;pointer-events:auto}
-#touch button{font:17px Bar;background:#10142d99;border:2px solid #ffffff88;border-radius:8px;height:60px;width:min(21vw,96px)}
-#touch button:nth-child(3){margin-left:auto}
-#touch button:last-child{color:var(--yellow);border-color:currentColor}
-#touch button:active{background:#ffffff77}
+body[data-state=race] #hud{pointer-events:auto;touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none}
+#hud[data-steer=left]{background:linear-gradient(90deg,#efff4d56,transparent 12%)}
+#hud[data-steer=right]{background:linear-gradient(-90deg,#efff4d56,transparent 12%)}
+#touchHint,#gesture{left:50%;transform:translateX(-50%);text-align:center;white-space:nowrap}
+#touchHint{top:32%;background:#0a0c20db;padding:.55em 1em;border-radius:.4em;font:clamp(15px,2.1vw,22px)/1.35 Bar;letter-spacing:.035em}
+#gesture{bottom:calc(6vh + env(safe-area-inset-bottom));color:var(--yellow);font-size:.88em}
 dialog{background:#101127;color:white;border:1px solid #626689;box-shadow:0 20px 70px #0006;width:min(460px,92vw);max-height:92dvh;text-align:center;padding:32px;touch-action:pan-y}
 dialog::backdrop{background:#05061dc4;backdrop-filter:blur(6px)}
 dialog h2{font:36px/1 Race;margin:12px 0 18px;color:var(--yellow)}
@@ -80,9 +81,10 @@ dialog img{width:100%}
 dialog:has(img){width:min(880px,94vw)}
 dialog .face{width:155px;margin:auto;transform:skew(-7deg);border-bottom:4px solid var(--team)}
 @media(pointer:coarse),(max-width:700px){
- #touch{display:flex}#driver,#gauges{bottom:calc(5vh + 60px)}
+ #driver,#gauges{bottom:calc(3vh + env(safe-area-inset-bottom))}
+ #sound,#pause{min-width:44px;min-height:44px}
 }
-@media(max-width:760px) and (orientation:portrait){
+@media(orientation:portrait){
  .actions{gap:12px;font-size:12px}.brand{font-size:16px}#sound,#pause{width:34px;height:34px}header{top:2.6vh}
  .title{top:11%;transform:none;width:90vw}.route{font-size:12px}
  h1{font-size:min(13vw,7.4vh)}
@@ -92,17 +94,17 @@ dialog .face{width:155px;margin:auto;transform:skew(-7deg);border-bottom:4px sol
  nav .face{width:100%;height:66%;mask-image:linear-gradient(black 80%,transparent);transform:skew(5deg) scale(1.08)}
  nav b{font-size:18px;padding:0;margin-top:4px}nav small{display:inline;margin-right:4px;font-size:11px}
  .primary{width:100%;height:6.5vh}.selectTitle{font-size:13px}
- #clock{top:4vh}#clock b{font-size:1.55em}#driver{width:80px}
+ #clock{top:4vh}#clock b{font-size:1.55em}#driver{width:80px}#gesture{bottom:15vh}
 }
 @media(max-height:550px) and (orientation:landscape){
  header{top:2vh}.title{top:44%}h1{font-size:13.2vh}#spec{font-size:11px}.route,.selectTitle{font-size:12px}
  nav button,.primary{height:16vh}.select{bottom:4vh}nav b{font-size:16px}.primary{font-size:18px}
- #driver{width:74px}#driver,#gauges{bottom:23vh}#touch button{height:45px}
+ #driver{width:74px}#touchHint{top:38%}
 }
 [hidden]{display:none!important}
 #profile span{font-family:Arial,sans-serif;background:none}
 #driver .face,dialog .face{background-size:710% auto}
-@media(max-width:760px) and (orientation:portrait){
+@media(orientation:portrait){
  #spec{padding:6px 0 6px 8px;background:linear-gradient(90deg,#130e35bb,#130e3566)}
 }
 body.boosting #vignette{box-shadow:inset 0 0 9vw #02e7ff80}
@@ -110,3 +112,58 @@ body.boosting #vignette:after{content:"";position:absolute;inset:0;background:re
 body.boosting #speed{color:#86ffff}
 @keyframes rush{from{opacity:.8;transform:scale(.96)}to{opacity:.18;transform:scale(1.25)}}
 @media(prefers-reduced-motion:reduce){body.boosting #vignette:after{display:none}}
+.settings{display:flex;gap:1.3vw;align-items:center;margin-bottom:1.6vh}
+.settings label,.settings select,#profile{font:clamp(14px,1.16vw,20px) Bar;letter-spacing:.045em;text-transform:uppercase}
+.settings label{display:flex;align-items:center;gap:.65em;color:#d9deef}
+.settings select,#profile{cursor:pointer;background:#0b0d22e8;color:white;border:1px solid #85899b;padding:0 .8em;min-height:44px;border-radius:5px}
+.settings select:focus-visible,.settings select:hover,#profile:hover{border-color:var(--yellow);color:var(--yellow)}
+#profile{margin-left:auto}
+#stick{position:absolute;transform:translate(-50%,-50%);width:94px;height:94px;border:2px solid #fff9;background:#0a102946;border-radius:50%;pointer-events:none}
+#stick span{position:absolute;inset:50% auto auto 50%;width:30px;height:30px;margin:-15px;background:#efff4dbb;border:2px solid white;border-radius:50%}
+#touchHint{font-size:clamp(14px,2vw,22px)}
+#gesture{text-shadow:0 2px 5px #090919}
+#content select{font:18px Bar;padding:.5rem}
+@media (orientation:portrait){
+ .select{bottom:max(2.6dvh,env(safe-area-inset-bottom))}
+ .settings{display:grid;grid-template-columns:1fr 1fr;gap:2vw;margin-bottom:1.3dvh}
+ .settings label{display:grid;gap:.2rem;font-size:12px;min-width:0}
+ .settings select{min-width:0;width:100%;padding:0 .4em;font-size:clamp(14px,3.7vw,18px)}
+ #profile{position:absolute;right:0;top:0;transform:translateY(-100%);min-height:32px;border:0;background:none;padding:0;text-shadow:0 2px 4px black;font-size:12px}
+}
+@media (orientation:portrait) and (max-height:710px){
+ .title{top:12%}nav button{height:12vh}.grid{gap:1.2dvh}
+ .settings select{min-height:38px}
+}
+@media (orientation:landscape) and (max-height:550px){
+ :root{--pad:max(4vw,env(safe-area-inset-left),env(safe-area-inset-right))}
+ .settings{margin-bottom:1.5dvh}
+ .settings label{font-size:12px}
+ .settings select,#profile{min-height:38px;font-size:13px;padding-inline:.4rem}
+ .title{top:40%} .route{font-size:11px}
+ .select{bottom:max(3.4dvh,env(safe-area-inset-bottom))}
+ #gesture{bottom:9vh}
+}
+@media(max-width:690px) and (orientation:landscape){
+ .settings label{font-size:0}
+ .actions{font-size:12px}
+ .brand{font-size:16px}
+}
+@media(max-width:375px) and (orientation:portrait){
+ .actions{gap:8px;font-size:11px}
+ .brand{font-size:14px;white-space:nowrap}
+ .actions a{font-size:0}
+ .actions a:after{content:"Garage";font-size:11px}
+ nav b{font-size:15px;white-space:nowrap;padding:0}
+ nav small{font-size:10px}
+ .settings select{font-size:13px}
+ #spec{font-size:10px}
+ #driver{width:68px}
+ .meter{width:115px}
+ #clock b{font-size:1.28em}
+ #place,#speed{font-size:36px}
+}
+@media(max-width:620px) and (orientation:landscape){
+ #start{font-size:16px;gap:.5em;white-space:nowrap}
+ nav b{font-size:14px}
+ #start:after{display:none}
+}

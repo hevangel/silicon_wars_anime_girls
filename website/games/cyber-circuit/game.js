@@ -1,12 +1,73 @@
+import {TouchControls,TiltControls} from './touch.js'
 import {createWorld} from './world.js'
-import {Race,drivers,sectors,length} from './race.js'
+import {Race,drivers,courses,length} from './race.js'
 
 const $=s=>document.querySelector(s)
 const dialog=$('dialog'), body=document.body
 const keys=new Set()
 const touch=matchMedia('(pointer:coarse), (max-width:700px)')
+const gestures=new TouchControls()
+const hud=$('#hud')
+let touchThrottle=false
 let world, selected=1, state='menu', race, countdown, last, toastTime, characterBase
 let audio,engine,gain,enabled=true, pendingFrame
+const tilt=new TiltControls()
+const controls=$('#controls')
+const level=$('#level')
+const hints={
+  drag:'Drag anywhere to steer<br>Slide up to boost · Down to brake',
+  classic:'Hold left or right to steer<br>Hold both for boost · Slide down to brake',
+  tilt:'Tilt left or right to steer · Hold to boost<br>Tip away to accelerate · Back to brake'
+}
+for(const [index,course] of courses.entries())level.add(new Option(course.name,index))
+try{
+  const saved=localStorage.getItem('cyber-input')
+  if(Object.hasOwn(hints,saved))controls.value=saved
+}catch{}
+controls.onchange=()=>{
+  try{localStorage.setItem('cyber-input',controls.value)}catch{}
+}
+level.onchange=()=>{
+  $('#courseName').textContent=courses[level.selectedIndex].name
+  if(world)choose(selected)
+}
+
+const screenAngle=()=>screen.orientation?.angle ?? window.orientation ?? 0
+function motion(e){
+  tilt.update(e.beta,e.gamma,screenAngle())
+}
+function stopMotion(){
+  window.removeEventListener('deviceorientation',motion)
+  tilt.reset()
+}
+
+async function enableMotion(){
+  const sensor=window.DeviceOrientationEvent
+  if(!sensor || !window.isSecureContext)throw Error('Tilt needs a motion sensor and a secure browser connection.')
+  if(sensor.requestPermission && await sensor.requestPermission()!=='granted'){
+    throw Error('Motion access was denied. You can change it in your browser settings.')
+  }
+  stopMotion()
+  window.addEventListener('deviceorientation',motion)
+  for(let i=0;i<24;i++){
+    await new Promise(resolve=>setTimeout(resolve,100))
+    if(tilt.sample)return
+  }
+  throw Error('This browser did not provide a motion reading.')
+}
+
+function rotateScreen(){
+  gestures.clear()
+  showGesture()
+  if(state==='race' && controls.value==='tilt')pause()
+}
+if(screen.orientation?.addEventListener)screen.orientation.addEventListener('change',rotateScreen)
+else window.addEventListener('orientationchange',rotateScreen)
+
+function readControls(){
+  if(controls.value==='tilt')return {...tilt.read(),boost:gestures.pointers.size>0}
+  return {...gestures.read(controls.value,innerWidth,innerHeight),gas:touchThrottle}
+}
 function scheduleFrame(){
   cancelAnimationFrame(pendingFrame)
   pendingFrame=window.requestAnimationFrame(frame)
@@ -78,7 +139,14 @@ $('#sound').onclick=()=>{
 }
 function mode(next){
   state=body.dataset.state=next
-  if(next!=='race')body.classList.remove('boosting')
+  if(next!=='race'){
+    body.classList.remove('boosting')
+    gestures.clear()
+    $('#stick').hidden=true
+    if(next!=='paused')stopMotion()
+    hud.removeAttribute('data-steer')
+    $('#gesture').textContent=''
+  }
   motor()
 }
 function face(el,index,mood='normal'){
@@ -93,7 +161,7 @@ function choose(index){
   body.style.setProperty('--team',driver.color)
   $('nav').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===selected))
   $('#spec').innerHTML='<strong>'+driver.code+' '+driver.car+'</strong><small>'+driver.top+' km/h &nbsp; / &nbsp; '+['Precision grip','Quick launch','Top speed'][selected]+'</small>'
-  world.select(selected,true)
+  world.select(selected,true,level.selectedIndex)
 }
 function showDialog(html,dismiss=true){
   $('#close').hidden=!dismiss
@@ -101,9 +169,10 @@ function showDialog(html,dismiss=true){
   if(!dialog.open)dialog.showModal()
 }
 function dismiss(){
-  if(state==='results')return
+  if(state==='results' || starting)return
   dialog.close()
   if(state==='paused'){
+    if(controls.value==='tilt')tilt.center=tilt.sample
     last=performance.now()
     mode('race')
     scheduleFrame()
@@ -116,7 +185,9 @@ $('#help').onclick=()=>showDialog(`
   <p>Beat both rivals to the line before time runs out. Cross each checkpoint for 24 extra seconds.</p>
   <p>↑ / W &nbsp; Accelerate &nbsp; · &nbsp; ↓ / S &nbsp; Brake<br>
   ← → / A D &nbsp; Steer &nbsp; · &nbsp; Space &nbsp; Boost<br>Esc / P &nbsp; Pause</p>
-  <p>On touch screens the throttle is automatic. Hold the arrow buttons to steer.</p>
+  <p><b>Analog Drag</b> · Drag from anywhere to turn. Slide up for boost, down to brake. Combine both with a diagonal drag.</p>
+  <p><b>Classic Arcade</b> · Hold either half to steer, both halves to boost. Slide down to brake. Both touch modes accelerate automatically.</p>
+  <p><b>Tilt</b> · Hold steady at the start. Tip the top edge away to accelerate, toward you to brake. Tilt sideways to steer and touch anywhere for boost. Pause and resume to recenter.</p>
   <p>Drive over cyan arrows to refill boost. Avoid traffic and guardrails to keep your speed.</p>`)
 $('#profile').onclick=()=>{
   const d=drivers[selected]
@@ -128,6 +199,18 @@ function pause(){
   keys.clear()
   mode('paused')
   showDialog('<h2>Paused</h2><button class="primary" id="resume">Resume</button><button id="menu">Select driver</button>')
+  if(controls.value==='tilt'){
+    $('#resume').insertAdjacentHTML('beforebegin','<p>Hold your device steady. Resume to recenter tilt.</p>')
+    $('#resume').insertAdjacentHTML('afterend','<p><button id="switchDrag">Switch to Analog Drag</button></p>')
+    $('#switchDrag').onclick=()=>{
+      stopMotion()
+      controls.value='drag'
+      controls.onchange()
+      touchThrottle=true
+      $('#touchHint').innerHTML=hints.drag
+      dismiss()
+    }
+  }
   $('#resume').onclick=dismiss
   $('#menu').onclick=menu
 }
@@ -141,7 +224,7 @@ function showResult(){
   mode('results')
   keys.clear()
   let best
-  const record='cyber-circuit-1-'+race.driver.code
+  const record='cyber-circuit-'+(race.level+1)+'-'+race.driver.code
   try{
     best=Number(localStorage.getItem(record)) || Infinity
     if(race.finished && race.time<best){
@@ -151,11 +234,19 @@ function showResult(){
   }catch{}
   const title=race.finished?['Victory','2nd place','3rd place'][race.place-1]:'Time up'
   showDialog(`<div class="face"></div><h2>${title}</h2>
-    ${race.driver.name} / ${race.driver.car}
+    ${race.course.name} · ${race.driver.car}
     <p>${race.finished?'Finish time '+race.time.toFixed(2)+' s':'Distance '+(race.d/1000).toFixed(2)+' / 5.40 km'}
     ${Number.isFinite(best)?'<br>Car record '+best.toFixed(2)+' s':''}</p>
     <button id="again" class="primary">Race again</button><button id="menu">Select driver</button>`,false)
   face($('#content .face'),selected,race.finished?'good':'hit')
+  if(race.finished && race.level+1<courses.length){
+    $('#again').insertAdjacentHTML('beforebegin','<button class="primary" id="next">Next course</button>')
+    $('#next').onclick=()=>{
+      level.selectedIndex=race.level+1
+      $('#courseName').textContent=courses[level.selectedIndex].name
+      start()
+    }
+  }
   $('#again').onclick=start
   $('#menu').onclick=menu
   beep(race.finished?880:165,.7)
@@ -168,7 +259,7 @@ function notify(text,duration,mood){
 }
 function updateHUD(){
   $('#place').textContent=['1st','2nd','3rd'][race.place-1]
-  $('#sector').textContent='0'+(race.sector+1)+' / '+sectors[race.sector]
+  $('#sector').textContent='0'+(race.sector+1)+' / '+race.course.sectors[race.sector]
   $('#clock b').textContent=Math.max(0,race.left).toFixed(1)
   $('#clock b').style.color=race.left<6?'#ff4d62':''
   $('#progress s').style.width=Math.min(100,race.d/length*100)+'%'
@@ -185,18 +276,22 @@ function frame(now){
   if(countdown>0){
     const prev=Math.ceil(countdown)
     countdown-=dt
-    if(countdown<=0)notify('Go!',.7,'good')
+    if(countdown<=0){
+      $('#touchHint').hidden=true
+      notify('Go!',.7,'good')
+    }
     else if(prev!==Math.ceil(countdown)){
       beep(400)
       $('#toast').textContent=Math.ceil(countdown)
     }
   }else{
-    const input={
-      gas:touch.matches || keys.has('ArrowUp') || keys.has('KeyW'),
-      brake:keys.has('ArrowDown') || keys.has('KeyS'),
-      boost:keys.has('Space'),
-      turn:Number(keys.has('ArrowRight')||keys.has('KeyD'))-Number(keys.has('ArrowLeft')||keys.has('KeyA'))
-    }
+    const input=readControls()
+    if(controls.value==='tilt')showGesture()
+    const keyboardTurn=Number(keys.has('ArrowRight')||keys.has('KeyD'))-Number(keys.has('ArrowLeft')||keys.has('KeyA'))
+    input.turn=keyboardTurn || input.turn
+    if(keys.has('ArrowUp') || keys.has('KeyW'))input.gas=true
+    if(keys.has('ArrowDown') || keys.has('KeyS'))input.brake=true
+    input.boost ||= keys.has('Space')
     toastTime-=dt
     if(toastTime<=0 && $('#toast').textContent){
       $('#toast').textContent=''
@@ -215,19 +310,43 @@ function frame(now){
   if(race.over)showResult()
   else scheduleFrame()
 }
-function start(){
-  if(!world)return
+let starting=false
+async function start(){
+  if(!world || starting)return
+  starting=true
+  soundOn()
+  if(controls.value==='tilt'){
+    showDialog('<h2>Calibrating tilt</h2><p>Hold your device still in a comfortable driving position.</p>',false)
+    try{
+      await enableMotion()
+    }catch(error){
+      starting=false
+      stopMotion()
+      menu()
+      showDialog('<h2>Tilt unavailable</h2><p></p><button id="fallback" class="primary">Use Analog Drag</button>')
+      $('#content p').textContent=error.message
+      $('#fallback').onclick=()=>{
+        controls.value='drag'
+        controls.onchange()
+        start()
+      }
+      return
+    }
+  }
+  starting=false
   dialog.close()
   keys.clear()
-  soundOn()
-  race=new Race(selected)
+  race=new Race(selected,level.selectedIndex)
   beat=0
+  touchThrottle=touch.matches
+  $('#touchHint').innerHTML=hints[controls.value]
+  $('#touchHint').hidden=!touchThrottle && controls.value!=='tilt'
   countdown=3
   mode('race')
   $('#toast').textContent='3'
   $('#driver b').textContent=race.driver.name
   face($('#driver .face'),selected,'focus')
-  world.select(selected,false)
+  world.select(selected,false,level.selectedIndex)
   updateHUD()
   world.render(race)
   beep(400)
@@ -236,7 +355,7 @@ function start(){
 }
 $('#start').onclick=start
 window.addEventListener('keydown',e=>{
-  if(e.altKey||e.metaKey||e.ctrlKey)return
+  if(e.altKey||e.metaKey||e.ctrlKey || (state==='menu' && e.target.matches('select')))return
   if(dialog.open){
     if(e.code==='KeyP' && state==='paused')dismiss()
     return
@@ -261,14 +380,39 @@ window.addEventListener('keydown',e=>{
 window.addEventListener('keyup',e=>keys.delete(e.code))
 window.addEventListener('blur',pause)
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()})
-for(const button of document.querySelectorAll('#touch button')){
-  button.onpointerdown=e=>{
-    button.setPointerCapture(e.pointerId)
-    keys.add(button.dataset.key)
+function showGesture(){
+  const {turn,brake,boost,gas}=readControls()
+  const stick=$('#stick')
+  const p=gestures.pointers.values().next().value
+  stick.hidden=controls.value!=='drag'||!p
+  if(!stick.hidden){
+    stick.style.left=p.x0+'px'
+    stick.style.top=p.y0+'px'
+    const dy=Math.max(-32,Math.min(32,(p.y-p.y0)*.6))
+    stick.firstChild.style.transform='translate('+turn*32+'px,'+dy+'px)'
   }
-  button.onlostpointercapture=()=>keys.delete(button.dataset.key)
-  button.oncontextmenu=e=>e.preventDefault()
+  hud.dataset.steer=turn<0?'left':turn>0?'right':''
+  $('#gesture').textContent=brake?'Brake':boost?'Boost':controls.value==='tilt'?(gas?'Gas':'Coast'):''
 }
+hud.addEventListener('pointerdown',e=>{
+  if(state!=='race' || e.button!==0)return
+  hud.setPointerCapture(e.pointerId)
+  touchThrottle=true
+  gestures.start(e.pointerId,e.clientX,e.clientY)
+  showGesture()
+})
+hud.addEventListener('pointermove',e=>{
+  if(!hud.hasPointerCapture(e.pointerId))return
+  gestures.move(e.pointerId,e.clientX,e.clientY)
+  showGesture()
+})
+for(const event of ['pointerup','pointercancel','lostpointercapture']){
+  hud.addEventListener(event,e=>{
+    gestures.end(e.pointerId)
+    showGesture()
+  })
+}
+hud.addEventListener('contextmenu',e=>e.preventDefault())
 async function load(){
   const data=await fetch('../../data/site.json').then(r=>r.json())
   characterBase=new URL('../../'+data.paths.assetBase+'characters/',location.href).href
