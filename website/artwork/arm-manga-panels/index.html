@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="Black-and-white manga composition panels across four scene categories demonstrated with ARM (The Pocket Architect), adapted from @shinopo_xq. In progress: 4 of 36 panels rendered.">
+  <title>ARM: Manga Panels (Black-and-White) — Silicon Wars</title>
+  <link rel="icon" href="../../comics/chip.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to manga panels</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="brand" href="../../../">
+        <img src="../../comics/chip.svg" width="24" height="24" alt="">
+        <span>Silicon Wars</span>
+      </a>
+      <nav class="site-bar__nav" aria-label="Breadcrumb">
+        <a href="../">← Artwork</a>
+        <button type="button" id="themeToggle" class="pill-btn" aria-pressed="false">Dark gallery</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">Manga Composition Panels · Black-and-White · 4 Scene Categories · In Progress</p>
+        <h1 id="hero-title">ARM: <span>Manga Panels.</span></h1>
+        <p class="hero__lead">
+          A manga hero panel is decided by its composition. Scene-by-scene black-and-white manga panels adapted from <strong>@shinopo_xq</strong>'s sheet set (after Kanamaru's 108 Compositions), rendered with <strong>ARM — The Pocket Architect</strong> in strict monochrome ink and screentone. The source claims 48 panels across 6 categories; the 4 downloaded sheets hold categories 1–4, 36 panels.</p>
+
+        <div class="hero__stats" aria-live="polite">
+          <div class="stat-card">
+            <span class="stat-val" id="statTotal">36</span>
+            <span class="stat-label">Manga Panels</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val" id="statGenerated">0</span>
+            <span class="stat-label">ARM Renders</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val">4</span>
+            <span class="stat-label">Categories</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__anchor" aria-label="ARM panel reference">
+        <figure class="anchor-card">
+          <img src="images/panel-01.webp" alt="ARM in black-and-white manga panel 1: fingertip reaching toward the viewer, side ponytail with ribbon, brass pencil in her hair, workshop jacket.">
+          <figcaption>
+            <strong>Panel #01 · Fingertip in the Foreground</strong> — Category 1, Make Their Heart Skip. Identity locked from ARM's character sheet; ribbon and jacket render as grey screentone.</figcaption>
+        </figure>
+      </aside>
+    </section>
+
+    <section class="controls" aria-label="Filter and search manga panels">
+      <div class="controls__row">
+        <label class="search-box" for="searchInput">
+          <span class="sr-only">Search manga panels, Japanese labels, or directions</span>
+          <input id="searchInput" type="search" placeholder="Search panels (Fingertip, Snow, Bus Stop, 伏し目, 丸窓の中)…">
+        </label>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group" id="categoryFilters" role="group" aria-label="Filter by category"></div>
+      </div>
+
+      <p class="status-line" id="statusLine" aria-live="polite"></p>
+    </section>
+
+    <section id="poseGrid" class="pose-grid" aria-label="Manga panels gallery"></section>
+  </main>
+
+  <dialog id="poseDialog" class="modal" aria-labelledby="modalTitle">
+    <div class="modal__shell">
+      <header class="modal__head">
+        <div>
+          <p class="modal__kicker" id="modalKicker"></p>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <div class="modal__nav">
+          <button type="button" id="prevBtn" class="icon-btn" title="Previous panel (←)">← Prev</button>
+          <button type="button" id="nextBtn" class="icon-btn" title="Next panel (→)">Next →</button>
+          <button type="button" id="closeModalBtn" class="icon-btn" aria-label="Close dialog">✕</button>
+        </div>
+      </header>
+
+      <div class="modal__body">
+        <div class="modal__compare">
+          <figure class="compare-pane">
+            <span class="pane-badge pane-badge--mistral">ARM · Black-and-White Manga</span>
+            <img id="modalArmImg" src="" alt="">
+            <div id="modalPlaceholder" class="mistral-placeholder" hidden>
+              <span>Generation queued</span>
+            </div>
+          </figure>
+        </div>
+
+        <div class="modal__details">
+          <div class="detail-meta">
+            <span class="tag-pill" id="modalCategory"></span>
+            <span class="ja-label" id="modalJa"></span>
+          </div>
+
+          <div class="detail-block">
+            <div class="prompt-head">
+              <h3>Panel Tag</h3>
+              <button type="button" id="modalCopyTagBtn" class="pill-btn">Copy tag</button>
+            </div>
+            <pre class="prompt-code prompt-code--short" id="modalTag"></pre>
+          </div>
+
+          <div class="detail-block">
+            <h3>Composition Direction</h3>
+            <p id="modalScene"></p>
+          </div>
+
+          <div class="detail-block">
+            <div class="prompt-head">
+              <h3>Full Prompt</h3>
+              <button type="button" id="modalCopyBtn" class="pill-btn">Copy prompt</button>
+            </div>
+            <pre class="prompt-code" id="modalPrompt"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>Fictional fan art unaffiliated with the companies depicted. Manga panel sheets adapted from <a href="https://x.com/shinopo_xq/status/2135492222149919095" target="_blank" rel="noopener noreferrer">@shinopo_xq</a>.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
