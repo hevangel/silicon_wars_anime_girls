@@ -4,4 +4,6 @@ tmp/
 .playwright-cli/
 .playwright-mcp/
 /scratchpad/
+__pycache__/
+*.py[cod]
 
