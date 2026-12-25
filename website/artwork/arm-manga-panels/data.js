@@ -4,7 +4,7 @@ window.ARM_MANGA_PANELS_DATA = {
   "source_author": "@shinopo_xq",
   "total_claimed": 48,
   "total": 36,
-  "generated_count": 4,
+  "generated_count": 8,
   "note": "Source post claims 48 panels across 6 scene categories, but the 4 downloaded sheets show categories 1-4 with 9 panels each = 36 panels. Categories 5-6 were not in the post media.",
   "panels": [
     {
@@ -69,8 +69,8 @@ window.ARM_MANGA_PANELS_DATA = {
       "label_ja": "伏し目",
       "scene": "Close-up with her gaze lowered and lashes heavy, lips parted slightly, blush across the cheeks; the averted eyes carry the feeling.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #05 (Make Their Heart Skip - Downcast Eyes / 伏し目): Close-up with her gaze lowered and lashes heavy, lips parted slightly, blush across the cheeks; the averted eyes carry the feeling.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-05.webp",
+      "status": "generated"
     },
     {
       "id": 6,
@@ -82,8 +82,8 @@ window.ARM_MANGA_PANELS_DATA = {
       "label_ja": "肩越しに見る",
       "scene": "Seen from behind at shoulder height, she turns her head back over her shoulder to look at the viewer, background softly out of focus.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #06 (Make Their Heart Skip - Over-the-Shoulder Glance / 肩越しに見る): Seen from behind at shoulder height, she turns her head back over her shoulder to look at the viewer, background softly out of focus.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-06.webp",
+      "status": "generated"
     },
     {
       "id": 7,
@@ -95,8 +95,8 @@ window.ARM_MANGA_PANELS_DATA = {
       "label_ja": "髪を耳にかける",
       "scene": "Frontal close-up as one hand tucks a lock of hair behind her ear, exposing the ear; shy sidelong glance and a small smile.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #07 (Make Their Heart Skip - Tucking Hair Behind Her Ear / 髪を耳にかける): Frontal close-up as one hand tucks a lock of hair behind her ear, exposing the ear; shy sidelong glance and a small smile.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-07.webp",
+      "status": "generated"
     },
     {
       "id": 8,
@@ -108,8 +108,8 @@ window.ARM_MANGA_PANELS_DATA = {
       "label_ja": "室内のあおり",
       "scene": "Low-angle shot looking up at her indoors, ceiling lines converging behind her; she gazes down into the lens with a gentle, slightly teasing expression.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #08 (Make Their Heart Skip - Low Angle Indoors / 室内のあおり): Low-angle shot looking up at her indoors, ceiling lines converging behind her; she gazes down into the lens with a gentle, slightly teasing expression.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-08.webp",
+      "status": "generated"
     },
     {
       "id": 9,
