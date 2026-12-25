@@ -4,7 +4,7 @@
   "source_author": "@shinopo_xq",
   "total_claimed": 48,
   "total": 36,
-  "generated_count": 8,
+  "generated_count": 12,
   "note": "Source post claims 48 panels across 6 scene categories, but the 4 downloaded sheets show categories 1-4 with 9 panels each = 36 panels. Categories 5-6 were not in the post media.",
   "panels": [
     {
@@ -121,8 +121,8 @@
       "label_ja": "横になって見つめる",
       "scene": "She lies on her side with her head on a pillow, hair spilling across it, gazing steadily at the viewer at pillow height.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #09 (Make Their Heart Skip - Lying Down, Gazing / 横になって見つめる): She lies on her side with her head on a pillow, hair spilling across it, gazing steadily at the viewer at pillow height.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-09.webp",
+      "status": "generated"
     },
     {
       "id": 10,
@@ -134,8 +134,8 @@
       "label_ja": "風に髪がなびく",
       "scene": "Close-up with her hair blown sideways across the frame by a strong wind, bright smile, eyes squinting happily against the breeze.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #10 (Spirits Soaring - Hair Streaming in the Wind / 風に髪がなびく): Close-up with her hair blown sideways across the frame by a strong wind, bright smile, eyes squinting happily against the breeze.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-10.webp",
+      "status": "generated"
     },
     {
       "id": 11,
@@ -147,8 +147,8 @@
       "label_ja": "歩きながら振り返る",
       "scene": "Mid-shot outdoors at dusk: walking away, she turns back over her shoulder toward the viewer with a soft smile, street lights bokeh behind her.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #11 (Spirits Soaring - Turning Back While Walking / 歩きながら振り返る): Mid-shot outdoors at dusk: walking away, she turns back over her shoulder toward the viewer with a soft smile, street lights bokeh behind her.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-11.webp",
+      "status": "generated"
     },
     {
       "id": 12,
@@ -160,8 +160,8 @@
       "label_ja": "空中の一瞬",
       "scene": "Full-body low-angle shot frozen at the top of a jump, arms flung wide, hair flying, huge grin against a bright cloudy sky.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #12 (Spirits Soaring - A Moment Mid-Air / 空中の一瞬): Full-body low-angle shot frozen at the top of a jump, arms flung wide, hair flying, huge grin against a bright cloudy sky.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-12.webp",
+      "status": "generated"
     },
     {
       "id": 13,
