@@ -4,12 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0b16">
-  <meta name="description" content="Play Silicon Wars games in your browser. Race Intel, AMD and NVIDIA on three courses in Cyber Circuit.">
+  <meta name="description" content="Play Silicon Wars games in your browser. Clash in Turbo Edition, fly five eras in Aerial Combat, or race in Cyber Circuit.">
   <title>Games — Silicon Wars</title>
   <link rel="icon" href="../comics/chip.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="backdrop" aria-hidden="true">
+    <img class="backdrop-layer is-active" id="backdrop-a" src="turbo-edition/assets/cover.jpg" alt="">
+    <img class="backdrop-layer" id="backdrop-b" src="" alt="">
+    <div class="backdrop-scrim"></div>
+  </div>
+
   <header>
     <div class="wrap masthead">
       <a class="brand" href="../"><img src="../comics/chip.svg" width="29" height="29" alt="">Silicon Wars</a>
@@ -21,70 +27,75 @@
       </nav>
     </div>
   </header>
-  <main class="wrap">
-    <h1>Games</h1>
-    <article aria-labelledby="game-title">
-      <div class="feature">
-        <a class="cover" href="../artwork/key-art/#cyber-circuit-gp" aria-label="Explore Cyber Circuit key art and machine designs">
-          <img src="../artwork/key-art/cyber-circuit-grid.webp" width="2720" height="1530" fetchpriority="high" alt="Intel, AMD and NVIDIA stand with their blue, red and green race cars on the Cyber Circuit starting grid.">
-        </a>
-        <div class="details">
-          <p class="genre">Arcade racing</p>
-          <h2 id="game-title">Cyber <span>Circuit</span></h2>
-          <p class="description">Race as Intel, AMD or NVIDIA on three 5.4 km courses. Dodge traffic along Sunset Coast, weave through Redrock Canyon and climb Aurora Pass.</p>
-          <div class="actions">
-            <a class="play" href="cyber-circuit/">
-              <svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M1 1v16l14-8z" fill="currentColor"/></svg>
-              Play now
-            </a>
-            <a class="garage" href="cyber-circuit/garage/">3D Garage <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+
+  <main class="wrap console-shell">
+    <section class="shelf-section" aria-label="Game library">
+      <div class="shelf-bar">
+        <div class="shelf-heading">
+          <h1>Games</h1>
+          <span class="shelf-counter" id="shelf-counter" aria-live="polite">01 / 03</span>
+        </div>
+        <div class="shelf-controls">
+          <div class="key-hints" aria-hidden="true">
+            <span class="keycap">&larr;</span>
+            <span class="keycap">&rarr;</span>
+            <span class="hint-label">Select</span>
+            <span class="keycap">Enter</span>
+            <span class="hint-label">Play</span>
+          </div>
+          <div class="shelf-arrows">
+            <button type="button" class="shelf-nav" id="prev-game" aria-label="Previous game">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="shelf-nav" id="next-game" aria-label="Next game">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
           </div>
         </div>
       </div>
-      <section aria-labelledby="screens">
-        <h3 id="screens">Screenshots</h3>
-        <div class="screenshots">
-          <a href="cyber-circuit/race.jpg">
-            <img src="cyber-circuit/race.jpg" width="1280" height="800" alt="AMD chases Intel and NVIDIA past palm trees on Sunset Coast.">
-            <span>Sunset Coast</span>
-          </a>
-          <a href="cyber-circuit/canyon.jpg">
-            <img src="cyber-circuit/canyon.jpg" width="1280" height="800" loading="lazy" alt="Intel racing past cacti and sandstone mesas in Redrock Canyon.">
-            <span>Redrock Canyon</span>
-          </a>
-          <a href="cyber-circuit/aurora.jpg">
-            <img src="cyber-circuit/aurora.jpg" width="1280" height="800" loading="lazy" alt="NVIDIA on a snowy mountain road under the northern lights in Aurora Pass.">
-            <span>Aurora Pass</span>
-          </a>
-          <a href="cyber-circuit/drivers.jpg">
-            <img src="cyber-circuit/drivers.jpg" width="1280" height="800" alt="Cyber Circuit driver selection with AMD and the red AX-02 Redstone.">
-            <span>Driver selection</span>
-          </a>
+
+      <div class="shelf-viewport">
+        <div class="game-shelf" id="game-shelf" role="tablist" aria-label="Select a game"></div>
+      </div>
+    </section>
+
+    <section class="game-hub" id="game-hub" role="tabpanel" aria-live="polite">
+      <div class="game-info" id="game-info">
+        <div class="meta-row">
+          <p class="genre" id="game-genre"></p>
+          <ul class="specs" id="game-specs"></ul>
         </div>
+        <h2 id="game-title"></h2>
+        <p class="description" id="game-description"></p>
+        <div class="actions" id="game-actions"></div>
+      </div>
+
+      <section class="media-section" aria-labelledby="media-heading">
+        <div class="media-header">
+          <h3 id="media-heading">Screenshots</h3>
+          <span class="media-count" id="media-count"></span>
+        </div>
+        <div class="screenshots" id="game-screenshots"></div>
       </section>
-    </article>
+    </section>
   </main>
-  <dialog aria-label="Full-size screenshot">
-    <form method="dialog"><button aria-label="Close screenshot" autofocus>×</button></form>
-    <img alt="">
+
+  <dialog id="lightbox" aria-label="Full-size screenshot">
+    <div class="lightbox-frame">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close screenshot">&times;</button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous screenshot">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next screenshot">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
   </dialog>
-  <script>
-    const viewer = document.querySelector("dialog");
-    if (viewer.showModal) {
-      const image = viewer.querySelector("img");
-      for (const link of document.querySelectorAll(".screenshots a")) {
-        link.addEventListener("click", event => {
-          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-          event.preventDefault();
-          image.src = link.href;
-          image.alt = link.querySelector("img").alt;
-          viewer.showModal();
-        });
-      }
-      viewer.addEventListener("click", event => {
-        if (event.target === viewer) viewer.close();
-      });
-    }
-  </script>
+
+  <script src="app.js"></script>
 </body>
 </html>
