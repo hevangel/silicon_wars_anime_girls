@@ -1,0 +1,436 @@
+{
+  "panels": [
+    {
+      "id": 1,
+      "slug": "s1-01",
+      "sheet": 1,
+      "panel": 1,
+      "title": "Face to Face",
+      "label_ja": "正面対面",
+      "cast": "both",
+      "scene": "Setting: a bright modern headquarters corridor with a polished floor. Full-body side-on two-shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) stands on the left and the shorter red-haired woman with the high ponytail (second reference sheet) on the right, facing each other with a wide gap, arms relaxed, a calm standoff. Level camera.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-1-01.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a bright modern headquarters corridor with a polished floor. Full-body side-on two-shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) stands on the left and the shorter red-haired woman with the high ponytail (second reference sheet) on the right, facing each other with a wide gap, arms relaxed, a calm standoff. Level camera. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 2,
+      "slug": "s1-02",
+      "sheet": 1,
+      "panel": 2,
+      "title": "Profile Face-Off",
+      "label_ja": "横顔対面",
+      "cast": "both",
+      "scene": "Setting: a bright modern headquarters corridor with a polished floor. Full-body strict profile two-shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left and the shorter red-haired woman with the high ponytail (second reference sheet) on the right look straight at each other, standing upright, arms at their sides. Level camera.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-1-02.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a bright modern headquarters corridor with a polished floor. Full-body strict profile two-shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left and the shorter red-haired woman with the high ponytail (second reference sheet) on the right look straight at each other, standing upright, arms at their sides. Level camera. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 3,
+      "slug": "s1-03",
+      "sheet": 1,
+      "panel": 3,
+      "title": "Over the Shoulder",
+      "label_ja": "肩越し",
+      "cast": "both",
+      "scene": "Setting: a bright modern headquarters corridor with a polished floor. Over-the-shoulder medium shot: the blurred back of the head and shoulder of the shorter red-haired woman with the high ponytail (second reference sheet) fills the left foreground; the taller, muscular woman with the long emerald-green braid (first reference sheet) faces the camera on the right, offering one open palm with a teasing smile.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-1-03.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a bright modern headquarters corridor with a polished floor. Over-the-shoulder medium shot: the blurred back of the head and shoulder of the shorter red-haired woman with the high ponytail (second reference sheet) fills the left foreground; the taller, muscular woman with the long emerald-green braid (first reference sheet) faces the camera on the right, offering one open palm with a teasing smile. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 4,
+      "slug": "s1-04",
+      "sheet": 1,
+      "panel": 4,
+      "title": "Height Difference",
+      "label_ja": "身長差",
+      "cast": "both",
+      "scene": "Setting: a bright modern headquarters corridor with a polished floor. Full-body profile two-shot stressing height: the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left looks down with a smug smile; the shorter red-haired woman with the high ponytail (second reference sheet) on the right tilts her chin up to glare back, grinning.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-1-04.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a bright modern headquarters corridor with a polished floor. Full-body profile two-shot stressing height: the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left looks down with a smug smile; the shorter red-haired woman with the high ponytail (second reference sheet) on the right tilts her chin up to glare back, grinning. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 5,
+      "slug": "s1-05",
+      "sheet": 1,
+      "panel": 5,
+      "title": "Leaning on the Wall",
+      "label_ja": "壁にもたれる",
+      "cast": "both",
+      "scene": "Setting: a bright modern headquarters corridor with a polished floor. Full-body shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) leans back against a wall on the left, arms crossed, one boot sole raised against the wall; the shorter red-haired woman with the high ponytail (second reference sheet) stands on the right explaining with one open hand.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-1-05.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a bright modern headquarters corridor with a polished floor. Full-body shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) leans back against a wall on the left, arms crossed, one boot sole raised against the wall; the shorter red-haired woman with the high ponytail (second reference sheet) stands on the right explaining with one open hand. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 6,
+      "slug": "s1-06",
+      "sheet": 1,
+      "panel": 6,
+      "title": "Back to Back",
+      "label_ja": "背中合わせ",
+      "cast": "both",
+      "scene": "Setting: a bright modern headquarters corridor with a polished floor. Full-body shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left and the shorter red-haired woman with the high ponytail (second reference sheet) on the right stand back to back, both with arms crossed, heads turned slightly, neither giving ground.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-1-06.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a bright modern headquarters corridor with a polished floor. Full-body shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left and the shorter red-haired woman with the high ponytail (second reference sheet) on the right stand back to back, both with arms crossed, heads turned slightly, neither giving ground. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 7,
+      "slug": "s1-07",
+      "sheet": 1,
+      "panel": 7,
+      "title": "Distant Corridor",
+      "label_ja": "通路遠景",
+      "cast": "both",
+      "scene": "Setting: a bright modern headquarters corridor with a polished floor. Extreme long shot down a symmetrical corridor in one-point perspective with ceiling light strips: the two women are small figures at the far bright end, facing each other mid-conversation, the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left, the shorter red-haired woman with the high ponytail (second reference sheet) on the right and gesturing.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-1-07.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a bright modern headquarters corridor with a polished floor. Extreme long shot down a symmetrical corridor in one-point perspective with ceiling light strips: the two women are small figures at the far bright end, facing each other mid-conversation, the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left, the shorter red-haired woman with the high ponytail (second reference sheet) on the right and gesturing. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 8,
+      "slug": "s1-08",
+      "sheet": 1,
+      "panel": 8,
+      "title": "High Diagonal",
+      "label_ja": "斜め俯瞰",
+      "cast": "both",
+      "scene": "Setting: a bright modern headquarters corridor with a polished floor. High diagonal overhead full-body shot with long floor shadows: the shorter red-haired woman with the high ponytail (second reference sheet) stands in the lower left seen from behind and above; the taller, muscular woman with the long emerald-green braid (first reference sheet) stands in the upper right facing her, one open hand extended.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-1-08.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a bright modern headquarters corridor with a polished floor. High diagonal overhead full-body shot with long floor shadows: the shorter red-haired woman with the high ponytail (second reference sheet) stands in the lower left seen from behind and above; the taller, muscular woman with the long emerald-green braid (first reference sheet) stands in the upper right facing her, one open hand extended. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 9,
+      "slug": "s1-09",
+      "sheet": 1,
+      "panel": 9,
+      "title": "At Their Feet",
+      "label_ja": "足元",
+      "cast": "both",
+      "scene": "Setting: a bright modern headquarters corridor with a polished floor. Floor-level close-up showing only boots and lower legs, no faces: the heavy black buckled boots and bare calves of the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left and the black-and-red boots and cargo trouser cuffs of the shorter red-haired woman with the high ponytail (second reference sheet) on the right, toes pointed toward each other, glossy floor reflections.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-1-09.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a bright modern headquarters corridor with a polished floor. Floor-level close-up showing only boots and lower legs, no faces: the heavy black buckled boots and bare calves of the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left and the black-and-red boots and cargo trouser cuffs of the shorter red-haired woman with the high ponytail (second reference sheet) on the right, toes pointed toward each other, glossy floor reflections. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 10,
+      "slug": "s2-01",
+      "sheet": 2,
+      "panel": 1,
+      "title": "Fisheye",
+      "label_ja": "魚眼",
+      "cast": "both",
+      "scene": "Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Circular fisheye lens view through a round frame with strong barrel distortion: the taller, muscular woman with the long emerald-green braid (first reference sheet) sits on the left leaning in and gesturing with an open palm across the table; the shorter red-haired woman with the high ponytail (second reference sheet) sits on the right, chin propped on her fist, unimpressed.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-2-01.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Circular fisheye lens view through a round frame with strong barrel distortion: the taller, muscular woman with the long emerald-green braid (first reference sheet) sits on the left leaning in and gesturing with an open palm across the table; the shorter red-haired woman with the high ponytail (second reference sheet) sits on the right, chin propped on her fist, unimpressed. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 11,
+      "slug": "s2-02",
+      "sheet": 2,
+      "panel": 2,
+      "title": "In the Mirror",
+      "label_ja": "鏡越し",
+      "cast": "both",
+      "scene": "Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. A framed wall mirror shows the conversation: reflected, the taller, muscular woman with the long emerald-green braid (first reference sheet) sits on the left gesturing and the shorter red-haired woman with the high ponytail (second reference sheet) sits on the right with chin on fist. A blurred shoulder of the green-haired woman is in the left foreground outside the mirror.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-2-02.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. A framed wall mirror shows the conversation: reflected, the taller, muscular woman with the long emerald-green braid (first reference sheet) sits on the left gesturing and the shorter red-haired woman with the high ponytail (second reference sheet) sits on the right with chin on fist. A blurred shoulder of the green-haired woman is in the left foreground outside the mirror. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 12,
+      "slug": "s2-03",
+      "sheet": 2,
+      "panel": 3,
+      "title": "Dutch Angle",
+      "label_ja": "ダッチ",
+      "cast": "both",
+      "scene": "Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Strongly tilted Dutch-angle shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left stands leaning over the table with one hand on it, looming; the shorter red-haired woman with the high ponytail (second reference sheet) sits on the right with her chin on her fist, refusing to be impressed.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-2-03.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Strongly tilted Dutch-angle shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left stands leaning over the table with one hand on it, looming; the shorter red-haired woman with the high ponytail (second reference sheet) sits on the right with her chin on her fist, refusing to be impressed. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 13,
+      "slug": "s2-04",
+      "sheet": 2,
+      "panel": 4,
+      "title": "First Person",
+      "label_ja": "POV",
+      "cast": "both",
+      "scene": "Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. First-person view from the eyes of the shorter red-haired woman with the high ponytail (second reference sheet): her two hands in black fingerless gloves and red jacket cuffs rest open on the table in the foreground; the taller, muscular woman with the long emerald-green braid (first reference sheet) sits across, chin on fist, watching with amusement. Only the gloved hands of the red-haired woman are visible.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-2-04.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. First-person view from the eyes of the shorter red-haired woman with the high ponytail (second reference sheet): her two hands in black fingerless gloves and red jacket cuffs rest open on the table in the foreground; the taller, muscular woman with the long emerald-green braid (first reference sheet) sits across, chin on fist, watching with amusement. Only the gloved hands of the red-haired woman are visible. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 14,
+      "slug": "s2-05",
+      "sheet": 2,
+      "panel": 5,
+      "title": "Extreme Foreshortening",
+      "label_ja": "極端な遠近短縮",
+      "cast": "both",
+      "scene": "Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Extreme foreshortening, low wide lens: the taller, muscular woman with the long emerald-green braid (first reference sheet) reaches her open hand hugely toward the camera in the foreground, inviting; the shorter red-haired woman with the high ponytail (second reference sheet) sits small in the background at the right, chin on fist, suspicious.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-2-05.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Extreme foreshortening, low wide lens: the taller, muscular woman with the long emerald-green braid (first reference sheet) reaches her open hand hugely toward the camera in the foreground, inviting; the shorter red-haired woman with the high ponytail (second reference sheet) sits small in the background at the right, chin on fist, suspicious. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 15,
+      "slug": "s2-06",
+      "sheet": 2,
+      "panel": 6,
+      "title": "Silhouette",
+      "label_ja": "シルエット",
+      "cast": "both",
+      "scene": "Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Backlit by a large bright window, both women are near-black silhouettes seated at the table in profile: the long braid and goggles identify the green-haired woman on the left, gesturing; the high ponytail and headphones identify the red-haired woman on the right, chin on fist. Only a faint green rim light and a faint red rim light add colour.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-2-06.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Backlit by a large bright window, both women are near-black silhouettes seated at the table in profile: the long braid and goggles identify the green-haired woman on the left, gesturing; the high ponytail and headphones identify the red-haired woman on the right, chin on fist. Only a faint green rim light and a faint red rim light add colour. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 16,
+      "slug": "s2-07",
+      "sheet": 2,
+      "panel": 7,
+      "title": "Under the Table",
+      "label_ja": "机の隙間",
+      "cast": "both",
+      "scene": "Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Low camera looking through the gap beneath a tabletop, framed by table legs and seated knees in the foreground: beyond it the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left gestures with an open palm and the shorter red-haired woman with the high ponytail (second reference sheet) on the right rests her chin on her fist.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-2-07.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Low camera looking through the gap beneath a tabletop, framed by table legs and seated knees in the foreground: beyond it the taller, muscular woman with the long emerald-green braid (first reference sheet) on the left gestures with an open palm and the shorter red-haired woman with the high ponytail (second reference sheet) on the right rests her chin on her fist. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 17,
+      "slug": "s2-08",
+      "sheet": 2,
+      "panel": 8,
+      "title": "Shadows Only",
+      "label_ja": "影のみ",
+      "cast": "both",
+      "scene": "Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Show only the two cast shadows on a sunlit plain wall, with no bodies in frame: the shadow with a long braid and goggles on the left leans in gesturing; the shadow with a spiky high ponytail and headphones on the right rests chin on fist.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-2-08.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. Show only the two cast shadows on a sunlit plain wall, with no bodies in frame: the shadow with a long braid and goggles on the left leans in gesturing; the shadow with a spiky high ponytail and headphones on the right rests chin on fist. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 18,
+      "slug": "s2-09",
+      "sheet": 2,
+      "panel": 9,
+      "title": "One Off-Screen",
+      "label_ja": "片方画面外",
+      "cast": "both",
+      "scene": "Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. the taller, muscular woman with the long emerald-green braid (first reference sheet) sits on the right side of the table facing the camera with her face clearly visible, chin on fist, listening with a calm, unconvinced smirk. The other speaker is off-screen: only one gesturing hand in a black fingerless glove and cropped crimson-and-black jacket sleeve belonging to the red-haired woman enters from the left foreground.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-2-09.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a small modern meeting room with a wooden table, two chairs, a door and a window. the taller, muscular woman with the long emerald-green braid (first reference sheet) sits on the right side of the table facing the camera with her face clearly visible, chin on fist, listening with a calm, unconvinced smirk. The other speaker is off-screen: only one gesturing hand in a black fingerless glove and cropped crimson-and-black jacket sleeve belonging to the red-haired woman enters from the left foreground. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 19,
+      "slug": "s3-01",
+      "sheet": 3,
+      "panel": 1,
+      "title": "Side Walk",
+      "label_ja": "横並び側面",
+      "cast": "nvidia",
+      "scene": "Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Full-body strict side view of the taller, muscular woman with the long emerald-green braid (first reference sheet) walking mid-stride from left to right past a plain wall, braid swinging.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-3-01.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Full-body strict side view of the taller, muscular woman with the long emerald-green braid (first reference sheet) walking mid-stride from left to right past a plain wall, braid swinging. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 20,
+      "slug": "s3-02",
+      "sheet": 3,
+      "panel": 2,
+      "title": "Front Follow",
+      "label_ja": "正面追従",
+      "cast": "nvidia",
+      "scene": "Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Full-body front view of the taller, muscular woman with the long emerald-green braid (first reference sheet) walking straight toward the camera down the centre of the walkway, confident smile.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-3-02.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Full-body front view of the taller, muscular woman with the long emerald-green braid (first reference sheet) walking straight toward the camera down the centre of the walkway, confident smile. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 21,
+      "slug": "s3-03",
+      "sheet": 3,
+      "panel": 3,
+      "title": "Rear Follow",
+      "label_ja": "背面追従",
+      "cast": "nvidia",
+      "scene": "Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Full-body rear view of the taller, muscular woman with the long emerald-green braid (first reference sheet) walking away down the centre of the walkway, braid down her back.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-3-03.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Full-body rear view of the taller, muscular woman with the long emerald-green braid (first reference sheet) walking away down the centre of the walkway, braid down her back. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 22,
+      "slug": "s3-04",
+      "sheet": 3,
+      "panel": 4,
+      "title": "Footsteps",
+      "label_ja": "足元",
+      "cast": "nvidia",
+      "scene": "Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Ground-level close-up from behind showing only the heavy black buckled boots, calves and coat hem of the taller, muscular woman with the long emerald-green braid (first reference sheet) mid-step, heel lifted toward the camera, no face.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-3-04.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Ground-level close-up from behind showing only the heavy black buckled boots, calves and coat hem of the taller, muscular woman with the long emerald-green braid (first reference sheet) mid-step, heel lifted toward the camera, no face. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 23,
+      "slug": "s3-05",
+      "sheet": 3,
+      "panel": 5,
+      "title": "Overhead",
+      "label_ja": "俯瞰",
+      "cast": "nvidia",
+      "scene": "Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Steep top-down shot of the taller, muscular woman with the long emerald-green braid (first reference sheet) walking on the paving, small in frame, glancing up, with a long diagonal shadow.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-3-05.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Steep top-down shot of the taller, muscular woman with the long emerald-green braid (first reference sheet) walking on the paving, small in frame, glancing up, with a long diagonal shadow. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 24,
+      "slug": "s3-06",
+      "sheet": 3,
+      "panel": 6,
+      "title": "Low Angle",
+      "label_ja": "ロー",
+      "cast": "nvidia",
+      "scene": "Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Extreme worm's-eye view from the pavement: the taller, muscular woman with the long emerald-green braid (first reference sheet) strides over the camera, one huge boot sole about to land, looking down imperiously against the sky.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-3-06.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Extreme worm's-eye view from the pavement: the taller, muscular woman with the long emerald-green braid (first reference sheet) strides over the camera, one huge boot sole about to land, looking down imperiously against the sky. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 25,
+      "slug": "s3-07",
+      "sheet": 3,
+      "panel": 7,
+      "title": "Passing Stride",
+      "label_ja": "前後歩行",
+      "cast": "both",
+      "scene": "Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Full-body depth shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) walks toward the camera on the left side, nearer and larger; the shorter red-haired woman with the high ponytail (second reference sheet) walks away from the camera on the right side, farther and smaller, seen from behind.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-3-07.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Full-body depth shot: the taller, muscular woman with the long emerald-green braid (first reference sheet) walks toward the camera on the left side, nearer and larger; the shorter red-haired woman with the high ponytail (second reference sheet) walks away from the camera on the right side, farther and smaller, seen from behind. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 26,
+      "slug": "s3-08",
+      "sheet": 3,
+      "panel": 8,
+      "title": "Watching Her Go",
+      "label_ja": "肩越し",
+      "cast": "both",
+      "scene": "Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Over-the-shoulder shot: the blurred shoulder and ponytail of the shorter red-haired woman with the high ponytail (second reference sheet) fill the left foreground as she watches the taller, muscular woman with the long emerald-green braid (first reference sheet) walk away into the distance, seen from behind.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-3-08.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: an elevated city walkway with railings and tower blocks under a soft late-afternoon sky. Over-the-shoulder shot: the blurred shoulder and ponytail of the shorter red-haired woman with the high ponytail (second reference sheet) fill the left foreground as she watches the taller, muscular woman with the long emerald-green braid (first reference sheet) walk away into the distance, seen from behind. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    },
+    {
+      "id": 27,
+      "slug": "s3-09",
+      "sheet": 3,
+      "panel": 9,
+      "title": "Distant Silhouette",
+      "label_ja": "遠景シルエット",
+      "cast": "nvidia",
+      "scene": "Setting: a grassy ridge at sunset with a single large tree framing the right side and a faint city skyline. Extreme long shot: the green-haired woman from the first reference sheet walks in profile as a tiny dark silhouette against the bright sun, her long braid readable.",
+      "references": [
+        "refs/nvidia-sheet.png",
+        "refs/amd-sheet.png",
+        "refs/guide-3-09.png"
+      ],
+      "prompt": "Generate an image. Three images are attached. Image 1 is the character sheet of an adult woman with a long emerald-green braid, emerald eyes, black goggles pushed up in her hair, green gem earrings, a black leather motorcycle jacket-dress with glowing green circuit seams, and heavy black buckled boots. She is 178 cm, broad-shouldered and strong. Image 2 is the character sheet of an adult woman with a fiery red high ponytail and braid, amber eyes, black-and-red headphones around her neck, an off-shoulder cropped crimson-and-black jacket over a black crop top, fingerless gloves, black cargo trousers with red stripes and heavy black-and-red boots. She is 165 cm and athletic. Image 3 is a grey mannequin composition guide: copy ONLY its camera angle, framing, lens, figure placement and body poses, and never its mannequin look, grey colour, numbers or text. Keep each woman's face, hair and outfit exactly as on her own sheet, and do not blend the two designs. Setting: a grassy ridge at sunset with a single large tree framing the right side and a faint city skyline. Extreme long shot: the green-haired woman from the first reference sheet walks in profile as a tiny dark silhouette against the bright sun, her long braid readable. Full-colour polished anime illustration with clean lineart and cel-gradient shading, cinematic lighting. One single full-bleed square 1:1 illustration, not a sheet or collage. No text, numbers, labels, speech bubbles, logos, emblems, watermarks or borders."
+    }
+  ]
+}

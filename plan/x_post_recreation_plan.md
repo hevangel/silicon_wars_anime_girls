@@ -36,7 +36,7 @@ Status key: `[ ] Pending` · `[~] In progress` · `[x] Done`
 | 1 | [x] Done | https://x.com/yukijiokuribito/status/2135269111563432016?a=l7HX9DfSd-Q31s6Ob2k&s=20 | `@yukijiokuribito` | [x] | [x] | Oracle | [x] | [yukijiokuribito-24-hair-styles](../library/yukijiokuribito-24-hair-styles/) | 4 photos (`01.jpg`–`04.jpg`); 24 hair rendering techniques (`website/artwork/oracle-hair-styles/`) |
 | 2 | [x] Done | https://x.com/icemilk007/status/2135533636330152095?a=pOp3eTDIdqLbGnmlo3Q&s=20 | `@icemilk007` | [x] | [x] | AMD | [x] | [icemilk007-body-focus-angles](../library/icemilk007-body-focus-angles/) | 6 photos (`01.jpg`–`06.jpg`); 24 body-part focus framing studies (`website/artwork/amd-body-focus/`) |
 | 3 | [x] Done | https://x.com/japako_jp/status/2135338359459582295?a=r_Z60YVD_CNNOaNpbAM&s=20 | `@japako_jp` | [x] | [x] | Intel | [x] | [japako-sitting-poses](../library/japako-sitting-poses/) | 9 PNGs (`01.png`–`09.png`); 24 sitting poses (`website/artwork/intel-sitting-poses/`) |
-| 4 | [~] In progress | https://x.com/G8k9jrh5T580304/status/2135310626843144330?a=WjqO2UzbTJFfIKyZ8vg&s=20 | `@G8k9jrh5T580304` | [x] | [x] | — | [ ] | [g8k9jrh5t580304-composition-grids](../library/g8k9jrh5t580304-composition-grids/) | 3 photos (`01.jpg`–`03.jpg`); composition grid sheets |
+| 4 | [x] Done | https://x.com/G8k9jrh5T580304/status/2135310626843144330?a=WjqO2UzbTJFfIKyZ8vg&s=20 | `@G8k9jrh5T580304` | [x] | [x] | Nvidia + AMD | [x] | [g8k9jrh5t580304-composition-grids](../library/g8k9jrh5t580304-composition-grids/) | 3 photos (`01.jpg`–`03.jpg`); 27 composition panels (`website/artwork/nvidia-amd-compositions/`) |
 | 5 | [~] In progress | https://x.com/shinopo_xq/status/2135492222149919095?a=c7pkjEzwjHVIwLqKQxE&s=20 | `@shinopo_xq` | [x] | [x] | — | [ ] | [shinopo-48-manga-panels](../library/shinopo-48-manga-panels/) | 4 photos (`01.jpg`–`04.jpg`); 48 manga panels (quotes `@uniyume`) |
 | 6 | [~] In progress | https://x.com/123ywyd/status/2135327272072798689?a=Ly8djqSHRmXbOSYoQq0&s=20 | `@123ywyd` | [x] | [x] | — | [ ] | [123ywyd-turnaround-beat-dance](../library/123ywyd-turnaround-beat-dance/) | 1 video (`01.mp4`, 23.3s, 1088×1920) + thumbnail |
 | 7 | [~] In progress | https://x.com/Eris_Create_Lab/status/2133034883333439676?a=BzZR8oYEUW2h6r-Oqhg&s=20 | `@Eris_Create_Lab` | [x] | [x] | — | [ ] | [eris-create-lab-street-snap-op](../library/eris-create-lab-street-snap-op/) | 1 video (`01.mp4`, 15s, 1280×704) + thumbnail; 10-cut anime OP |
@@ -67,12 +67,13 @@ Status key: `[ ] Pending` · `[~] In progress` · `[x] Done`
   - [x] Distill per-image prompts to English (`prompt.en.md`, 24/24 poses)
   - [x] Assign character (`Intel`)
   - [x] Regenerate image with character (`website/artwork/intel-sitting-poses/`, pre-generated off-duty ref + 24/24 verified)
-- [ ] **4. `@G8k9jrh5T580304`** — [g8k9jrh5t580304-composition-grids](../library/g8k9jrh5t580304-composition-grids/)
+- [x] **4. `@G8k9jrh5T580304`** — [g8k9jrh5t580304-composition-grids](../library/g8k9jrh5t580304-composition-grids/)
   - [x] Read post
   - [x] Download text and images (`reference/01.jpg`–`03.jpg`)
   - [x] Translate prompt to English (`prompt.en.md`)
-  - [ ] Assign character
-  - [ ] Regenerate image with character
+  - [x] Distill per-image prompts to English (`prompt.en.md`, 27/27 panels)
+  - [x] Assign character (`Nvidia` + `AMD`)
+  - [x] Regenerate image with character (`website/artwork/nvidia-amd-compositions/`, 27/27 verified)
 - [ ] **5. `@shinopo_xq`** — [shinopo-48-manga-panels](../library/shinopo-48-manga-panels/)
   - [x] Read post
   - [x] Download text and images (`reference/01.jpg`–`04.jpg`)
