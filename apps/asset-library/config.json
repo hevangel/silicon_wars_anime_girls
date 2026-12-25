@@ -1,0 +1,21 @@
+{
+  "title": "Silicon Wars Asset Library",
+  "host": "127.0.0.1",
+  "port": 5210,
+  "roots": [
+    { "id": "characters", "label": "Characters", "path": "characters", "kind": "character", "archival": false },
+    { "id": "chapters", "label": "Chapters", "path": "chapters", "kind": "chapter", "archival": false },
+    { "id": "art", "label": "Art", "path": "art", "kind": "art", "archival": false },
+    { "id": "library", "label": "Reference Library", "path": "library", "kind": "reference", "archival": false },
+    { "id": "pose-costume", "label": "Pose & Costume Output", "path": "apps/pose-costume/output", "kind": "generated", "archival": false },
+    { "id": "cell-editor", "label": "Cel Editor Assets", "path": "apps/cell_editor/site", "kind": "cel", "archival": false },
+    { "id": "website-artwork", "label": "Website Artwork", "path": "website/artwork", "kind": "website", "archival": false },
+    { "id": "website-comics", "label": "Website Comics", "path": "website/comics", "kind": "website", "archival": false },
+    { "id": "website-games", "label": "Website Games", "path": "website/games", "kind": "website", "archival": false },
+    { "id": "website-tutorial", "label": "Website Tutorial", "path": "website/tutorial", "kind": "tutorial", "archival": false },
+    { "id": "scratchpad", "label": "Scratchpad (Archival)", "path": "scratchpad", "kind": "archival", "archival": true }
+  ],
+  "skip_dirs": [".git", "node_modules", ".venv", "__pycache__", ".playwright-cli", ".playwright-mcp", "data"],
+  "image_extensions": [".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif", ".bmp"],
+  "video_extensions": [".mp4", ".webm", ".mov", ".mkv", ".m4v"]
+}

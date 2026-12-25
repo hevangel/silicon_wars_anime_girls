@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Inspect the Silicon Wars fighters in 3D: Intel FX-01 Skyflow, AMD AX-02 Redstone and NVIDIA NV-09 Blackwell.">
+<title>Aerial Combat · 3D Hangar</title>
+<link rel="icon" href="../../../silicon_wars_logo.svg">
+<link rel="stylesheet" href="hangar.css">
+<header><a href="../../">← &nbsp; Games</a><strong><i></i> Aerial Combat</strong><a href="../../cyber-circuit/garage/">Car garage →</a></header>
+<main>
+<div class="viewer">
+<section>
+<div id="team"></div>
+<h1></h1>
+<div id="spec"></div>
+</section>
+<div id="stage"><canvas aria-label="3D fighter. Drag to orbit, pinch or scroll to zoom."></canvas>
+<span role="status"></span></div>
+<img id="blueprint" alt="">
+<button id="swap" aria-controls="stage blueprint">
+<svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h15l-4-4M18 14H3l4 4"/></svg>
+<span>View blueprint</span>
+</button>
+</div>
+<form class="console" aria-label="Aircraft systems">
+<fieldset id="gear"><legend>Landing gear <kbd>G</kbd></legend><div><button type="button" aria-pressed="true">Down</button><button type="button" aria-pressed="false">Up</button></div></fieldset>
+<fieldset id="prop"><legend>Propeller <kbd>P</kbd></legend><div><button type="button" aria-pressed="true">Idle</button><button type="button" aria-pressed="false">Turning</button></div></fieldset>
+<fieldset id="surfaces"><legend>Control surfaces</legend>
+<label>Pitch <kbd>W S</kbd><input type="range" name="pitch" min="-100" max="100" value="0"></label>
+<label>Roll <kbd>A D</kbd><input type="range" name="roll" min="-100" max="100" value="0"></label>
+<label>Yaw <kbd>Q E</kbd><input type="range" name="yaw" min="-100" max="100" value="0"></label>
+<label>Flaps <kbd>F</kbd><input type="range" name="flaps" min="0" max="100" value="0"></label>
+<div><button type="button" id="check" aria-pressed="false">Control check</button><button type="button" id="center">Center</button></div>
+</fieldset>
+<button type="button" id="fire" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg><span>Hold to fire</span><kbd>Space</kbd></button>
+</form>
+<div class="tools">
+<div><button id="rotate" aria-pressed="false">↻ Spin</button><button id="reset">Reset view</button></div>
+<small>Drag to orbit &nbsp; / &nbsp; Scroll or pinch to zoom</small>
+<div><a id="sheet">Open full sheet ↗</a><a id="file" download>GLB ↓</a></div>
+</div>
+<nav aria-label="Select aircraft"></nav>
+</main>
+<script type="module" src="hangar.js"></script>
+</html>

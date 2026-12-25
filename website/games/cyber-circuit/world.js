@@ -54,7 +54,8 @@ async function prototype(driver){
     if(!batches.has(section))batches.set(section,new Map())
     const finishes=batches.get(section)
     const g=o.geometry.index?o.geometry.toNonIndexed():o.geometry.clone()
-    g.deleteAttribute('uv')
+    // Redstone's embedded livery needs its original texture coordinates.
+    if(!o.material.map)g.deleteAttribute('uv')
     g.applyMatrix4(o.matrixWorld)
     if(!finishes.has(o.material))finishes.set(o.material,[])
     finishes.get(o.material).push(g)
@@ -455,7 +456,7 @@ export async function createWorld(base){
   // Coordinates are relative to the chassis, with positive X pointing aft.
   const outlets={
     'FX-01':{part:'Rear_turbine',x:2.37,y:.421,offsets:[0],radius:.136,color:0x29deff},
-    'AX-02':{x:2.36,y:.454,offsets:[-.266,.266],radius:.136,color:0x29deff},
+    'AX-02':{x:2.33,y:.513,offsets:[0],radius:.079,color:0x29deff},
     'NV-09':{part:'Jet_nozzles',x:2.107,y:.719,offsets:[-.351,.351],radius:.111,color:0x52ff46}
   }
   const exhausts=cars.map((car,index)=>{

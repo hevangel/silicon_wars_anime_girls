@@ -2,7 +2,7 @@
 
 - Read the [series bible](bible/story_bible.md) and the relevant profiles in the [roster](characters/INDEX.md) before editing a chapter.
 - Keep character identity, scene state, and lettering separate. Preserve stable panel IDs and record accepted generation inputs beside the render.
-- Use a branch and show before/after art in the pull request. Compare reading order, costume continuity, and lettering at the intended reading size.
+- Work directly in `main` — do **not** create branches and do **not** create git worktrees. Each agent works in its own folder so agents cannot step on each other; show before/after art when reviewing changes and compare reading order, costume continuity, and lettering at the intended reading size.
 - Treat the original posters under scratchpad/originals/ as archival files. Save new assets under the appropriate character or chapter folder.
 - Scope dependency changes to the requested submodules. Record the upstream revision when changing a pin.
 - `aao` = `any-agent-orchestrator` (`B:\any-agent-orchestrator`) — use its web CLI (`B:\any-agent-orchestrator\.venv\Scripts\aao.exe`) for external web-based generation workflows (e.g., `aao web image`, `aao web video gemini`, `aao web video flow`).
@@ -12,3 +12,9 @@
   - If you hit a Gemini 5-hour rate limit, set a schedule (`schedule` tool) to wake yourself up when the quota/token window resets and continue the remaining work automatically.
   - If `@playwright/cli` reports a closed browser/socket, run `aao web close` before starting a new command, and avoid running concurrent `aao` commands against the same browser target (`gemini` and `flow` share the `gemini` session). When other AI sessions may be using AAO/Chrome at the same time, do **not** run `aao web close --all` or force-close shared Chrome windows — only close the stale target if you know no other session is actively using it.
 - YouTube uploads for this project go to the **Silicon Wars Anime Girls** channel (`UCqM_k2pjja7_WSWNcotx-8A`, `https://studio.youtube.com/channel/UCqM_k2pjja7_WSWNcotx-8A`) — never upload to the personal `陳馬打機` channel (`UCRAXq95A6kv13A0ylqhsjRg`).
+- **X post regeneration links** — follow [plan/x_post_recreation_plan.md](plan/x_post_recreation_plan.md) when given an X post URL to recreate:
+  - First check whether the status ID **or the same underlying material/topic/media** is already listed in `plan/x_post_recreation_plan.md` or under `library/` (since X posts can have different links/reposts for the same material) before creating a new entry.
+  - Create `library/<x-post-stub>/` with `original_post.md` (source URL, author metadata, original text), `prompt.en.md` (English translation of the post/prompt), and `reference/` containing the downloaded media (`01.jpg`/`01.png`/`01.mp4`, thumbnails if video) plus `source_metadata.json`. Do not overwrite archival originals under `scratchpad/originals/`.
+  - If the post text does not include copy-paste prompts for each image/video, visually inspect each downloaded reference image and **distill a character-agnostic English generation prompt for every pose/panel/image** into `prompt.en.md`.
+  - Add a row and TODO checklist item to `plan/x_post_recreation_plan.md` with status `[ ] Pending` (or `[~] In progress` once text/media are downloaded and translated).
+  - Read the chosen character's profile in [characters/INDEX.md](characters/INDEX.md) before adapting the prompt, keep character identity locked, record accepted generation inputs beside the render, save outputs under the appropriate character/artwork folder (or library folder), and update the tracker to `[x] Done` once verified.

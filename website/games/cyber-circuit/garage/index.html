@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="garage.css">
 <header><a href="../../../artwork/key-art/#cyber-circuit-gp">← &nbsp; Key art</a><strong><i></i> Cyber Circuit GP</strong><a href="../">Race now →</a></header>
 <main>
+<div class="viewer">
 <section>
 <div id="team"></div>
 <h1></h1>
@@ -14,10 +15,16 @@
 </section>
 <div id="stage"><canvas aria-label="3D race car. Drag to orbit, pinch or scroll to zoom."></canvas>
 <span role="status"></span></div>
+<img id="blueprint" alt="">
+<button id="swap" aria-controls="stage blueprint">
+<svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h15l-4-4M18 14H3l4 4"/></svg>
+<span>View blueprint</span>
+</button>
+</div>
 <div class="tools">
 <div><button id="rotate" aria-pressed="false">↻ Spin</button><button id="reset">Reset view</button><button id="aero" aria-pressed="false" hidden>Boost aero</button></div>
 <small>Drag to orbit &nbsp; / &nbsp; Scroll or pinch to zoom</small>
-<div><a id="sheet">Blueprint</a><a id="file" download>GLB ↓</a></div>
+<div><a id="sheet">Open full sheet ↗</a><a id="file" download>GLB ↓</a></div>
 </div>
 <nav aria-label="Select car"></nav>
 </main>

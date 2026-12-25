@@ -67,6 +67,28 @@ test('Blackwell’s GLB extends its rear wing and both exhausts, then resets',as
   assert.ok(jets.position.equals(initialJets))
 })
 
+test('Redstone matches the sheet footprint and embeds the livery with texture coordinates',async()=>{
+  const data=await readFile(new URL('../games/cyber-circuit/garage/ax02.glb',import.meta.url))
+  // Inspect the GLB manifest without needing a browser image decoder.
+  const gltf=JSON.parse(data.toString('utf8',20,20+data.readUInt32LE(12)))
+  const parts=gltf.meshes.flatMap(mesh=>mesh.primitives)
+  const bounds=parts.map(p=>gltf.accessors[p.attributes.POSITION])
+  const span=i=>Math.max(...bounds.map(b=>b.max[i]))-Math.min(...bounds.map(b=>b.min[i]))
+  assert.ok(Math.abs(span(0)-5.02)<.01)
+  assert.ok(Math.abs(span(2)-2.05)<.01)
+  assert.equal(Math.min(...bounds.map(b=>b.min[1])),0)
+  const maps=[]
+  for(const {material,attributes} of parts){
+    const map=gltf.materials[material].pbrMetallicRoughness.baseColorTexture
+    if(!map)continue
+    assert.equal(gltf.accessors[attributes.TEXCOORD_0].count,gltf.accessors[attributes.POSITION].count)
+    const image=gltf.images[gltf.textures[map.index].source]
+    assert.ok(gltf.bufferViews[image.bufferView].byteLength>0)
+    maps.push(image.name)
+  }
+  for(const panel of ['02 nose','Sidepod 1','Sidepod -1'])assert.ok(maps.includes(panel))
+})
+
 test('a rear-end collision slows the player and triggers contact',()=>{
   const race=new Race(2)
   race.v=80

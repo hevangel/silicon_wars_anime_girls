@@ -1,0 +1,947 @@
+[
+  {
+    "lesson": "l01",
+    "lesson_title": "Four ways to draw the same page",
+    "slug": "anime-cel-shading",
+    "label": "Anime cel shading",
+    "family": "Manga panel",
+    "mode": "pose",
+    "medium_prompt": "Japanese animation cel art: clean tapered ink line art, flat matte colour fills, hard two-tone cel shadows with crisp boundaries, small white specular highlights on hair and boots, painted background in a slightly softer hand than the figure."
+  },
+  {
+    "lesson": "l01",
+    "lesson_title": "Four ways to draw the same page",
+    "slug": "manga-ink-and-screentone",
+    "label": "Manga ink and screentone",
+    "family": "Manga panel",
+    "mode": "pose",
+    "medium_prompt": "Black-and-white manga: brush-and-pen line art with varying line weight, hatching for shadow, dot screentone and tone-on-tone gradient screen for the skirt, sky and stonework; pure black solids, no colour, white paper ground."
+  },
+  {
+    "lesson": "l01",
+    "lesson_title": "Four ways to draw the same page",
+    "slug": "digital-painting",
+    "label": "Digital painting",
+    "family": "Manga panel",
+    "mode": "pose",
+    "medium_prompt": "Digital painting in the modern conceptual-illustration manner: soft opaque brush strokes, lost-and-found edges, layered atmospheric depth, warm rim light against cool ambient shadow, deliberate overpainting at the silhouette."
+  },
+  {
+    "lesson": "l01",
+    "lesson_title": "Four ways to draw the same page",
+    "slug": "pixel-art",
+    "label": "Pixel art",
+    "family": "Manga panel",
+    "mode": "pose",
+    "medium_prompt": "Hand-placed pixel art on a strict grid with a limited indexed palette, one-pixel dark outlines, ordered dithering for gradients, no anti-aliasing, no sub-pixel detail; readable silhouette at thumbnail size."
+  },
+  {
+    "lesson": "l02",
+    "lesson_title": "Wet media: water, gum and oil",
+    "slug": "watercolor",
+    "label": "Watercolour",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Transparent watercolour on cold-pressed cotton paper: wet-in-wet blooms and backruns, pigment pooling at the edges, reserved white paper for the brightest lights, soft graphite underdrawing left visible, muted earth-and-teal palette."
+  },
+  {
+    "lesson": "l02",
+    "lesson_title": "Wet media: water, gum and oil",
+    "slug": "gouache",
+    "label": "Gouache",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Opaque gouache: flat matte blocks of colour laid over one another, dry-brush passages where the paper tooth shows, crisp shapes with soft chalky edges, slightly chalk-lightened pastel palette, no glossy highlights."
+  },
+  {
+    "lesson": "l02",
+    "lesson_title": "Wet media: water, gum and oil",
+    "slug": "acrylic-painting",
+    "label": "Acrylic painting",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Acrylic on canvas: fast-drying flat opaque strokes with crisp plastic edges, a hard matte film, some thin translucent washes over dry paint, uniform non-yellowing surface, brighter and flatter than oil."
+  },
+  {
+    "lesson": "l02",
+    "lesson_title": "Wet media: water, gum and oil",
+    "slug": "oil-painting",
+    "label": "Oil painting",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Oil on stretched linen: loaded opaque brushwork, scumbled half-tones, glazed shadow passages, visible impasto ridges in the light, warm-cool colour vibration, soft feathered edges against crisp accents."
+  },
+  {
+    "lesson": "l02",
+    "lesson_title": "Wet media: water, gum and oil",
+    "slug": "egg-tempera",
+    "label": "Egg tempera",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Egg tempera on gessoed panel: tiny parallel hatched strokes layered over a white ground, luminous translucent colour, hard eggshell-smooth surface, crisp dry edges, the light seeming to come from inside the paint."
+  },
+  {
+    "lesson": "l02",
+    "lesson_title": "Wet media: water, gum and oil",
+    "slug": "buon-fresco",
+    "label": "Buon fresco",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Buon fresco: pigment in lime plaster while it is still wet, matte chalky colour fused into the wall, broad decisive strokes, faint giornata joins between sections of plaster, slight lime bloom, the wall's texture under everything."
+  },
+  {
+    "lesson": "l02",
+    "lesson_title": "Wet media: water, gum and oil",
+    "slug": "ink-wash",
+    "label": "Ink wash",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Ink wash on sized paper: single ink diluted through many greys, wet blooms and tide marks, dry brush dragged over texture, one dark calligraphic accent, a large unpainted breathing space."
+  },
+  {
+    "lesson": "l03",
+    "lesson_title": "Dry media and the tooth of the paper",
+    "slug": "graphite-drawing",
+    "label": "Graphite drawing",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Graphite on smooth Bristol board: silver-grey tonal range built from hatching and smudging, sharp 2H detail against soft 6B masses, erased highlights, a whisper of graphite dust, no colour at all."
+  },
+  {
+    "lesson": "l03",
+    "lesson_title": "Dry media and the tooth of the paper",
+    "slug": "colored-pencil",
+    "label": "Coloured pencil",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Waxy coloured pencil on fine tooth paper: layered crosshatched strokes, visible individual pencil marks, burnished areas where the wax is pressed smooth, paper tooth catching light in the open passages, gentle tonal build rather than flat fill."
+  },
+  {
+    "lesson": "l03",
+    "lesson_title": "Dry media and the tooth of the paper",
+    "slug": "charcoal-drawing",
+    "label": "Charcoal drawing",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Vine and compressed charcoal on toned paper: smudged soft masses, dragged and lifted highlights with a kneaded eraser, sharp compressed-charcoal accents, dusty halos around the darks, a few white chalk touches."
+  },
+  {
+    "lesson": "l03",
+    "lesson_title": "Dry media and the tooth of the paper",
+    "slug": "soft-pastel",
+    "label": "Soft pastel",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Soft pastel on tinted pastel paper: powdery blended passages, sticks laid on their side for broad strokes, crisp edges cut with the tip, the paper's colour breathing through the gaps, velvety luminous light."
+  },
+  {
+    "lesson": "l03",
+    "lesson_title": "Dry media and the tooth of the paper",
+    "slug": "pen-and-ink-illustration",
+    "label": "Pen and ink illustration",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Pen-and-ink illustration: flexible nib line of swelling and tapering weight, dense crosshatching and stipple for tone, deliberate hatching direction, pure black ink on white, every value made of line."
+  },
+  {
+    "lesson": "l03",
+    "lesson_title": "Dry media and the tooth of the paper",
+    "slug": "paper-collage",
+    "label": "Paper collage",
+    "family": "Drawing, paint, and paper",
+    "mode": "pose",
+    "medium_prompt": "Cut-paper collage: shapes torn and scissor-cut from coloured and printed paper, layered with visible edges and soft drop shadows, misregistered overlaps, a few halftone and map fragments, glue sheen, no drawn line where paper can do the work."
+  },
+  {
+    "lesson": "l04",
+    "lesson_title": "The multiple: how a print thinks",
+    "slug": "woodblock-inspired-print",
+    "label": "Woodblock-inspired print",
+    "family": "Prints, photographs, and camera vision",
+    "mode": "pose",
+    "medium_prompt": "Woodblock print: flat areas of unmodulated colour from separate blocks, a firm keyblock outline that thins and swells, visible woodgrain and goma-zuri speckle, bleed of the water-based ink into the paper edge, a small registry margin."
+  },
+  {
+    "lesson": "l04",
+    "lesson_title": "The multiple: how a print thinks",
+    "slug": "ukiyo-e",
+    "label": "Ukiyo-e",
+    "family": "Prints, photographs, and camera vision",
+    "mode": "pose",
+    "medium_prompt": "Ukiyo-e woodblock print in the manner of the floating world: elegant flowing keyblock line, flat Prussian-blue and beni-e reds with bokashi sky gradation, patterned textile detail, a cartouche panel left empty, the figure stylised to the kanzōshi silhouette."
+  },
+  {
+    "lesson": "l04",
+    "lesson_title": "The multiple: how a print thinks",
+    "slug": "linocut",
+    "label": "Linocut",
+    "family": "Prints, photographs, and camera vision",
+    "mode": "pose",
+    "medium_prompt": "Linocut relief print: bold gouge marks, large uncut black or single-colour masses, white lines where the block was cut away, slight ink squash at the edges, visible linoleum texture in the flat areas."
+  },
+  {
+    "lesson": "l04",
+    "lesson_title": "The multiple: how a print thinks",
+    "slug": "copperplate-etching",
+    "label": "Copperplate etching",
+    "family": "Prints, photographs, and camera vision",
+    "mode": "pose",
+    "medium_prompt": "Copperplate etching: bitten lines of varying fineness, dense crosshatching in the shadows, occasional foul-biting, plate mark around the image, warm off-white laid paper."
+  },
+  {
+    "lesson": "l04",
+    "lesson_title": "The multiple: how a print thinks",
+    "slug": "lithography",
+    "label": "Lithography",
+    "family": "Prints, photographs, and camera vision",
+    "mode": "pose",
+    "medium_prompt": "Stone lithography: greasy crayon-and-tusche drawing, granular crayon texture on the stone, soft wash-like tonal passages, faint stone grain in the flats, printer's registration, slightly grey-black ink on cream paper."
+  },
+  {
+    "lesson": "l04",
+    "lesson_title": "The multiple: how a print thinks",
+    "slug": "screenprinting",
+    "label": "Screenprinting",
+    "family": "Prints, photographs, and camera vision",
+    "mode": "pose",
+    "medium_prompt": "Screenprint: a few flat spot-colour layers, hard-edged misregistration, ink pushed through the mesh leaving a faint squeegee streak, opaque colour over colour, no gradients except where a halftone dot is visible."
+  },
+  {
+    "lesson": "l04",
+    "lesson_title": "The multiple: how a print thinks",
+    "slug": "cyanotype",
+    "label": "Cyanotype",
+    "family": "Prints, photographs, and camera vision",
+    "mode": "pose",
+    "medium_prompt": "Cyanotype contact print: monochrome Prussian-blue image on textured watercolour paper, white where objects blocked the light, brush-stroked emulsion border, sun-bleached tonal range, one or two faint chemical stains."
+  },
+  {
+    "lesson": "l05",
+    "lesson_title": "The camera: light as evidence",
+    "slug": "pictorialist-photography",
+    "label": "Pictorialist photography",
+    "family": "Prints, photographs, and camera vision",
+    "mode": "pose",
+    "medium_prompt": "Pictorialist photograph circa 1900: soft-focus gum-bichromate or bromoil printing, hazy diffusion, warm sepia-to-platinum tonality, visible paper texture and brush marks in the emulsion, a vignetted frame."
+  },
+  {
+    "lesson": "l05",
+    "lesson_title": "The camera: light as evidence",
+    "slug": "documentary-photography",
+    "label": "Documentary photography",
+    "family": "Prints, photographs, and camera vision",
+    "mode": "pose",
+    "medium_prompt": "Black-and-white documentary photograph: 35 mm reportage, available light, grainy high-contrast print, caught mid-gesture, the street's real clutter left in, a slight tilt and no staging."
+  },
+  {
+    "lesson": "l05",
+    "lesson_title": "The camera: light as evidence",
+    "slug": "photorealism",
+    "label": "Photorealism",
+    "family": "Prints, photographs, and camera vision",
+    "mode": "pose",
+    "medium_prompt": "Photorealistic rendering: 50 mm lens at eye level, shallow depth of field, physically accurate skin, wool, denim and wet stone, natural overcast light, fine film grain, absolutely no visible brushwork."
+  },
+  {
+    "lesson": "l06",
+    "lesson_title": "Stories on walls and pages",
+    "slug": "ancient-egyptian-wall-painting",
+    "label": "Ancient Egyptian wall painting",
+    "family": "Stories on walls and pages",
+    "mode": "pose",
+    "medium_prompt": "Ancient Egyptian tomb painting: fresco secco on plaster, figures in composite view, strict registers, red-ochre and Egyptian-blue and green mineral pigments, black contour line, flat fill, a band of hieroglyph-like marks left abstract, chipped plaster at the edges."
+  },
+  {
+    "lesson": "l06",
+    "lesson_title": "Stories on walls and pages",
+    "slug": "greek-vase-painting",
+    "label": "Greek black-figure and red-figure vase painting",
+    "family": "Stories on walls and pages",
+    "mode": "pose",
+    "medium_prompt": "Greek vase painting: black-figure silhouette with incised detail on one side of the design and red-figure reserve line on the other, meander border, added white and purple accents, the image wrapped across the curve of a ceramic body."
+  },
+  {
+    "lesson": "l06",
+    "lesson_title": "Stories on walls and pages",
+    "slug": "maya-painted-ceramics",
+    "label": "Classic Maya painted ceramics",
+    "family": "Stories on walls and pages",
+    "mode": "pose",
+    "medium_prompt": "Classic Maya painted ceramic: slip-painted calligraphic line in red and black on a cream ground, the image wound around a cylindrical vessel, a band of glyph-like blocks at the rim, warm terracotta and iron-oxide palette, slight erosion."
+  },
+  {
+    "lesson": "l06",
+    "lesson_title": "Stories on walls and pages",
+    "slug": "medieval-manuscript-illumination",
+    "label": "Medieval European manuscript illumination",
+    "family": "Stories on walls and pages",
+    "mode": "pose",
+    "medium_prompt": "Medieval illumination: egg-tempera and gold leaf on vellum, a framed miniature with a burnished gold ground, diaper pattern in the border, Gothic script-like rubric marks left decorative, flat bright colour, punched gold tooling."
+  },
+  {
+    "lesson": "l06",
+    "lesson_title": "Stories on walls and pages",
+    "slug": "persian-manuscript-painting",
+    "label": "Persian manuscript painting",
+    "family": "Stories on walls and pages",
+    "mode": "pose",
+    "medium_prompt": "Persian manuscript painting: flattened tilted ground, mineral pigments — lapis, vermilion, gold — fine brush outlines, stylised cloud bands and blossoming trees, a carpet-like field of pattern, gold-flecked margin, no cast shadow."
+  },
+  {
+    "lesson": "l06",
+    "lesson_title": "Stories on walls and pages",
+    "slug": "mughal-album-painting",
+    "label": "Mughal album painting",
+    "family": "Stories on walls and pages",
+    "mode": "pose",
+    "medium_prompt": "Mughal album painting: fine opaque watercolour and gold on paper, delicate single-hair brushwork, a jewel-like border of gold rules and floral margins, softly modelled but flattened space, a flowering terrace and a marble balustrade."
+  },
+  {
+    "lesson": "l06",
+    "lesson_title": "Stories on walls and pages",
+    "slug": "byzantine-mosaic",
+    "label": "Byzantine-inspired mosaic",
+    "family": "Stories on walls and pages",
+    "mode": "pose",
+    "medium_prompt": "Byzantine mosaic: tesserae of glass and stone set in mortar, gold-ground field, frontal hieratic placement, dark contour lines around forms, grout lines visible between every tile, slight irregular setting, a shallow banded border."
+  },
+  {
+    "lesson": "l06",
+    "lesson_title": "Stories on walls and pages",
+    "slug": "stained-glass",
+    "label": "Stained glass",
+    "family": "Stories on walls and pages",
+    "mode": "pose",
+    "medium_prompt": "Stained glass window: thick lead cames dividing the image into jewel-coloured panes, cathedral reds, cobalt and amber, painted grisaille detail fired onto the glass, bubbles and streaks in the glass, backlit with light pouring through."
+  },
+  {
+    "lesson": "l06",
+    "lesson_title": "Stories on walls and pages",
+    "slug": "kalighat-painting",
+    "label": "Kalighat painting",
+    "family": "Work and public life",
+    "mode": "pose",
+    "medium_prompt": "Kalighat pat painting: sweeping bold brush outline, flat colour washes, large almond eyes, abbreviated features, a plain ground with a single prop, cheap watercolour on mill paper, confident and quick."
+  },
+  {
+    "lesson": "l06",
+    "lesson_title": "Stories on walls and pages",
+    "slug": "mithila-painting",
+    "label": "Mithila painting",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Mithila (Madhubani) painting: fine double-line outlines, dense filling of every shape with hatching, dots and comb patterns, natural pigments — lampblack, turmeric yellow, indigo, vermilion — on handmade paper, no empty space."
+  },
+  {
+    "lesson": "l07",
+    "lesson_title": "Pattern, craft, and the decorated object",
+    "slug": "art-nouveau",
+    "label": "Art Nouveau",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Art Nouveau poster and panel: whiplash sinuous contour, a heavy decorative outline, muted sage-olive and dusty violet with gold accents, hair and drapery resolved into ornamental tendrils, stylised foliage framing the figure, flat colour inside the line, lithographic texture."
+  },
+  {
+    "lesson": "l07",
+    "lesson_title": "Pattern, craft, and the decorated object",
+    "slug": "arts-and-crafts",
+    "label": "Arts and Crafts",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Arts and Crafts movement design: hand-printed flat pattern, muted vegetable-dye palette, a strong repeating motif of leaves and grain, honest visible craft, hand-set lettering-like ornament, slight ink irregularity from hand printing."
+  },
+  {
+    "lesson": "l07",
+    "lesson_title": "Pattern, craft, and the decorated object",
+    "slug": "rinpa",
+    "label": "Rinpa",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Rinpa school painting: tarashikomi pooled-ink bloom, gold-leaf cloud fields, bold simplified natural forms, a few confident strokes, generous empty space, decorative seasonal motifs, quiet luxury."
+  },
+  {
+    "lesson": "l07",
+    "lesson_title": "Pattern, craft, and the decorated object",
+    "slug": "korean-chaekgeori",
+    "label": "Korean chaekgeori",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Korean chaekgeori still-life: trompe-l'oeil bookshelf arrangement seen from a high frontal viewpoint, screen-painting flatness, mineral pigments on paper, objects of scholarship stacked and overlapping, decorative patterned covers, no cast shadow."
+  },
+  {
+    "lesson": "l07",
+    "lesson_title": "Pattern, craft, and the decorated object",
+    "slug": "batik",
+    "label": "Batik",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Batik: wax-resist dye on cotton, characteristic crackle veining where the wax cracked, layered waxing and dyeing, indigo and soga-brown palette, a canting-drawn fine line, soft bleeding at the colour boundaries."
+  },
+  {
+    "lesson": "l07",
+    "lesson_title": "Pattern, craft, and the decorated object",
+    "slug": "narrative-story-quilts",
+    "label": "Narrative story quilts",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Narrative story quilt: appliqued and pieced cotton, visible running-stitch quilting in fan and grid patterns, bold printed fabrics for the sky and foliage, figure built from sewn shapes, slightly irregular seam lines, a bound edge."
+  },
+  {
+    "lesson": "l07",
+    "lesson_title": "Pattern, craft, and the decorated object",
+    "slug": "ayacucho-retablo",
+    "label": "Ayacucho retablo",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Ayacucho retablo: a small wooden portable altar box with painted plaster figures in shallow niches, bright Andean pigments, gold-painted arches and a gabled roof, hand-carved and slightly crude, warm candlelight, cast shadow inside the box."
+  },
+  {
+    "lesson": "l07",
+    "lesson_title": "Pattern, craft, and the decorated object",
+    "slug": "ceramic-vessel-glazing",
+    "label": "Ceramic vessel and glazing",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Ceramic vessel: the image painted in glaze on a thrown porcelain or stoneware body, celadon and iron-slip palette, crazing and kiln variation, glossy highlights following the curve of the pot, a foot ring and throwing rings visible."
+  },
+  {
+    "lesson": "l07",
+    "lesson_title": "Pattern, craft, and the decorated object",
+    "slug": "carved-relief",
+    "label": "Carved relief",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Bas-relief carving: the figure and street cut in shallow relief from a single stone or plaster block, undercut edges, chisel marks, raking light from one side so the forms read only through shadow, a flat uncarved ground."
+  },
+  {
+    "lesson": "l07",
+    "lesson_title": "Pattern, craft, and the decorated object",
+    "slug": "rococo",
+    "label": "Rococo",
+    "family": "Pattern, craft, and objects",
+    "mode": "pose",
+    "medium_prompt": "Rococo painting: pastel rose, celadon and pearl palette, feathery loaded brushwork, gilded C-scroll and shellwork ornament, an airy park or salon setting, flirtatious light, everything weightless and in motion."
+  },
+  {
+    "lesson": "l08",
+    "lesson_title": "Staging a figure in space",
+    "slug": "renaissance-perspective",
+    "label": "Renaissance perspective",
+    "family": "Stage a figure or a room",
+    "mode": "pose",
+    "medium_prompt": "Italian Renaissance: one-point linear perspective with a measurable vanishing point, architectural stage set, balanced pyramidal grouping, sfumato modelling, earth pigments with azurite sky, tempera-and-oil smoothness, a calm rational light."
+  },
+  {
+    "lesson": "l08",
+    "lesson_title": "Staging a figure in space",
+    "slug": "baroque",
+    "label": "Baroque",
+    "family": "Stage a figure or a room",
+    "mode": "pose",
+    "medium_prompt": "Baroque painting: a single raking light source, deep tenebrous shadow swallowing half the picture, diagonal composition and twisting movement, warm ochre flesh against cold dark, loose loaded brushwork, theatrical drama."
+  },
+  {
+    "lesson": "l08",
+    "lesson_title": "Staging a figure in space",
+    "slug": "neoclassicism",
+    "label": "Neoclassicism",
+    "family": "Stage a figure or a room",
+    "mode": "pose",
+    "medium_prompt": "Neoclassical painting: severely clear contour, restrained cool palette, archaeological Roman detail, shallow frieze-like staging, even sculptural light, smooth invisible brushwork, moral gravity."
+  },
+  {
+    "lesson": "l08",
+    "lesson_title": "Staging a figure in space",
+    "slug": "trompe-loeil",
+    "label": "Trompe-l'oeil",
+    "family": "Stage a figure or a room",
+    "mode": "pose",
+    "medium_prompt": "Trompe-l'oeil: the scene painted to fool the eye as a physical object — a torn poster or a print pinned to a board, painted nails and their cast shadows, a painted curling corner and a painted fold, hyper-precise detail, the wall's own surface continuing around the illusion."
+  },
+  {
+    "lesson": "l08",
+    "lesson_title": "Staging a figure in space",
+    "slug": "stylized-3d-rendering",
+    "label": "Stylised 3D rendering",
+    "family": "Stage a figure or a room",
+    "mode": "pose",
+    "medium_prompt": "Stylised 3D render: toon-shaded or hand-painted-texture game character shading, clean normal-mapped surfaces, soft ambient occlusion, a rim light, subtle subsurface warmth in the skin, physically plausible but non-photoreal materials."
+  },
+  {
+    "lesson": "l09",
+    "lesson_title": "Work and public life",
+    "slug": "mexican-muralism",
+    "label": "Mexican muralism",
+    "family": "Work and public life",
+    "mode": "pose",
+    "medium_prompt": "Mexican muralism: monumental public fresco, strong dark contour, earthy reds and ochres with turquoise accents, compressed crowded space, workers' hands and tools enlarged, a shallow architectural frame, matte lime-plaster surface."
+  },
+  {
+    "lesson": "l09",
+    "lesson_title": "Work and public life",
+    "slug": "french-realism",
+    "label": "French Realism",
+    "family": "Work and public life",
+    "mode": "pose",
+    "medium_prompt": "French Realism: sober earth palette, honest unidealised observation, visible but restrained brushwork, ordinary daylight, a contemporary street or workplace, no theatrical lighting, deep quiet greys."
+  },
+  {
+    "lesson": "l09",
+    "lesson_title": "Work and public life",
+    "slug": "harlem-renaissance-mural",
+    "label": "Harlem Renaissance mural and illustration",
+    "family": "Work and public life",
+    "mode": "pose",
+    "medium_prompt": "Harlem Renaissance illustration: graphic flat shapes with rhythmic repetition, warm brown, gold and deep blue palette, stylised profiles and hands, jazz-like syncopated pattern, linocut and gouache hybrid, dignified and modern."
+  },
+  {
+    "lesson": "l09",
+    "lesson_title": "Work and public life",
+    "slug": "new-objectivity",
+    "label": "New Objectivity",
+    "family": "Work and public life",
+    "mode": "pose",
+    "medium_prompt": "New Objectivity (Neue Sachlichkeit): hard precise draughtsmanship, acid cool palette, unsentimental sharp focus on every surface, still, eerie clarity, a faintly menacing evenness of light."
+  },
+  {
+    "lesson": "l09",
+    "lesson_title": "Work and public life",
+    "slug": "american-regionalism",
+    "label": "American Regionalism",
+    "family": "Work and public life",
+    "mode": "pose",
+    "medium_prompt": "American Regionalism: rounded sturdy forms, warm local colour, rolling rural or small-town setting, clear narrative legibility, tempera smoothness with a handmade warmth, optimistic plain-spoken light."
+  },
+  {
+    "lesson": "l09",
+    "lesson_title": "Work and public life",
+    "slug": "soviet-socialist-realism",
+    "label": "Soviet Socialist Realism",
+    "family": "Work and public life",
+    "mode": "pose",
+    "medium_prompt": "Socialist Realism: heroic low viewpoint, sunlit optimism, polished academic finish, industrious props and banners, a bright confident palette, monumental scale implied, unambiguous narrative."
+  },
+  {
+    "lesson": "l10",
+    "lesson_title": "Light, weather, landscape",
+    "slug": "chinese-ink-landscape",
+    "label": "Chinese ink landscape",
+    "family": "Light, weather, and landscape",
+    "mode": "pose",
+    "medium_prompt": "Chinese ink landscape (shan shui) on paper or silk: monochrome ink with a few mineral accents, angular axe-cut texture strokes, wet ink bleeding into dry, misty void between near and far, a vertical hanging-scroll format, sealed and inscribed in an empty corner."
+  },
+  {
+    "lesson": "l10",
+    "lesson_title": "Light, weather, landscape",
+    "slug": "impressionism",
+    "label": "Impressionism",
+    "family": "Light, weather, and landscape",
+    "mode": "pose",
+    "medium_prompt": "Impressionist painting: broken flickering strokes of pure colour laid side by side, violet-blue shadows instead of black, light as the real subject, edges dissolved, a wet street reflecting a high-key sky, plein-air immediacy."
+  },
+  {
+    "lesson": "l10",
+    "lesson_title": "Light, weather, landscape",
+    "slug": "romanticism",
+    "label": "Romanticism",
+    "family": "Light, weather, and landscape",
+    "mode": "pose",
+    "medium_prompt": "Romantic painting: a small figure against an overwhelming sky, storm light breaking through cloud, sublime scale, deep glazed darks, warm sunlit accent against cold blue-grey, emotional weather."
+  },
+  {
+    "lesson": "l10",
+    "lesson_title": "Light, weather, landscape",
+    "slug": "pointillism",
+    "label": "Pointillism",
+    "family": "Light, weather, and landscape",
+    "mode": "pose",
+    "medium_prompt": "Pointillism: the whole image built from small separate dots of pure colour, optical mixture at a distance, a luminous vibrating surface, complementary dots in the shadows, a pointillist dotted border."
+  },
+  {
+    "lesson": "l10",
+    "lesson_title": "Light, weather, landscape",
+    "slug": "tonalism",
+    "label": "Tonalism",
+    "family": "Light, weather, and landscape",
+    "mode": "pose",
+    "medium_prompt": "Tonalism: a narrow range of muted greys, browns and slates, soft atmospheric veil, mist swallowing the middle distance, low tonal contrast, quiet twilight, almost monochrome."
+  },
+  {
+    "lesson": "l11",
+    "lesson_title": "Emotion, dream, metaphor",
+    "slug": "symbolism",
+    "label": "Symbolism",
+    "family": "Emotion, dreams, and metaphor",
+    "mode": "language",
+    "medium_prompt": "Symbolist painting: dreamlike stillness, ambiguous allegorical props, muted mystic palette of violet, verdigris and gold, flattened decorative space, figures suspended between waking and sleep, an unreadable symbolic object replacing a literal one."
+  },
+  {
+    "lesson": "l11",
+    "lesson_title": "Emotion, dream, metaphor",
+    "slug": "expressionism",
+    "label": "Expressionism",
+    "family": "Emotion, dreams, and metaphor",
+    "mode": "language",
+    "medium_prompt": "Expressionist painting: violent distorted contour, raw unmixed colour, slashed and scraped brushwork, warped perspective, the city leaning in, emotional distortion of anatomy rather than description."
+  },
+  {
+    "lesson": "l11",
+    "lesson_title": "Emotion, dream, metaphor",
+    "slug": "surrealism",
+    "label": "Surrealism",
+    "family": "Emotion, dreams, and metaphor",
+    "mode": "language",
+    "medium_prompt": "Surrealist painting: hyper-clear dream logic, impossible juxtapositions, objects rendered with photographic exactness in an illogical arrangement, long impossible shadows, a still unnerving emptiness."
+  },
+  {
+    "lesson": "l11",
+    "lesson_title": "Emotion, dream, metaphor",
+    "slug": "fauvism",
+    "label": "Fauvism",
+    "family": "Emotion, dreams, and metaphor",
+    "mode": "language",
+    "medium_prompt": "Fauvism: arbitrary non-naturalistic colour at full saturation, raw brushstrakes straight from the tube, colour doing the work of light and shadow, a flattened vibrating surface, complementary clashes left unresolved."
+  },
+  {
+    "lesson": "l11",
+    "lesson_title": "Emotion, dream, metaphor",
+    "slug": "dada-photomontage",
+    "label": "Dada photomontage",
+    "family": "Emotion, dreams, and metaphor",
+    "mode": "language",
+    "medium_prompt": "Dada photomontage: cut newspaper and photographic fragments pasted at absurd angles, hard scissor edges, mismatched print halftones and paper tones, typographic scraps torn mid-word, deliberate bad registration, black-and-white with one or two flat colour accents."
+  },
+  {
+    "lesson": "l11",
+    "lesson_title": "Emotion, dream, metaphor",
+    "slug": "pre-raphaelite",
+    "label": "Pre-Raphaelite painting",
+    "family": "Emotion, dreams, and metaphor",
+    "mode": "language",
+    "medium_prompt": "Pre-Raphaelite painting: hard even detail across the whole canvas, jewel-bright colour over white ground, literary medievalising props, a dense tapestry of leaf and flower, melancholy stillness."
+  },
+  {
+    "lesson": "l11",
+    "lesson_title": "Emotion, dream, metaphor",
+    "slug": "dutch-vanitas",
+    "label": "Dutch vanitas still life",
+    "family": "Emotion, dreams, and metaphor",
+    "mode": "language",
+    "medium_prompt": "Dutch vanitas still life: a table-top arrangement lit from the left, a skull, an hourglass, an overturned glass, a snuffed candle, a book and a peeled lemon, velvet darkness behind, microscopic realism, one moralising glint."
+  },
+  {
+    "lesson": "l12",
+    "lesson_title": "Abstraction, geometry, optical motion",
+    "slug": "cubism",
+    "label": "Cubism",
+    "family": "Abstraction, geometry, and optical motion",
+    "mode": "language",
+    "medium_prompt": "Analytic and synthetic Cubism: the subject broken into faceted planes shown from several viewpoints at once, monochrome ochre-and-grey palette, stencilled letterforms, a collage element of newsprint or woodgrain, shallow tipped-up space."
+  },
+  {
+    "lesson": "l12",
+    "lesson_title": "Abstraction, geometry, optical motion",
+    "slug": "futurism",
+    "label": "Futurism",
+    "family": "Abstraction, geometry, and optical motion",
+    "mode": "language",
+    "medium_prompt": "Futurist painting: everything in simultaneous motion, multiplied overlapping phases of the figure, force lines and velocity vectors, fractured luminous planes, a machine-age palette of steel grey, orange and electric blue."
+  },
+  {
+    "lesson": "l12",
+    "lesson_title": "Abstraction, geometry, optical motion",
+    "slug": "orphism",
+    "label": "Orphism",
+    "family": "Abstraction, geometry, and optical motion",
+    "mode": "language",
+    "medium_prompt": "Orphism: overlapping translucent discs and prismatic colour planes, pure colour as structure, simultaneous contrast, a light-filled rhythmic composition, form dissolved into colour chords."
+  },
+  {
+    "lesson": "l12",
+    "lesson_title": "Abstraction, geometry, optical motion",
+    "slug": "de-stijl",
+    "label": "De Stijl",
+    "family": "Abstraction, geometry, and optical motion",
+    "mode": "language",
+    "medium_prompt": "De Stijl: a strict grid of black lines of even weight, rectangles of primary red, yellow and blue plus white and grey, asymmetrical balance, no diagonals, no texture, the subject reduced to its rhythmic structure."
+  },
+  {
+    "lesson": "l12",
+    "lesson_title": "Abstraction, geometry, optical motion",
+    "slug": "minimalism",
+    "label": "Minimalism",
+    "family": "Abstraction, geometry, and optical motion",
+    "mode": "language",
+    "medium_prompt": "Minimalist art: the subject reduced to a few industrial, identical forms in a neutral space, matte uniform surface, no gesture, no detail, meaning carried by placement and interval alone."
+  },
+  {
+    "lesson": "l12",
+    "lesson_title": "Abstraction, geometry, optical motion",
+    "slug": "abstract-expressionism",
+    "label": "Abstract Expressionism",
+    "family": "Abstraction, geometry, and optical motion",
+    "mode": "language",
+    "medium_prompt": "Abstract Expressionism: a large all-over field of poured, dripped and slashed paint, the figure only a ghost inside the gesture, unstretched-canvas rawness, layered skeins of colour, the whole surface equally important."
+  },
+  {
+    "lesson": "l12",
+    "lesson_title": "Abstraction, geometry, optical motion",
+    "slug": "op-art",
+    "label": "Op Art",
+    "family": "Abstraction, geometry, and optical motion",
+    "mode": "language",
+    "medium_prompt": "Op Art: black-and-white geometric pattern engineered to vibrate, concentric lines warping across a bulging form, high-contrast moire, no shading except what the pattern does to the eye, perfectly hard edges."
+  },
+  {
+    "lesson": "l12",
+    "lesson_title": "Abstraction, geometry, optical motion",
+    "slug": "generative-plotter-art",
+    "label": "Generative and plotter art",
+    "family": "Abstraction, geometry, and optical motion",
+    "mode": "language",
+    "medium_prompt": "Generative plotter drawing: thousands of uniform pen lines on paper, moire and interference patterns from algorithmic hatching, a single ink colour on white, the ghost of the algorithm visible, plotter pen texture at line ends."
+  },
+  {
+    "lesson": "l13",
+    "lesson_title": "Design that persuades",
+    "slug": "constructivism",
+    "label": "Constructivism",
+    "family": "Graphic design and public messages",
+    "mode": "language",
+    "medium_prompt": "Constructivist design: red, black and off-white only, diagonal dynamic axis, photographic fragment cut against flat geometric form, heavy sans-serif blocks set on the diagonal, industrial facture, the whole poster built like a machine part."
+  },
+  {
+    "lesson": "l13",
+    "lesson_title": "Design that persuades",
+    "slug": "bauhaus-graphic-design",
+    "label": "Bauhaus graphic design",
+    "family": "Graphic design and public messages",
+    "mode": "language",
+    "medium_prompt": "Bauhaus graphic design: elementary geometric forms, a strict asymmetric grid, primary palette plus black, lowercase sans-serif type set flush and rotated, photographic element reduced to a circle or rectangle, generous white field."
+  },
+  {
+    "lesson": "l13",
+    "lesson_title": "Design that persuades",
+    "slug": "art-deco",
+    "label": "Art Deco",
+    "family": "Graphic design and public messages",
+    "mode": "language",
+    "medium_prompt": "Art Deco: stepped geometric silhouette, symmetrical fan and chevron ornament, lacquered black and gold with jade and cream, sleek elongated streamlining, metallic sheen, a sunburst halo behind the figure."
+  },
+  {
+    "lesson": "l13",
+    "lesson_title": "Design that persuades",
+    "slug": "swiss-style",
+    "label": "Swiss Style",
+    "family": "Graphic design and public messages",
+    "mode": "language",
+    "medium_prompt": "Swiss Style (International Typographic Style): an objective photographic image cropped on a strict grid, Helvetica-like lowercase type flush left, massive negative space, two colours plus black, no ornament, rational hierarchy."
+  },
+  {
+    "lesson": "l13",
+    "lesson_title": "Design that persuades",
+    "slug": "pop-art",
+    "label": "Pop Art",
+    "family": "Graphic design and public messages",
+    "mode": "language",
+    "medium_prompt": "Pop Art: commercial screenprint look, flat saturated primaries, thick black contour, Ben-Day dot shading, deliberate misregistration, repetition of the image in a grid, mass-produced sheen."
+  },
+  {
+    "lesson": "l13",
+    "lesson_title": "Design that persuades",
+    "slug": "psychedelic-poster-art",
+    "label": "Psychedelic poster art",
+    "family": "Graphic design and public messages",
+    "mode": "language",
+    "medium_prompt": "Psychedelic concert-poster art: melting warped letterforms, acid complementary colour on dark ground, organic liquid line that swells and thins, symmetry radiating from a centre, offset ink layers, a vibrating optical buzz."
+  },
+  {
+    "lesson": "l13",
+    "lesson_title": "Design that persuades",
+    "slug": "vector-illustration",
+    "label": "Vector illustration",
+    "family": "Graphic design and public messages",
+    "mode": "language",
+    "medium_prompt": "Vector illustration: perfectly smooth Bezier curves, flat fills with hard-edged shadow shapes, uniform stroke weights, geometric simplification, a limited brand palette, no texture at all."
+  },
+  {
+    "lesson": "l13",
+    "lesson_title": "Design that persuades",
+    "slug": "memphis-design",
+    "label": "Memphis design",
+    "family": "Objects and imagined futures",
+    "mode": "language",
+    "medium_prompt": "Memphis design: clashing brights, black squiggles and grids over pastel grounds, asymmetric pattern fields, laminate and terrazzo, deliberately 'bad' taste, 1950s-kitsch motifs blown up."
+  },
+  {
+    "lesson": "l13",
+    "lesson_title": "Design that persuades",
+    "slug": "space-age-design",
+    "label": "Space Age design",
+    "family": "Objects and imagined futures",
+    "mode": "language",
+    "medium_prompt": "Space Age design: white and silver with orange and clear acrylic, molded capsule and dome shapes, seamless plastic, orbiting-ring motifs, optimistic futurism of the 1960s, glossy vacuum-formed surfaces."
+  },
+  {
+    "lesson": "l13",
+    "lesson_title": "Design that persuades",
+    "slug": "afrofuturism",
+    "label": "Afrofuturism",
+    "family": "Objects and imagined futures",
+    "mode": "language",
+    "medium_prompt": "Afrofuturist image: ornate futuristic regalia fusing West African textile pattern with tech, deep indigo and gold, glowing circuitry woven into cloth, a cosmic sky over an imagined city, proud frontal presence."
+  },
+  {
+    "lesson": "l14",
+    "lesson_title": "Buildings, land, light",
+    "slug": "precisionism",
+    "label": "Precisionism",
+    "family": "Buildings, sites, and installations",
+    "mode": "language",
+    "medium_prompt": "Precisionism: crisp hard-edged industrial forms, smooth impersonal surfaces, raking geometric light and long clean shadow, cool grey-blue palette, no people in the way, a factory or grain elevator as cathedral."
+  },
+  {
+    "lesson": "l14",
+    "lesson_title": "Buildings, land, light",
+    "slug": "brutalist-architecture",
+    "label": "Brutalist architecture",
+    "family": "Buildings, sites, and installations",
+    "mode": "language",
+    "medium_prompt": "Brutalist architecture: board-marked raw concrete masses, deep shadow under cantilevers, repetitive window cells, monolithic scale dwarfing the figure, monochrome grey with one warm accent, overcast light."
+  },
+  {
+    "lesson": "l14",
+    "lesson_title": "Buildings, land, light",
+    "slug": "deconstructivist-architecture",
+    "label": "Deconstructivist architecture",
+    "family": "Buildings, sites, and installations",
+    "mode": "language",
+    "medium_prompt": "Deconstructivist architecture: shards and skewed planes colliding, non-Euclidean folding surfaces, titanium and glass, gravity apparently violated, fractured reflections, a controlled chaos of competing axes."
+  },
+  {
+    "lesson": "l14",
+    "lesson_title": "Buildings, land, light",
+    "slug": "land-art",
+    "label": "Land Art",
+    "family": "Buildings, sites, and installations",
+    "mode": "language",
+    "medium_prompt": "Land Art: a vast earthwork cut into a desert or salt flat, aerial or distant viewpoint, the figure a tiny measure of scale, raw excavated earth, documentary photograph of the site, huge sky."
+  },
+  {
+    "lesson": "l14",
+    "lesson_title": "Buildings, land, light",
+    "slug": "light-and-space",
+    "label": "Light and Space",
+    "family": "Buildings, sites, and installations",
+    "mode": "language",
+    "medium_prompt": "Light and Space art: a minimal translucent installation, resin and frosted glass, colour existing only as glow, soft gradient of ambient light, no hard edges, the figure dissolving at the boundary, immersive haze."
+  },
+  {
+    "lesson": "l15",
+    "lesson_title": "Performance, puppet, and machine",
+    "slug": "wayang-kulit",
+    "label": "Wayang kulit",
+    "family": "Performance, puppetry, and kinetic art",
+    "mode": "language",
+    "medium_prompt": "Wayang kulit shadow puppet: flat articulated leather figure with elaborately pierced filigree, painted gold and red on the puppet side, its black silhouette cast on a backlit cotton screen, the puppet rod visible, warm lamp glow."
+  },
+  {
+    "lesson": "l15",
+    "lesson_title": "Performance, puppet, and machine",
+    "slug": "stop-motion",
+    "label": "Stop-motion",
+    "family": "Performance, puppetry, and kinetic art",
+    "mode": "language",
+    "medium_prompt": "Stop-motion puppet still: a physical armature puppet of cloth, silicone and resin on a built miniature set, visible seam lines and fabric weave, practical lighting, shallow depth of field, slight frame-to-frame imperfection in the pose."
+  },
+  {
+    "lesson": "l15",
+    "lesson_title": "Performance, puppet, and machine",
+    "slug": "ballets-russes-stage-design",
+    "label": "Ballets Russes stage design",
+    "family": "Performance, puppetry, and kinetic art",
+    "mode": "language",
+    "medium_prompt": "Ballets Russes stage design: a painted backcloth in vivid Orientalist colour, steep raked stage, figured costume in bold flat pattern, dramatic coloured footlights, decorative border masking the wings, the whole image a theatrical flat."
+  },
+  {
+    "lesson": "l15",
+    "lesson_title": "Performance, puppet, and machine",
+    "slug": "gutai",
+    "label": "Gutai",
+    "family": "Performance, puppetry, and kinetic art",
+    "mode": "language",
+    "medium_prompt": "Gutai performance painting: paint hurled, poured and dragged across the surface by the body in motion, footprints and handprints, torn paper, raw violent colour against bare ground, the record of an action rather than a picture."
+  },
+  {
+    "lesson": "l15",
+    "lesson_title": "Performance, puppet, and machine",
+    "slug": "kinetic-sculpture",
+    "label": "Kinetic sculpture",
+    "family": "Performance, puppetry, and kinetic art",
+    "mode": "language",
+    "medium_prompt": "Kinetic sculpture: suspended polished metal elements turning in air, reflected light thrown across the room, motion blur on the moving parts, engineering hardware visible, cool industrial palette, the figure standing among them."
+  },
+  {
+    "lesson": "l16",
+    "lesson_title": "The machine image: seven eras",
+    "slug": "nes-era",
+    "label": "NES-era sprite",
+    "family": "Video game eras",
+    "mode": "pose",
+    "medium_prompt": "Authentic 8-bit NES game art: the whole picture drawn on a 256x240 logical grid and then enlarged with hard nearest-neighbour squares, so a single pixel is a big visible block; the fixed 54-colour NES palette, at most three colours plus black for the figure, no gradients anywhere, black used for outline and flat shadow, a repeating 16x16 tiled background and a flat sky band."
+  },
+  {
+    "lesson": "l16",
+    "lesson_title": "The machine image: seven eras",
+    "slug": "snes-era",
+    "label": "SNES-era sprite",
+    "family": "Video game eras",
+    "mode": "pose",
+    "medium_prompt": "Authentic 16-bit SNES game art: 256x224 logical resolution enlarged with hard nearest-neighbour blocks; 15 colours per palette row respected, three-to-four step shading ramps, dithering only where a gradient is unavoidable, two parallax background layers with paler distant rooftops, a Mode-7-style receding path, a crisp black sprite outline."
+  },
+  {
+    "lesson": "l16",
+    "lesson_title": "The machine image: seven eras",
+    "slug": "ps1-2d",
+    "label": "PlayStation 1 era 2D",
+    "family": "Video game eras",
+    "mode": "pose",
+    "medium_prompt": "Late-1990s PlayStation 2D game art: a 320x240 logical frame scaled up, a painted sprite standing on a pre-rendered 3D background plate, visible colour banding from 15-bit colour, ordered dithering in the sky gradient, soft compressed-video smear on the backdrop, hard sprite edges."
+  },
+  {
+    "lesson": "l16",
+    "lesson_title": "The machine image: seven eras",
+    "slug": "ps1-3d-lowpoly",
+    "label": "PlayStation 1 era 3D (low polygon)",
+    "family": "Video game eras",
+    "mode": "pose",
+    "medium_prompt": "1997 PlayStation low-polygon 3D: roughly 300-800 triangles for the figure, flat-shaded or affine-textured polygons with visible warping, 256x256 textures, no dynamic lighting, vertex snapping, a pre-rendered backdrop, FF7-era fidelity."
+  },
+  {
+    "lesson": "l16",
+    "lesson_title": "The machine image: seven eras",
+    "slug": "doa-era-3d",
+    "label": "Dreamcast / Dead or Alive era 3D",
+    "family": "Video game eras",
+    "mode": "pose",
+    "medium_prompt": "Late-1990s arcade 3D at Dead or Alive fidelity: around 10k polygons, smooth skinned character mesh, per-vertex lighting, 512px textures, hair as alpha-mapped cards, a glossy specular sheen, simple shadow blob on the floor."
+  },
+  {
+    "lesson": "l16",
+    "lesson_title": "The machine image: seven eras",
+    "slug": "ps3-ps4-era-3d",
+    "label": "PS3 / PS4 era 3D",
+    "family": "Video game eras",
+    "mode": "pose",
+    "medium_prompt": "2010s console real-time 3D: 50-100k polygon character, normal and specular maps, physically based-ish shading, baked ambient occlusion, cloth and hair simulation, bloom and depth of field, a fully modelled environment."
+  },
+  {
+    "lesson": "l16",
+    "lesson_title": "The machine image: seven eras",
+    "slug": "ps5-era-raytracing",
+    "label": "PS5 era 3D with ray tracing",
+    "family": "Video game eras",
+    "mode": "pose",
+    "medium_prompt": "Current-generation real-time 3D with ray tracing: path-traced reflections in wet stone and puddles, accurate global illumination bounce, subsurface skin scattering, strand-groom hair, volumetric light shafts, filmic tone mapping, photoreal materials at 4K detail."
+  }
+]

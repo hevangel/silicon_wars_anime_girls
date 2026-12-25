@@ -9,6 +9,11 @@ const cars = [
 ]
 const $ = selector => document.querySelector(selector)
 const stage = $('#stage'), status = $('[role=status]')
+const blueprint = $('#blueprint')
+$('#swap').onclick = () => {
+  const large = $('.viewer').classList.toggle('sheet-main')
+  $('#swap span').textContent = large ? 'View 3D model' : 'View blueprint'
+}
 const scene = new T.Scene()
 const camera = new T.PerspectiveCamera(30,1,.05,80)
 const loader = new T.GLTFLoader()
@@ -23,9 +28,8 @@ function setAero(enabled){
 aero.onclick=()=>setAero(aero.getAttribute('aria-pressed')!=='true')
 
 function reset(){
-  const distance = Math.max(7.95,11.9/camera.aspect)
-  camera.position.set(-.69,.36,.8).normalize().multiplyScalar(distance)
   controls.target.set(0,.45,0)
+  camera.position.set(-.79,.30,.86).normalize().multiplyScalar(7.95).add(controls.target)
   controls.update()
 }
 
@@ -59,11 +63,13 @@ function setup(){
   controls.addEventListener('change',render)
   new ResizeObserver(()=>{
     camera.aspect = stage.clientWidth/stage.clientHeight
+    // Fit the same view in the inset without resetting the user's orbit or zoom.
+    camera.zoom = Math.min(1.22,camera.aspect*.7)
     camera.updateProjectionMatrix()
     renderer.setSize(stage.clientWidth,stage.clientHeight,false)
-    reset()
     render()
   }).observe(stage)
+  reset()
   $("#reset").onclick = () => {
     if(controls.autoRotate) $("#rotate").click()
     reset()
@@ -85,6 +91,8 @@ async function show(car){
   $('h1').textContent = name
   $('#spec').textContent = power
   $('#sheet').href = '../../../artwork/key-art/cyber-circuit-'+team.toLowerCase()+'-'+id+'.webp'
+  blueprint.alt = team+' '+code+' '+name+' machine setting sheet'
+  blueprint.src = $('#sheet').href
   $('#file').href = id+'.glb'
   document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',cars[i]===car))
   if(!renderer) return

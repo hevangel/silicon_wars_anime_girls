@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Silicon Wars · Asset Library</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">SW</span>
+      <span class="brand-title">Asset Library</span>
+      <span id="total-badge" class="pill-count">0</span>
+    </div>
+
+    <div class="search-wrap">
+      <input id="search-input" type="search" placeholder="Search filename, character, prompt, LoRA, model…" autocomplete="off" />
+      <button id="gear-btn" class="icon-btn" title="Search options">⚙</button>
+      <div id="search-popover" class="popover hidden">
+        <label class="check-row">
+          <input id="partial-toggle" type="checkbox" checked />
+          <span>Partial prefix match</span>
+        </label>
+        <label class="select-row">
+          <span>Sort</span>
+          <select id="sort-select">
+            <option value="mtime_desc">Newest first</option>
+            <option value="mtime_asc">Oldest first</option>
+            <option value="name_asc">Name A→Z</option>
+            <option value="size_desc">Largest first</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button id="refresh-btn" class="btn" title="Check and rescan folders">
+        ↻ <span id="new-count-badge" class="badge hidden">0</span>
+      </button>
+      <select id="media-filter" title="Media type">
+        <option value="all">All Media</option>
+        <option value="image">Images</option>
+        <option value="video">Videos</option>
+      </select>
+    </div>
+  </header>
+
+  <nav id="source-bar" class="source-bar"></nav>
+
+  <main class="workspace">
+    <aside class="sidebar">
+      <div class="side-section">
+        <div class="side-heading">Views</div>
+        <button id="nav-all" class="side-item active" data-view="all">
+          <span>All Assets</span><span id="count-all" class="side-count">0</span>
+        </button>
+        <button id="nav-recent" class="side-item" data-view="recent">
+          <span>Recently Viewed</span><span id="count-recent" class="side-count">0</span>
+        </button>
+      </div>
+
+      <div class="side-section">
+        <div class="side-heading">Folders</div>
+        <div id="folder-list" class="side-list"></div>
+      </div>
+
+      <div class="side-section">
+        <div class="side-heading">Characters</div>
+        <div id="char-list" class="side-list chars"></div>
+      </div>
+    </aside>
+
+    <section class="grid-pane">
+      <div id="suggestions-bar" class="suggestions-bar hidden"></div>
+      <div id="grid-status" class="grid-status"></div>
+      <div id="asset-grid" class="asset-grid"></div>
+      <div class="pager">
+        <button id="load-more-btn" class="btn hidden">Load more</button>
+      </div>
+    </section>
+
+    <aside class="inspector">
+      <div id="inspector-empty" class="inspector-empty">
+        <p>Select an image or video to inspect metadata.</p>
+        <p class="hint">Hold <kbd>Ctrl</kbd> to multi-select for batch cutout or 3-image overlay compare.</p>
+      </div>
+
+      <div id="inspector-content" class="inspector-content hidden">
+        <div class="preview-controls">
+          <div class="backdrop-group" title="Transparency backdrop">
+            <button class="swatch checker active" data-bg="checker" title="Checkerboard"></button>
+            <button class="swatch white" data-bg="white" title="White"></button>
+            <button class="swatch black" data-bg="black" title="Black"></button>
+            <input id="custom-bg-color" type="color" value="#203040" title="Custom color" />
+          </div>
+          <div id="variant-tabs" class="variant-tabs hidden">
+            <button class="tab active" data-variant="original">Orig</button>
+            <button id="tab-cutout" class="tab hidden" data-variant="cutout">Cutout</button>
+            <button id="tab-bw" class="tab hidden" data-variant="bw_clean">B&amp;W Clean</button>
+          </div>
+        </div>
+
+        <div id="preview-stage" class="preview-stage bg-checker"></div>
+
+        <div id="overlay-controls" class="overlay-controls hidden">
+          <span id="overlay-label">Overlay (2 images)</span>
+          <input id="overlay-opacity" type="range" min="0" max="100" value="50" />
+        </div>
+
+        <div class="action-bar">
+          <button id="cutout-btn" class="btn primary">Cutout</button>
+          <button id="bw-clean-btn" class="btn hidden">B&amp;W Clean</button>
+          <button id="copy-prompt-btn" class="btn hidden">Copy Prompt</button>
+          <button id="clear-sel-btn" class="btn ghost hidden">Clear Sel</button>
+        </div>
+
+        <div id="cutout-progress" class="job-box hidden">
+          <div class="job-head">
+            <span id="job-title">Batch Cutout</span>
+            <span id="job-eta"></span>
+          </div>
+          <div class="progress-track"><div id="job-bar" class="progress-fill"></div></div>
+          <div class="job-meta">
+            <span id="job-stats"></span>
+            <div class="job-btns">
+              <button id="job-pause-btn" class="btn tiny">Pause</button>
+              <button id="job-resume-btn" class="btn tiny hidden">Resume</button>
+              <button id="job-export-btn" class="btn tiny primary">Export to folder…</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="meta-panel" class="meta-panel"></div>
+      </div>
+    </aside>
+  </main>
+
+  <div id="lightbox" class="lightbox hidden">
+    <button id="lb-close" class="lb-close" title="Close (Esc)">✕</button>
+    <div id="lb-stage" class="lb-stage bg-checker"></div>
+    <div id="lb-caption" class="lb-caption"></div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

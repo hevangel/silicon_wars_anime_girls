@@ -23,13 +23,13 @@ Daily posting schedule featuring **4 images per day** from [Apple: 108 Camera An
   #what_if_ai_companies_are_anime_girls
   ```
 - **Coverage:** 108 images (27 daily 4-image posts).
-- **Progress:** 0 / 27 posted (0 / 108 images).
+- **Progress:** 1 / 27 posted (4 / 108 images).
 
 ### Apple 108 Angles & Poses Tracker
 
 | Day | Status | Poses | Prompts (tags) | Image 1 | Image 2 | Image 3 | Image 4 | Posted Date | X Post URL |
 |---:|:---:|:---:|---|---|---|---|---|---|---|
-| 1 | [ ] Pending | 001–004 | 1) from below, looking back; 2) from above, looking up; 3) from behind, looking back; 4) dutch angle, full body | website/artwork/apple-poses/images/pose-001.webp | website/artwork/apple-poses/images/pose-002.webp | website/artwork/apple-poses/images/pose-003.webp | website/artwork/apple-poses/images/pose-004.webp | — | — |
+| 1 | [x] Posted | 001–004 | 1) from below, looking back; 2) from above, looking up; 3) from behind, looking back; 4) dutch angle, full body | website/artwork/apple-poses/images/pose-001.webp | website/artwork/apple-poses/images/pose-002.webp | website/artwork/apple-poses/images/pose-003.webp | website/artwork/apple-poses/images/pose-004.webp | 2026-12-24 | https://x.com/horaceorg/status/2136190836610314672 |
 | 2 | [ ] Pending | 005–008 | 1) pov, close-up; 2) from side, cowboy shot; 3) fisheye, from above; 4) foreshortening, from below | website/artwork/apple-poses/images/pose-005.webp | website/artwork/apple-poses/images/pose-006.webp | website/artwork/apple-poses/images/pose-007.webp | website/artwork/apple-poses/images/pose-008.webp | — | — |
 | 3 | [ ] Pending | 009–012 | 1) wide shot, from behind; 2) dutch angle, upper body; 3) close-up, from below; 4) full body, from above | website/artwork/apple-poses/images/pose-009.webp | website/artwork/apple-poses/images/pose-010.webp | website/artwork/apple-poses/images/pose-011.webp | website/artwork/apple-poses/images/pose-012.webp | — | — |
 | 4 | [ ] Pending | 013–016 | 1) front view, full body; 2) worm's eye view, looking at viewer; 3) bokeh, upper body; 4) over the shoulder, looking back | website/artwork/apple-poses/images/pose-013.webp | website/artwork/apple-poses/images/pose-014.webp | website/artwork/apple-poses/images/pose-015.webp | website/artwork/apple-poses/images/pose-016.webp | — | — |

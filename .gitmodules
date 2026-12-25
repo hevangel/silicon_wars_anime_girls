@@ -19,3 +19,6 @@
 [submodule "external/Spine-AI-Generator"]
 	path = external/Spine-AI-Generator
 	url = https://github.com/funsanity/Spine-AI-Generator
+[submodule "external/ai-pose-gallery-zh"]
+	path = external/ai-pose-gallery-zh
+	url = https://github.com/anhao/ai-pose-gallery-zh

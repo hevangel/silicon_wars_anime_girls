@@ -59,4 +59,8 @@ video-game eras from NES to PS5 ray tracing.
 
 `amd-body-focus/` is a 24-plate framing and anatomy study across six focus themes (Foot, Leg, Arm & Shoulder, Nape, Collarbone, and Hand), adapted from [@icemilk007](https://x.com/icemilk007/status/2135533636330152095) (`library/icemilk007-body-focus-angles/`). Before generating the 24 plates, an off-duty crimson-and-black lounge wardrobe reference (`images/ref-amd-casual.webp`) was pre-generated from a logo-free crop of [`characters/amd/expressions.png`](../../characters/amd/expressions.png) in the soft sunlit Japanese slice-of-life drawing style of the references and attached on every turn across 4-image Gemini Web chats.
 
+## Intel 24 sitting poses lookbook
+
+`intel-sitting-poses/` is a 24-pose sitting lookbook across Cute Sitting, Refined & Mature, and Leg-Lengthening themes, adapted from [@japako_jp](https://x.com/japako_jp/status/2135338359459582295) (`library/japako-sitting-poses/`). Before generating the 24 plates, an off-duty royal-blue and cream café lookbook reference (`images/ref-intel-offduty.webp`) was pre-generated from a logo-free crop of [`characters/intel/expressions.png`](../../characters/intel/expressions.png) and attached on every turn across 4-to-5-image Gemini Web chats.
+
 To add work, create a directory with an `index.html`, add an index entry with descriptive alt text, and record its source here. Keep page-specific styles scoped to a body class in `style.css` (or a separate stylesheet).
