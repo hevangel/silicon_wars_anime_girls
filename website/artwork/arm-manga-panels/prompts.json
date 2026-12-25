@@ -4,7 +4,7 @@
   "source_author": "@shinopo_xq",
   "total_claimed": 48,
   "total": 36,
-  "generated_count": 12,
+  "generated_count": 36,
   "note": "Source post claims 48 panels across 6 scene categories, but the 4 downloaded sheets show categories 1-4 with 9 panels each = 36 panels. Categories 5-6 were not in the post media.",
   "panels": [
     {
@@ -173,8 +173,8 @@
       "label_ja": "斜めのあおり",
       "scene": "Dutch-tilted low angle, her face diagonal across the frame, hair sweeping with the tilt, playful confident smile.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #13 (Spirits Soaring - Diagonal Low Angle / 斜めのあおり): Dutch-tilted low angle, her face diagonal across the frame, hair sweeping with the tilt, playful confident smile.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-13.webp",
+      "status": "generated"
     },
     {
       "id": 14,
@@ -186,8 +186,8 @@
       "label_ja": "笑い出す瞬間",
       "scene": "Extreme close-up caught mid-laugh: eyes squeezed nearly shut, mouth opening, snowflakes or sparkles drifting past her flushed cheeks.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #14 (Spirits Soaring - The Moment Laughter Breaks / 笑い出す瞬間): Extreme close-up caught mid-laugh: eyes squeezed nearly shut, mouth opening, snowflakes or sparkles drifting past her flushed cheeks.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-14.webp",
+      "status": "generated"
     },
     {
       "id": 15,
@@ -199,8 +199,8 @@
       "label_ja": "腕を伸ばす自撮り",
       "scene": "Selfie framing from her own outstretched arm, slight high angle, relaxed smile, casual indoor background.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #15 (Spirits Soaring - Arm's-Length Selfie / 腕を伸ばす自撮り): Selfie framing from her own outstretched arm, slight high angle, relaxed smile, casual indoor background.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-15.webp",
+      "status": "generated"
     },
     {
       "id": 16,
@@ -212,8 +212,8 @@
       "label_ja": "人波の中",
       "scene": "She stands still in a blurred evening crowd, sharply in focus while passers-by streak past, looking back at the viewer.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #16 (Spirits Soaring - In the Crowd / 人波の中): She stands still in a blurred evening crowd, sharply in focus while passers-by streak past, looking back at the viewer.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-16.webp",
+      "status": "generated"
     },
     {
       "id": 17,
@@ -225,8 +225,8 @@
       "label_ja": "雪の中で笑う",
       "scene": "Close-up in falling snow, scarf bundled to her chin, laughing openly with snowflakes caught in her hair.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #17 (Spirits Soaring - Laughing in the Snow / 雪の中で笑う): Close-up in falling snow, scarf bundled to her chin, laughing openly with snowflakes caught in her hair.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-17.webp",
+      "status": "generated"
     },
     {
       "id": 18,
@@ -238,8 +238,8 @@
       "label_ja": "マフラーがなびく",
       "scene": "Over-the-shoulder view in snowfall, her long scarf streaming in the wind, glancing back with a quiet smile.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #18 (Spirits Soaring - Scarf Fluttering / マフラーがなびく): Over-the-shoulder view in snowfall, her long scarf streaming in the wind, glancing back with a quiet smile.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-18.webp",
+      "status": "generated"
     },
     {
       "id": 19,
@@ -251,8 +251,8 @@
       "label_ja": "路地の奥",
       "scene": "Wide establishing shot down a narrow old alley; she is a small figure deep in the frame, turning back toward the viewer, lanterns and potted plants lining the lane.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #19 (Where the Story Begins - Deep in the Alley / 路地の奥): Wide establishing shot down a narrow old alley; she is a small figure deep in the frame, turning back toward the viewer, lanterns and potted plants lining the lane.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-19.webp",
+      "status": "generated"
     },
     {
       "id": 20,
@@ -264,8 +264,8 @@
       "label_ja": "廊下の奥行き",
       "scene": "One-point perspective down a long school corridor, her head and shoulders low in the foreground looking up, doors and windows receding to a bright vanishing point.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #20 (Where the Story Begins - Corridor Depth / 廊下の奥行き): One-point perspective down a long school corridor, her head and shoulders low in the foreground looking up, doors and windows receding to a bright vanishing point.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-20.webp",
+      "status": "generated"
     },
     {
       "id": 21,
@@ -277,8 +277,8 @@
       "label_ja": "駅の消失点",
       "scene": "Her close-up face on the left, a train platform and tracks receding to a vanishing point on the right; quiet, expectant expression.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #21 (Where the Story Begins - Station Vanishing Point / 駅の消失点): Her close-up face on the left, a train platform and tracks receding to a vanishing point on the right; quiet, expectant expression.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-21.webp",
+      "status": "generated"
     },
     {
       "id": 22,
@@ -290,8 +290,8 @@
       "label_ja": "階段に座る",
       "scene": "High-angle shot of her sitting on wide outdoor steps, knees together, looking up at the viewer with a calm smile.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #22 (Where the Story Begins - Sitting on the Stairs / 階段に座る): High-angle shot of her sitting on wide outdoor steps, knees together, looking up at the viewer with a calm smile.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-22.webp",
+      "status": "generated"
     },
     {
       "id": 23,
@@ -303,8 +303,8 @@
       "label_ja": "丸窓の中",
       "scene": "Her portrait framed inside a glowing circular window against near-black surroundings, bookshelves visible behind her inside the circle.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #23 (Where the Story Begins - Inside the Round Window / 丸窓の中): Her portrait framed inside a glowing circular window against near-black surroundings, bookshelves visible behind her inside the circle.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-23.webp",
+      "status": "generated"
     },
     {
       "id": 24,
@@ -316,8 +316,8 @@
       "label_ja": "首をかしげる",
       "scene": "Tight close-up with her head tilted to one side, curious soft smile, hair falling with the tilt.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #24 (Where the Story Begins - Head Tilt / 首をかしげる): Tight close-up with her head tilted to one side, curious soft smile, hair falling with the tilt.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-24.webp",
+      "status": "generated"
     },
     {
       "id": 25,
@@ -329,8 +329,8 @@
       "label_ja": "階段と全身",
       "scene": "Very high angle down a long stone staircase; her full figure stands small at the bottom looking up, dappled light through trees.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #25 (Where the Story Begins - Stairs and Full Figure / 階段と全身): Very high angle down a long stone staircase; her full figure stands small at the bottom looking up, dappled light through trees.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-25.webp",
+      "status": "generated"
     },
     {
       "id": 26,
@@ -342,8 +342,8 @@
       "label_ja": "真上から",
       "scene": "Top-down shot: she lies looking straight up into the camera, hair spread on the pillow, gentle smile.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #26 (Where the Story Begins - From Directly Above / 真上から): Top-down shot: she lies looking straight up into the camera, hair spread on the pillow, gentle smile.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-26.webp",
+      "status": "generated"
     },
     {
       "id": 27,
@@ -355,8 +355,8 @@
       "label_ja": "雪の帰り道",
       "scene": "She glances back over her shoulder on a snowy street at dusk, scarf and coat dusted with snow, town lights behind her.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #27 (Where the Story Begins - Snowy Way Home / 雪の帰り道): She glances back over her shoulder on a snowy street at dusk, scarf and coat dusted with snow, town lights behind her.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-27.webp",
+      "status": "generated"
     },
     {
       "id": 28,
@@ -368,8 +368,8 @@
       "label_ja": "夕方の長い影",
       "scene": "Wide shot at sunset over water: her small silhouette stands on a path, casting a very long shadow toward the viewer.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #28 (Parting / True Feelings - Long Evening Shadow / 夕方の長い影): Wide shot at sunset over water: her small silhouette stands on a path, casting a very long shadow toward the viewer.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-28.webp",
+      "status": "generated"
     },
     {
       "id": 29,
@@ -381,8 +381,8 @@
       "label_ja": "夜のバス停",
       "scene": "Night wide shot: she stands alone under a single streetlight at a bus stop, lit pool of light in surrounding darkness, looking at her phone.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #29 (Parting / True Feelings - Night Bus Stop / 夜のバス停): Night wide shot: she stands alone under a single streetlight at a bus stop, lit pool of light in surrounding darkness, looking at her phone.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-29.webp",
+      "status": "generated"
     },
     {
       "id": 30,
@@ -394,8 +394,8 @@
       "label_ja": "スマホを見つめる",
       "scene": "Close-up lit from below by phone light, eyes downcast and absorbed, the rest of the panel in shadow.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #30 (Parting / True Feelings - Staring at Her Phone / スマホを見つめる): Close-up lit from below by phone light, eyes downcast and absorbed, the rest of the panel in shadow.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-30.webp",
+      "status": "generated"
     },
     {
       "id": 31,
@@ -407,8 +407,8 @@
       "label_ja": "窓辺の明暗",
       "scene": "Profile close-up split by window light: half her face bright, half in soft shadow, faint bittersweet smile.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #31 (Parting / True Feelings - Light and Dark by the Window / 窓辺の明暗): Profile close-up split by window light: half her face bright, half in soft shadow, faint bittersweet smile.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-31.webp",
+      "status": "generated"
     },
     {
       "id": 32,
@@ -420,8 +420,8 @@
       "label_ja": "壁の影",
       "scene": "Side view leaning against a wall, her large soft shadow cast beside her, head bowed in thought.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #32 (Parting / True Feelings - Shadow on the Wall / 壁の影): Side view leaning against a wall, her large soft shadow cast beside her, head bowed in thought.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-32.webp",
+      "status": "generated"
     },
     {
       "id": 33,
@@ -433,8 +433,8 @@
       "label_ja": "真後ろから",
       "scene": "Full back view walking away down a snow-lined avenue of bare trees and lamps, long hair and scarf down her back, no face visible.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #33 (Parting / True Feelings - From Directly Behind / 真後ろから): Full back view walking away down a snow-lined avenue of bare trees and lamps, long hair and scarf down her back, no face visible.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-33.webp",
+      "status": "generated"
     },
     {
       "id": 34,
@@ -446,8 +446,8 @@
       "label_ja": "逆光の輪郭",
       "scene": "Close-up against bright backlight, rim light tracing her hair and cheek, face in gentle shadow with a wistful smile.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #34 (Parting / True Feelings - Backlit Outline / 逆光の輪郭): Close-up against bright backlight, rim light tracing her hair and cheek, face in gentle shadow with a wistful smile.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-34.webp",
+      "status": "generated"
     },
     {
       "id": 35,
@@ -459,8 +459,8 @@
       "label_ja": "枕の上で",
       "scene": "Extreme close-up of her face resting sideways on a pillow, hair spread out, sleepy direct gaze.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #35 (Parting / True Feelings - On the Pillow / 枕の上で): Extreme close-up of her face resting sideways on a pillow, hair spread out, sleepy direct gaze.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-35.webp",
+      "status": "generated"
     },
     {
       "id": 36,
@@ -472,8 +472,8 @@
       "label_ja": "布団からのぞく",
       "scene": "She peeks out from under a futon blanket pulled to her nose, only eyes and hair visible above the covers, shy smile in her eyes.",
       "prompt": "Draw the petite 19-year-old British engineering apprentice from the attached character sheet: wavy silver ash-blonde side ponytail tied with a ribbon, cool eyes, brass pencil tucked in her hair, workshop jacket with a cream wordmark patch on the sleeve, cream collared shirt, charcoal pleated skirt. Strict black-and-white manga panel: monochrome ink linework and screentone shading only, absolutely no colour anywhere - her ribbon and jacket render as grey screentone values. Single full-bleed manga panel with a thin black panel border, no text, no labels, no speech bubbles, no logos, no watermarks. Panel #36 (Parting / True Feelings - Peeking from the Futon / 布団からのぞく): She peeks out from under a futon blanket pulled to her nose, only eyes and hair visible above the covers, shy smile in her eyes.",
-      "image": null,
-      "status": "pending"
+      "image": "images/panel-36.webp",
+      "status": "generated"
     }
   ]
 }
