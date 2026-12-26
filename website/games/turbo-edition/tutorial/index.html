@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How Silicon Wars: Turbo Edition was made — sprite sheets, old-school 2P pixel palette swapping, hitboxes and frame data, layered arcade stages, and zero-sample Web Audio.">
+<title>How it's made · Turbo Edition</title>
+<link rel="icon" href="../../../comics/chip.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tutorial.css">
+</head>
+<body>
+<header>
+  <a href="../">&larr; Play</a>
+  <strong><i></i> How it's made</strong>
+  <a href="../../">All Games &rarr;</a>
+</header>
+
+<main>
+  <section class="intro">
+    <h1>Make a fighting game like this</h1>
+    <p>Silicon Wars: Turbo Edition is a complete 1990s CPS-2 arcade fighter running in the browser — 116 four-frame sprite sheets, code-driven 2P pixel color swaps, classic hitbox &amp; frame-data combat, four illustrated pixel-art arenas with cheering spectators, and 16-bit CPS-2 audio. Play with every building block live below.</p>
+    <nav aria-label="On this page">
+      <a href="#sprites">1. Four-frame sprite sheets</a>
+      <a href="#palette">2. Old-school 2P color swaps</a>
+      <a href="#combat">3. Hitboxes, frames &amp; hitstop</a>
+      <a href="#stages">4. Layered arenas &amp; Web Audio</a>
+      <a href="#try">5. Change something yourself</a>
+    </nav>
+  </section>
+
+  <!-- SECTION 1: SPRITE SHEETS & ANIMATION -->
+  <section id="sprites">
+    <h2>1. Four-frame sprite sheets</h2>
+    <p class="lead">Every move in Turbo Edition is a horizontal filmstrip of four <code>128&times;160</code> pixel cells (<code>512&times;160</code> total). The game never rotates limbs or uses bones — it stamps one crisp rectangle at a time onto the stage floor at <code>baseline_y = 152</code>. Click any frame on the strip to inspect it.</p>
+
+    <div class="picker-row" id="spriteFighterPick" role="group" aria-label="Choose fighter"></div>
+    <div class="picker-row sub" id="spriteAnimPick" role="group" aria-label="Choose animation"></div>
+
+    <div class="lab sprite-lab">
+      <figure>
+        <canvas id="stripCanvas" width="512" height="214" aria-label="Four-frame horizontal sprite sheet with active frame outline and baseline guide"></canvas>
+        <figcaption>Raw 512&times;160 sheet (click any cell)</figcaption>
+      </figure>
+      <figure>
+        <canvas id="previewCanvas" width="260" height="220" aria-label="Live animated fighter standing on baseline"></canvas>
+        <figcaption>On-stage output</figcaption>
+      </figure>
+    </div>
+
+    <div class="bar">
+      <button id="sprPlay" aria-pressed="true">Pause</button>
+      <button id="sprPrev">&larr; Prev frame</button>
+      <button id="sprNext">Next frame &rarr;</button>
+      <button id="sprFlip" aria-pressed="false">Flip facing (scale -1)</button>
+      <button id="sprGuides" aria-pressed="true">Baseline &amp; cell guides</button>
+      <label><span>Speed</span><input type="range" id="sprFps" min="2" max="18" value="8"><output id="sprFpsOut">8 fps</output></label>
+    </div>
+
+    <article>
+      <h3>Why fixed cells and a shared baseline matter</h3>
+      <div class="facts">
+        <div>
+          <h4>Zero jitter across 29 moves</h4>
+          <p>Every fighter sheet — from idle to roundhouse kicks — places the character's feet on row <code>y = 152</code> inside the <code>128&times;160</code> box. Drawing at <code>Math.round(f.y - 152)</code> locks every pose cleanly to the floor.</p>
+        </div>
+        <div>
+          <h4>Half the art with ctx.scale(-1, 1)</h4>
+          <p>Fighters only need right-facing sprite sheets. When a fighter faces left (<code>f.facing === -1</code>), the canvas flips horizontally around their center axis before calling <code>drawImage</code>.</p>
+        </div>
+        <div class="wrong">
+          <h4>Pixel blur pitfall</h4>
+          <p>Browsers smooth scaled images by default, turning sharp arcade art muddy. Setting <code>ctx.imageSmoothingEnabled = false</code> and CSS <code>image-rendering: pixelated</code> preserves hard pixel edges.</p>
+        </div>
+      </div>
+      <pre><code><i>// Slice frame 0..3 from the 512x160 sheet and anchor feet to FLOOR_Y</i>
+const sx = f.animFrame * 128;
+const drawY = Math.round(f.y - 152);
+ctx.save();
+ctx.translate(Math.round(f.x), drawY);
+if (f.facing === -1) ctx.scale(-1, 1);
+ctx.drawImage(sheet, sx, 0, 128, 160, -64, 0, 128, 160);
+ctx.restore();</code></pre>
+      <span class="from">From <code>drawFighter()</code> in <code>website/games/turbo-edition/index.html</code></span>
+    </article>
+  </section>
+
+  <!-- SECTION 2: OLD-SCHOOL 2P PIXEL PALETTE SWAP -->
+  <section id="palette">
+    <h2>2. Old-school 2P color swaps</h2>
+    <p class="lead">In 1990s arcade cabinets like Street Fighter II, storing a second copy of every fighter's sprites for Player 2 would have doubled ROM costs. Instead, arcade hardware reused the exact same sprite pixels and swapped entries in a tiny <strong>Color Look-Up Table (CLUT)</strong>. Turbo Edition does the exact same thing in JavaScript using <code>ImageData</code> — leaving skin tones and dark outfits untouched.</p>
+
+    <div class="picker-row" id="palFighterPick" role="group" aria-label="Choose fighter for palette swap"></div>
+
+    <div class="lab palette-lab">
+      <figure>
+        <canvas id="pal1PCanvas" width="260" height="220" aria-label="1P original sprite"></canvas>
+        <figcaption id="pal1PCaption">1P Original Sheet</figcaption>
+      </figure>
+      <figure>
+        <canvas id="pal2PCanvas" width="260" height="220" aria-label="2P code-swapped sprite"></canvas>
+        <figcaption id="pal2PCaption">2P Code-Swapped Sheet</figcaption>
+      </figure>
+    </div>
+
+    <div class="bar">
+      <button id="palPoseToggle" aria-pressed="false">Show Special Attack</button>
+      <button id="palMaskToggle" aria-pressed="false">X-Ray: Highlight swapped pixels</button>
+      <button id="palAllOn">Enable all swatches</button>
+      <button id="palAllOff">Disable all swatches</button>
+    </div>
+
+    <div class="clut-panel">
+      <div class="clut-head">
+        <strong id="clutTitle">AMD Color Look-Up Table (Red &rarr; Green)</strong>
+        <span class="clut-hint">Click any swatch pair to toggle it on/off, or hover to flash those exact pixels on the sprite.</span>
+      </div>
+      <div class="clut-grid" id="clutGrid"></div>
+    </div>
+
+    <article>
+      <h3>Why exact CLUT swapping beats CSS filters</h3>
+      <div class="facts">
+        <div>
+          <h4>Skin &amp; outlines stay natural</h4>
+          <p>A blind <code>hue-rotate()</code> filter shifts the whole image — turning warm peach skin radioactive green or purple. Mapping only the exact costume &amp; hair hex codes keeps faces, gloves, and dark cloth crisp.</p>
+        </div>
+        <div>
+          <h4>24-bit integer O(1) lookup</h4>
+          <p>Each fighter sheet is an indexed 24-color PNG. Packing RGB into <code>(r &lt;&lt; 16) | (g &lt;&lt; 8) | b</code> lets a JavaScript <code>Map</code> remap an entire 512&times;160 sprite sheet in under 1 millisecond.</p>
+        </div>
+        <div>
+          <h4>Cache once, draw at 60 FPS</h4>
+          <p>We never loop over pixels during the render loop. <code>buildPaletteSwappedSheet()</code> runs once per sheet onto an offscreen canvas cached in <code>IMAGES_2P</code>, so gameplay stays pure <code>drawImage()</code>.</p>
+        </div>
+      </div>
+      <pre><code><i>// Old-school arcade CLUT pixel swap on the exact same sprite sheet</i>
+const imgData = octx.getImageData(0, 0, w, h);
+const px = imgData.data;
+for (let i = 0; i &lt; px.length; i += 4) {
+  if (px[i + 3] === 0) continue; <i>// skip transparent pixels</i>
+  const mapped = lut.get((px[i] &lt;&lt; 16) | (px[i + 1] &lt;&lt; 8) | px[i + 2]);
+  if (mapped) { px[i] = mapped[0]; px[i + 1] = mapped[1]; px[i + 2] = mapped[2]; }
+}
+octx.putImageData(imgData, 0, 0);</code></pre>
+      <span class="from">From <code>buildPaletteSwappedSheet()</code> in <code>website/games/turbo-edition/index.html</code></span>
+    </article>
+  </section>
+
+  <!-- SECTION 3: HITBOXES, FRAME DATA & HITSTOP -->
+  <section id="combat">
+    <h2>3. Hitboxes, frames &amp; hitstop</h2>
+    <p class="lead">Fighting games don't check if two pixel sprites touch — they compare invisible rectangles on specific frames. Trigger an attack below, slow time down, and watch the <strong style="color:#ff5a5f;">red Hitbox</strong>, <strong style="color:#4ade80;">green Hurtbox</strong>, and <strong style="color:#5ae8ff;">blue Pushbox</strong> decide every clash.</p>
+
+    <div class="picker-row" id="combatMovePick" role="group" aria-label="Trigger an attack"></div>
+    <div class="picker-row sub" id="combatStancePick" role="group" aria-label="Defender stance"></div>
+
+    <div class="combat-stage">
+      <figure>
+        <canvas id="combatCanvas" width="640" height="280" aria-label="Interactive fighting game hitbox and frame data demonstration"></canvas>
+        <figcaption id="combatCaption">AMD (1P) vs NVIDIA (2P Red) · Ready</figcaption>
+      </figure>
+      <div class="timeline-card">
+        <div class="tl-head">
+          <strong id="tlMoveName">Ryzen Cross (HP)</strong>
+          <span id="tlStats">85 DMG · Active frames 1–2 · Hitstop 7f</span>
+        </div>
+        <div class="tl-bars" id="tlBars"></div>
+        <p class="tl-log" id="tlLog">Press any attack button above to test startup, active, and recovery frames.</p>
+      </div>
+    </div>
+
+    <div class="bar">
+      <button id="cmbPlay" aria-pressed="true">Pause</button>
+      <button id="cmbStep">Step +1 tick</button>
+      <button id="cmbSpeed" data-speed="0.5">Speed: 0.5&times;</button>
+      <button id="cmbBoxes" aria-pressed="true">Boxes: ON</button>
+      <label><span>Hitstop freeze</span><input type="range" id="cmbHitstop" min="0" max="18" value="8"><output id="cmbHitstopOut">8 frames</output></label>
+    </div>
+
+    <article>
+      <h3>Three rectangles and a pause button create "game feel"</h3>
+      <div class="facts">
+        <div>
+          <h4>Startup &rarr; Active &rarr; Recovery</h4>
+          <p>Frame 0 coils up (vulnerable, no hitbox). Only when <code>animFrame</code> enters <code>move.active</code> (e.g. frames 1–2) does the red hitbox turn on. Frame 3 recovers so whiffed heavy moves can be punished.</p>
+        </div>
+        <div>
+          <h4>High vs. Low blocking</h4>
+          <p>Holding back blocks normal punches and kicks for small chip damage. Low sweeps set <code>low: true</code>, beating standing guards unless the defender holds <strong>Down + Back</strong>.</p>
+        </div>
+        <div>
+          <h4>Why Hitstop feels heavy</h4>
+          <p>Try sliding Hitstop down to <code>0</code> vs. <code>12</code> frames. Freezing both fighters for a split second on impact — paired with screen shake and sparks — tricks your brain into feeling massive kinetic weight.</p>
+        </div>
+      </div>
+      <pre><code><i>// AABB overlap check between attacker's active hitbox and defender's hurtbox</i>
+function getActiveHitbox(f) {
+  const [a0, a1] = f.moveData.active;
+  if (f.animFrame &lt; a0 || f.animFrame &gt; a1) return null;
+  const hx = f.facing === 1 ? f.x + 8 : f.x - 8 - f.moveData.reach;
+  return { x: hx, y: f.y + f.moveData.yOff, w: f.moveData.reach, h: f.moveData.h };
+}</code></pre>
+      <span class="from">From <code>getActiveHitbox()</code> and <code>applyHit()</code> in <code>website/games/turbo-edition/index.html</code></span>
+    </article>
+  </section>
+
+  <!-- SECTION 4: LAYERED STAGES & CPS-2 WEB AUDIO -->
+  <section id="stages">
+    <h2>4. Layered arenas, spectators &amp; 16-bit audio</h2>
+    <p class="lead">Every arena is composed back-to-front in six canvas passes — starting from a crisp 16-bit pixel-art backdrop with subtle horizontal camera parallax, then adding animated props, cheering Silicon Wars spectators on multi-level terrain, fighters, HUD, and CRT scanlines. Sound effects are synthesized at 22 kHz with 12-bit CPS-2 grit alongside four stage soundtracks.</p>
+
+    <div class="studio">
+      <div class="screen">
+        <canvas id="stageCanvas" width="640" height="360" aria-label="Turbo Edition stage built layer by layer"></canvas>
+      </div>
+      <ol id="stageSteps"></ol>
+    </div>
+
+    <div class="bar">
+      <button id="stLess">&larr; Remove</button>
+      <button id="stMore" class="go">Add next layer &rarr;</button>
+      <button id="stPeek">Hold to hide top layer</button>
+      <div class="arena-picks" id="arenaPicks" role="group" aria-label="Choose stage"></div>
+    </div>
+    <p class="note" id="stageExplain" aria-live="polite"></p>
+
+    <div class="audio-lab">
+      <div class="audio-head">
+        <div>
+          <h3>16-Bit CPS-2 Audio Engine</h3>
+          <p class="audio-sub">Every hit, block clang, super flash, and K.O. blast is synthesized mathematically at 22 kHz with 12-bit PCM grit, paired with looping stage MP3 soundtracks. Click any button to watch the live oscilloscope.</p>
+        </div>
+        <button id="bgmToggle" class="go" aria-pressed="false">Play Stage BGM</button>
+      </div>
+      <canvas id="scopeCanvas" width="640" height="120" aria-label="Live Web Audio oscilloscope waveform"></canvas>
+      <div class="sfx-grid" id="sfxGrid"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: CHANGE SOMETHING YOURSELF -->
+  <section id="try">
+    <h2>5. Change something yourself</h2>
+    <p class="lead">The entire game lives in one readable file: <code>website/games/turbo-edition/index.html</code>. Open it in an editor, tweak a number, and reload the browser.</p>
+    <ol class="tasks">
+      <li><b>Invent a brand-new 2P costume</b><p>Find <code>PALETTE_2P_HEX</code> and swap AMD's green hex targets for neon cyan (<code>#38BDF8</code>) or royal purple (<code>#C084FC</code>). Every single move and idle frame recolors automatically.</p></li>
+      <li><b>Give a fighter turbo speed</b><p>Inside <code>FIGHTERS</code>, raise <code>walkSpeed</code> from <code>2.35</code> to <code>3.8</code> or make <code>jumpVel</code> more negative (like <code>-13.0</code>) for moon-gravity combos.</p></li>
+      <li><b>Tune a Super Art into a screen-wide beam</b><p>In any fighter's <code>moves.super</code>, bump <code>reach</code> from <code>105</code> to <code>260</code> and raise <code>hitstop</code> to <code>18</code> for dramatic freeze frames.</p></li>
+      <li><b>Compose a new chiptune riff</b><p>Inside <code>CPS2Audio.startBgm()</code>, edit the MIDI note numbers in <code>tracks.amd.lead</code> (<code>60</code> is Middle C, <code>0</code> is a rest) or crank <code>bpm</code> to <code>175</code>.</p></li>
+      <li><b>Make the AI read your jumps faster</b><p>In <code>computeAIInput()</code>, raise <code>aggr</code> and <code>blockChance</code> for <code>turbo</code> difficulty, or lower <code>me.aiCooldown</code> to turn the CPU into an arcade quarter-muncher.</p></li>
+      <li><b>Add a 5th stage palette</b><p>Copy one branch inside <code>drawStageBackground()</code> and paint a midnight Tokyo neon rooftop or molten lava wafer furnace with animated perspective lines.</p></li>
+    </ol>
+    <p class="end"><a class="go" href="../">Play Silicon Wars: Turbo Edition &rarr;</a></p>
+  </section>
+</main>
+
+<script type="module" src="tutorial.js"></script>
+</body>
+</html>

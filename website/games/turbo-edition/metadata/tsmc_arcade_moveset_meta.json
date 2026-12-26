@@ -1,0 +1,365 @@
+{
+  "character": "TSMC",
+  "title": "The Quiet Queenmaker",
+  "palette_hex": [
+    "#FBF5F5",
+    "#F3F0F0",
+    "#F5EFEF",
+    "#F3E8E8",
+    "#EFE7E6",
+    "#F1E4E3",
+    "#EDE2E2",
+    "#F9DBC8",
+    "#EADCDE",
+    "#F1D1C5",
+    "#D7C7CC",
+    "#CBC0C5",
+    "#D2B7B9",
+    "#C7B5BB",
+    "#D7A8A0",
+    "#BCACB4",
+    "#D89C46",
+    "#AE9BA4",
+    "#A47E83",
+    "#72666E",
+    "#783C44",
+    "#A81E2C",
+    "#3E383D",
+    "#1C161A"
+  ],
+  "pinned_accents": [
+    "#F5EFEF",
+    "#A81E2C",
+    "#D89C46",
+    "#1C161A"
+  ],
+  "cell_size": [
+    128,
+    160
+  ],
+  "baseline_y": 152,
+  "core": [
+    {
+      "slug": "idle",
+      "title": "IDLE",
+      "category": "core",
+      "file": "tsmc_core/tsmc_arcade_idle_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 8
+    },
+    {
+      "slug": "walk",
+      "title": "WALK",
+      "category": "core",
+      "file": "tsmc_core/tsmc_arcade_walk_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "run",
+      "title": "RUN",
+      "category": "core",
+      "file": "tsmc_core/tsmc_arcade_run_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 12
+    },
+    {
+      "slug": "crouch",
+      "title": "CROUCH",
+      "category": "core",
+      "file": "tsmc_core/tsmc_arcade_crouch_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 8
+    },
+    {
+      "slug": "jump",
+      "title": "JUMP",
+      "category": "core",
+      "file": "tsmc_core/tsmc_arcade_jump_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 9
+    }
+  ],
+  "extended": [
+    {
+      "slug": "walk_back",
+      "title": "WALK BACK",
+      "category": "movement",
+      "file": "tsmc_extended/tsmc_arcade_walk_back_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "fwd_dash",
+      "title": "FWD DASH",
+      "category": "movement",
+      "file": "tsmc_extended/tsmc_arcade_fwd_dash_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 14
+    },
+    {
+      "slug": "backdash",
+      "title": "BACKDASH",
+      "category": "movement",
+      "file": "tsmc_extended/tsmc_arcade_backdash_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 13
+    },
+    {
+      "slug": "diag_jump",
+      "title": "DIAG JUMP",
+      "category": "movement",
+      "file": "tsmc_extended/tsmc_arcade_diag_jump_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 9
+    },
+    {
+      "slug": "land_turn",
+      "title": "LAND / TURN",
+      "category": "movement",
+      "file": "tsmc_extended/tsmc_arcade_land_turn_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "block",
+      "title": "BLOCK",
+      "category": "defensive",
+      "file": "tsmc_extended/tsmc_arcade_block_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "hitstun",
+      "title": "HITSTUN",
+      "category": "defensive",
+      "file": "tsmc_extended/tsmc_arcade_hitstun_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "knockdown",
+      "title": "KNOCKDOWN",
+      "category": "defensive",
+      "file": "tsmc_extended/tsmc_arcade_knockdown_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 8
+    },
+    {
+      "slug": "getup",
+      "title": "GETUP",
+      "category": "defensive",
+      "file": "tsmc_extended/tsmc_arcade_getup_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "ko",
+      "title": "K.O.",
+      "category": "polish",
+      "file": "tsmc_extended/tsmc_arcade_ko_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 7
+    },
+    {
+      "slug": "intro",
+      "title": "INTRO",
+      "category": "polish",
+      "file": "tsmc_extended/tsmc_arcade_intro_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 8
+    },
+    {
+      "slug": "victory",
+      "title": "VICTORY",
+      "category": "polish",
+      "file": "tsmc_extended/tsmc_arcade_victory_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 8
+    },
+    {
+      "slug": "taunt",
+      "title": "TAUNT",
+      "category": "polish",
+      "file": "tsmc_extended/tsmc_arcade_taunt_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 8
+    }
+  ],
+  "attacks": [
+    {
+      "slug": "light_punch",
+      "title": "NODE JAB",
+      "category": "normal",
+      "file": "tsmc_attacks/tsmc_arcade_light_punch_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 12
+    },
+    {
+      "slug": "heavy_punch",
+      "title": "EUV PALM STRIKE",
+      "category": "normal",
+      "file": "tsmc_attacks/tsmc_arcade_heavy_punch_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "light_kick",
+      "title": "MASK SNAP KICK",
+      "category": "normal",
+      "file": "tsmc_attacks/tsmc_arcade_light_kick_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 12
+    },
+    {
+      "slug": "heavy_kick",
+      "title": "LITHO CRESCENT",
+      "category": "normal",
+      "file": "tsmc_attacks/tsmc_arcade_heavy_kick_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "low_sweep",
+      "title": "CLEANROOM SWEEP",
+      "category": "normal",
+      "file": "tsmc_attacks/tsmc_arcade_low_sweep_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "jump_attack",
+      "title": "YIELD DROP KICK",
+      "category": "normal",
+      "file": "tsmc_attacks/tsmc_arcade_jump_attack_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "wafer_disc",
+      "title": "WAFER DISC",
+      "category": "special",
+      "file": "tsmc_attacks/tsmc_arcade_wafer_disc_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "euv_spire",
+      "title": "EUV SPIRE",
+      "category": "special",
+      "file": "tsmc_attacks/tsmc_arcade_euv_spire_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "foundry_glide",
+      "title": "FOUNDRY GLIDE",
+      "category": "special",
+      "file": "tsmc_attacks/tsmc_arcade_foundry_glide_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 11
+    },
+    {
+      "slug": "queenmaker_decree",
+      "title": "QUEENMAKER'S DECREE",
+      "category": "super",
+      "file": "tsmc_attacks/tsmc_arcade_queenmaker_decree_sheet.png",
+      "frames": 4,
+      "cell_width": 128,
+      "cell_height": 160,
+      "baseline_y": 152,
+      "fps": 10
+    },
+    {
+      "slug": "wafer_projectile",
+      "title": "3NM WAFER DISC",
+      "category": "projectile",
+      "file": "tsmc_attacks/tsmc_arcade_wafer_projectile_sheet.png",
+      "frames": 4,
+      "cell_width": 32,
+      "cell_height": 32,
+      "fps": 14
+    }
+  ]
+}

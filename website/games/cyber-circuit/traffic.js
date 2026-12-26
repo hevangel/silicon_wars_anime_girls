@@ -1,4 +1,5 @@
 import * as T from './garage/three.min.js'
+import {lamp as glow,patch} from './materials.js'
 
 // Sections are [longitudinal position, half-width, sill, shoulder, roof].
 function shell(rows){
@@ -23,17 +24,18 @@ function shell(rows){
   return geo
 }
 
-const steel=new T.MeshStandardMaterial({color:0x919faf,roughness:.26,metalness:.72})
-const carbon=new T.MeshStandardMaterial({color:0x151527,roughness:.6})
-const windows=new T.MeshStandardMaterial({color:0x11233d,metalness:.64,roughness:.16})
-const rubber=new T.MeshStandardMaterial({color:0x10111a,roughness:.9})
-const lamp=new T.MeshBasicMaterial({color:0xff183c})
-const white=new T.MeshBasicMaterial({color:0xfff6cd})
+const finish=options=>patch(new T.MeshStandardMaterial(options),'car')
+const steel=finish({color:0x919faf,roughness:.26,metalness:.72})
+const carbon=finish({color:0x151527,roughness:.6})
+const windows=finish({color:0x11233d,metalness:.64,roughness:.16})
+const rubber=finish({color:0x10111a,roughness:.9})
+const lamp=glow(0xff183c,3.6)
+const white=glow(0xfff6cd,1.15)
 const colors=[0xff8120,0x21b5f5,0xea203f,0x9854ed,0xe8e6ed,0xfee13f]
 
 export function traffic(index){
   const hatch=index%3===1,gt=index%3===2
-  const paint=new T.MeshStandardMaterial({color:colors[index],metalness:.52,roughness:.25})
+  const paint=finish({color:colors[index],metalness:.52,roughness:.25})
   const pieces=new Map()
   // Bake local transforms into one mesh per material, including the wheel trim.
   function add(mat,g,x=0,y=0,z=0,rx=0,ry=0,rz=0){

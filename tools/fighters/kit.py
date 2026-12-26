@@ -175,7 +175,7 @@ class Atlas:
                     shelves.append([y, w, h])
                     y += h
             return out
-        lo, hi = 10., 2000.
+        lo, hi = 1., 2000.
         for _ in range(24):
             mid = (lo + hi)/2
             lo, hi = (mid, hi) if attempt(mid) else (lo, mid)

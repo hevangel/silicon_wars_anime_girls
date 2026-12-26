@@ -1,0 +1,285 @@
+{
+  "character": "intel",
+  "title": "The Blue Empress",
+  "style": "pixel_arcade_sf2",
+  "cell_size": [
+    128,
+    160
+  ],
+  "sheet_size": [
+    512,
+    160
+  ],
+  "baseline_y": 152,
+  "palette_count": 24,
+  "palette": [
+    "#F5F8F8",
+    "#ECE9E4",
+    "#EBD0B6",
+    "#BCD7E9",
+    "#E5BE67",
+    "#A8B3C1",
+    "#44CEFF",
+    "#BE9F8D",
+    "#8B9DBA",
+    "#B08642",
+    "#93817B",
+    "#6584AF",
+    "#576994",
+    "#665554",
+    "#3055AA",
+    "#4E516E",
+    "#434F79",
+    "#414361",
+    "#304484",
+    "#3C374B",
+    "#2B356A",
+    "#212C5E",
+    "#2C293D",
+    "#15162E"
+  ],
+  "total_sheets": 29,
+  "total_frames": 116,
+  "animations": {
+    "idle": {
+      "label": "Idle",
+      "filename": "intel_arcade_idle_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "category": "core"
+    },
+    "walk": {
+      "label": "Walk",
+      "filename": "intel_arcade_walk_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "category": "core"
+    },
+    "run": {
+      "label": "Run",
+      "filename": "intel_arcade_run_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": true,
+      "category": "core"
+    },
+    "crouch": {
+      "label": "Crouch",
+      "filename": "intel_arcade_crouch_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "core"
+    },
+    "jump": {
+      "label": "Jump",
+      "filename": "intel_arcade_jump_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "category": "core"
+    },
+    "walk_back": {
+      "label": "Walk Back",
+      "filename": "intel_arcade_walk_back_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "category": "movement"
+    },
+    "backdash": {
+      "label": "Backdash",
+      "filename": "intel_arcade_backdash_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "movement"
+    },
+    "fwd_dash": {
+      "label": "Fwd Dash",
+      "filename": "intel_arcade_fwd_dash_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "movement"
+    },
+    "diag_jump": {
+      "label": "Diag Jump",
+      "filename": "intel_arcade_diag_jump_sheet.png",
+      "frames": 4,
+      "fps": 9,
+      "loop": false,
+      "category": "movement"
+    },
+    "land_turn": {
+      "label": "Land & Turn",
+      "filename": "intel_arcade_land_turn_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "category": "movement"
+    },
+    "block": {
+      "label": "Block",
+      "filename": "intel_arcade_block_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "defensive"
+    },
+    "hitstun": {
+      "label": "Hitstun",
+      "filename": "intel_arcade_hitstun_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "category": "defensive"
+    },
+    "knockdown": {
+      "label": "Knockdown",
+      "filename": "intel_arcade_knockdown_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "category": "defensive"
+    },
+    "getup": {
+      "label": "Get-Up",
+      "filename": "intel_arcade_getup_sheet.png",
+      "frames": 4,
+      "fps": 7,
+      "loop": false,
+      "category": "defensive"
+    },
+    "intro": {
+      "label": "Intro",
+      "filename": "intel_arcade_intro_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "polish"
+    },
+    "victory": {
+      "label": "Victory",
+      "filename": "intel_arcade_victory_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "polish"
+    },
+    "taunt": {
+      "label": "Taunt",
+      "filename": "intel_arcade_taunt_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "polish"
+    },
+    "ko": {
+      "label": "KO / Defeat",
+      "filename": "intel_arcade_ko_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "polish"
+    },
+    "light_punch": {
+      "label": "Royal Jab (LP)",
+      "filename": "intel_arcade_light_punch_sheet.png",
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "category": "normal"
+    },
+    "heavy_punch": {
+      "label": "Empress Palm (HP)",
+      "filename": "intel_arcade_heavy_punch_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "normal"
+    },
+    "light_kick": {
+      "label": "Imperial Kick (LK)",
+      "filename": "intel_arcade_light_kick_sheet.png",
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "category": "normal"
+    },
+    "heavy_kick": {
+      "label": "Sovereign High (HK)",
+      "filename": "intel_arcade_heavy_kick_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "normal"
+    },
+    "low_sweep": {
+      "label": "Coat Sweep (Low)",
+      "filename": "intel_arcade_low_sweep_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "normal"
+    },
+    "jump_attack": {
+      "label": "Diving Heel (Air)",
+      "filename": "intel_arcade_jump_attack_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "normal"
+    },
+    "silicon_orb": {
+      "label": "Core Pulse (Spec)",
+      "filename": "intel_arcade_silicon_orb_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "special"
+    },
+    "turbo_spire": {
+      "label": "Turbo Spire (Anti-Air)",
+      "filename": "intel_arcade_turbo_spire_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "special"
+    },
+    "hyper_thread_dash": {
+      "label": "Hyper-Thread Blitz",
+      "filename": "intel_arcade_hyper_thread_dash_sheet.png",
+      "frames": 4,
+      "fps": 11,
+      "loop": false,
+      "category": "special"
+    },
+    "empress_decree": {
+      "label": "Empress Decree (Super)",
+      "filename": "intel_arcade_empress_decree_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "super"
+    },
+    "silicon_projectile": {
+      "label": "Core Pulse Orb",
+      "filename": "intel_arcade_silicon_projectile_sheet.png",
+      "frames": 4,
+      "fps": 14,
+      "loop": true,
+      "category": "projectile",
+      "cell_size": [
+        32,
+        32
+      ],
+      "sheet_size": [
+        128,
+        32
+      ]
+    }
+  }
+}

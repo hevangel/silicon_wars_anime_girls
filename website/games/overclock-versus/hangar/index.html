@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070b16">
+<title>Hangar • Overclock Versus • Silicon Wars</title>
+<meta name="description" content="Walk around the four robots of Overclock Versus and watch how each one is built.">
+<link rel="icon" href="../../../silicon_wars_logo.svg">
+<link rel="preload" href="../assets/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="hangar.css">
+</head>
+<body data-screen="load" data-tab="inspect">
+<canvas id="bay" tabindex="0" aria-label="Robot on the hangar lift. Drag to turn it, scroll to zoom."></canvas>
+<svg class="leads" aria-hidden="true"><path/></svg>
+<div class="labels" aria-hidden="true"></div>
+
+<header>
+  <a class="brand" href="../"><i></i> OVERCLOCK VERSUS</a>
+  <nav class="tabs" aria-label="Hangar view"><button data-tab="inspect" aria-pressed="true">Inspect</button><button data-tab="build" aria-pressed="false">How it is built</button></nav>
+  <div class="actions"><button id="fight">Use in battle</button></div>
+</header>
+
+<div class="load" role="status"><b>Opening the hangar</b><i><s></s></i></div>
+
+<main class="hangar">
+  <div class="side-l">
+    <div class="units" role="radiogroup" aria-label="Robot"></div>
+    <div class="shots" role="group" aria-label="Close-ups"></div>
+  </div>
+  <aside class="panel" aria-live="off"></aside>
+  <footer></footer>
+</main>
+<div class="tip" hidden></div>
+<noscript>The hangar needs JavaScript and WebGL 2.</noscript>
+<script type="module" src="hangar.js"></script>
+</body>
+</html>

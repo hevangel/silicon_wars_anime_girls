@@ -168,3 +168,23 @@ for(const angle of [0,90,180,270]){
     assert.equal(tilt.read().gas,0)
   })
 }
+
+test('the tutorial driver finishes every course with every car',async()=>{
+  const {drive}=await import('../games/cyber-circuit/tutorial/pilot.js')
+  for(let level=0;level<3;level++)for(let car=0;car<3;car++){
+    const race=new Race(car,level)
+    let hits=0
+    while(!race.over)race.step(1/90,drive(race),(text,seconds,mood)=>{if(mood==='hit')hits++})
+    assert.ok(race.finished,`course ${level}, car ${car}`)
+    assert.ok(hits<6,`${hits} crashes`)
+  }
+})
+
+test('the tutorial reads the waves of every course from its formula',async()=>{
+  const {waves}=await import('../games/cyber-circuit/tutorial/lab.js')
+  for(const {x} of courses){
+    const parts=waves(x)
+    assert.equal(parts.length,3)
+    for(const d of [0,777,4100])assert.ok(Math.abs(parts.reduce((sum,f)=>sum+f(d),0)-x(d))<1e-9)
+  }
+})

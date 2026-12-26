@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How Silicon Wars Cyber Circuit was made: the road, the driving, the rivals and the camera, and how to build up the visuals one layer at a time, with live demos.">
+<title>How it's made · Cyber Circuit</title>
+<link rel="icon" href="../../../silicon_wars_logo.svg">
+<link rel="stylesheet" href="../../aerial-combat/tutorial/tutorial.css">
+<link rel="stylesheet" href="tutorial.css">
+</head>
+<body>
+<header><a href="../">← Play</a><strong><i></i> How it's made</strong><a href="../garage/">3D Garage →</a></header>
+<main>
+
+<section class="intro">
+  <h1>Make a racing game</h1>
+  <p>Cyber Circuit has a city, a desert and a snowy pass, and nobody drew a map for any of them. The road is a formula, and everything else is placed along it. First see how the race works, then watch the picture go from plain boxes to the finished game.</p>
+  <nav aria-label="On this page"><a href="#race">1. How the race works</a><a href="#layers">2. Build the picture in layers</a><a href="#try">3. Change something yourself</a></nav>
+</section>
+
+<section id="race">
+  <h2>1. How the race works</h2>
+  <p class="lead">Both drawings show the same moment. On the left is what the player sees. On the right you are standing outside the race. Pick a topic, then move the slider to change one number of the game.</p>
+  <div class="topics" id="topics"></div>
+  <div class="lab">
+    <figure><canvas id="seen" tabindex="-1" aria-label="Drawing of the race through the game's camera"></canvas><figcaption>What the player sees</figcaption></figure>
+    <figure><canvas id="outside" aria-label="Drawing of the same moment from outside"></canvas><figcaption>From outside. Drag to look around</figcaption></figure>
+  </div>
+  <div class="bar">
+    <button id="drive" aria-pressed="false">Drive it yourself</button>
+    <button id="labPause" aria-pressed="false">Pause</button>
+    <label><span id="dialName"></span><input type="range" id="dial"><output id="dialOut"></output></label>
+    <button id="dialReset">Reset</button>
+  </div>
+  <p class="note" id="labNote" aria-live="polite"></p>
+  <article id="lesson"></article>
+</section>
+
+<section id="layers">
+  <h2>2. Build the picture in layers</h2>
+  <p class="lead">This is the real game, running with only some of its layers switched on. Start at the bottom and add one at a time. The order matters: do whatever covers the most screen first, and leave the sparkle for last.</p>
+  <div class="studio">
+    <div class="screen">
+      <canvas id="world" aria-label="The game running with the chosen layers"></canvas>
+      <p id="loading" role="status">Loading the game…</p>
+    </div>
+    <ol id="steps"></ol>
+  </div>
+  <div class="bar">
+    <button id="less">← Remove</button>
+    <button id="more" class="go">Add the next layer →</button>
+    <button id="peek">Hold to hide this layer</button>
+    <button id="worldPause" aria-pressed="false">Pause</button>
+    <div class="shots" id="shots" role="group" aria-label="Course to look at"></div>
+  </div>
+  <article id="layer" aria-live="polite"></article>
+</section>
+
+<section id="try">
+  <h2>3. Change something yourself</h2>
+  <p class="lead">Small changes teach the most. Start a web server in the main project folder with <code>python -m http.server</code>, open <code>localhost:8000/website/games/cyber-circuit/</code>, edit a file, then reload the page.</p>
+  <ol class="tasks">
+    <li><b>Bend the road</b><p>In <code>race.js</code>, find <code>Sunset Coast</code> and change <code>47</code> in its <code>x</code> formula to <code>90</code>. The road, the palms and the city all follow.</p></li>
+    <li><b>Bring in the fog</b><p>In <code>looks.js</code>, find Sunset Coast. Change <code>near</code> to <code>5</code> and <code>reach</code> to <code>50</code>. The haze now starts right in front of the car, and rivals appear out of nowhere.</p></li>
+    <li><b>Dry the road</b><p>In the same list, set <code>wet</code> to <code>0</code>. The puddles and their reflections are gone. Which road do you like better?</p></li>
+    <li><b>Make rush hour</b><p>In <code>race.js</code>, 26 slow cars stand 132 metres apart. Change <code>i&lt;26</code> to <code>i&lt;52</code> and <code>i*132</code> to <code>i*66</code>.</p></li>
+    <li><b>Build a drift car</b><p>In <code>race.js</code>, lower NVIDIA's <code>grip</code> from <code>.94</code> to <code>.5</code>. Now you have to brake for bends.</p></li>
+  </ol>
+  <p class="end"><a class="go" href="../">Play Cyber Circuit</a></p>
+</section>
+</main>
+<script type="module" src="tutorial.js"></script>
+</body>
+</html>

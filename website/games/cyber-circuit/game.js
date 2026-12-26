@@ -1,6 +1,7 @@
 import {TouchControls,TiltControls} from './touch.js'
 import {createWorld} from './world.js'
 import {Race,drivers,courses,length} from './race.js'
+import {showHelp} from './help.js'
 
 const $=s=>document.querySelector(s)
 const dialog=$('dialog'), body=document.body
@@ -8,6 +9,7 @@ const keys=new Set()
 const touch=matchMedia('(pointer:coarse), (max-width:700px)')
 const gestures=new TouchControls()
 const hud=$('#hud')
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches
 let touchThrottle=false
 let world, selected=1, state='menu', race, countdown, last, toastTime, characterBase
 let audio,engine,gain,enabled=true, pendingFrame
@@ -162,6 +164,9 @@ function choose(index){
   $('nav').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===selected))
   $('#spec').innerHTML='<strong>'+driver.code+' '+driver.car+'</strong><small>'+driver.top+' km/h &nbsp; / &nbsp; '+['Precision grip','Quick launch','Top speed'][selected]+'</small>'
   world.select(selected,true,level.selectedIndex)
+  world.idle()
+  last=performance.now()
+  if(!calm)scheduleFrame()
 }
 function showDialog(html,dismiss=true){
   $('#close').hidden=!dismiss
@@ -180,15 +185,10 @@ function dismiss(){
 }
 $('#close').onclick=dismiss
 dialog.addEventListener('cancel',e=>{e.preventDefault();dismiss()})
-$('#help').onclick=()=>showDialog(`
-  <h2>How to play</h2>
-  <p>Beat both rivals to the line before time runs out. Cross each checkpoint for 24 extra seconds.</p>
-  <p>↑ / W &nbsp; Accelerate &nbsp; · &nbsp; ↓ / S &nbsp; Brake<br>
-  ← → / A D &nbsp; Steer &nbsp; · &nbsp; Space &nbsp; Boost<br>Esc / P &nbsp; Pause</p>
-  <p><b>Analog Drag</b> · Drag from anywhere to turn. Slide up for boost, down to brake. Combine both with a diagonal drag.</p>
-  <p><b>Classic Arcade</b> · Hold either half to steer, both halves to boost. Slide down to brake. Both touch modes accelerate automatically.</p>
-  <p><b>Tilt</b> · Hold steady at the start. Tip the top edge away to accelerate, toward you to brake. Tilt sideways to steer and touch anywhere for boost. Pause and resume to recenter.</p>
-  <p>Drive over cyan arrows to refill boost. Avoid traffic and guardrails to keep your speed.</p>`)
+$('#help').onclick=()=>{
+  showDialog('')
+  showHelp($('#content'),{touch:touch.matches,mode:controls.value})
+}
 $('#profile').onclick=()=>{
   const d=drivers[selected]
   showDialog('<h2>'+d.name+' • '+d.title+'</h2><img alt="'+d.name+' character sheet" src="'+characterBase+d.name.toLowerCase()+'/character_sheet.png">')
@@ -222,6 +222,7 @@ function menu(){
 }
 function showResult(){
   mode('results')
+  $('#toast').textContent=''
   keys.clear()
   let best
   const record='cyber-circuit-'+(race.level+1)+'-'+race.driver.code
@@ -249,13 +250,14 @@ function showResult(){
   }
   $('#again').onclick=start
   $('#menu').onclick=menu
-  beep(race.finished?880:165,.7)
+  if(!race.finished || calm)beep(race.finished?880:165,.7)
 }
 function notify(text,duration,mood){
   $('#toast').textContent=text
   toastTime=duration
   face($('#driver .face'),selected,mood)
   beep(mood==='hit'?115:780)
+  world.event(text,mood,race)
 }
 function updateHUD(){
   $('#place').textContent=['1st','2nd','3rd'][race.place-1]
@@ -269,15 +271,34 @@ function updateHUD(){
   $('#energy').textContent=Math.ceil(race.boost)+'%'
 }
 function frame(now){
-  if(state!=='race')return
   let dt=Math.max(0,Math.min(.25,(now-last)/1000))
   last=now
+  if(state==='menu' && !document.hidden){
+    // The parked car stands in the real course, so the sea, the lamps and the aurora keep moving
+    world.adapt(dt)
+    world.idle(dt)
+    scheduleFrame()
+  }
+  if((state==='finish' || state==='results') && race.finished){
+    // The car rolls on past the line while the camera circles it
+    honour+=dt
+    race.v=Math.max(11,race.v-26*dt)
+    if(race.d<length+300)race.d+=race.v*dt
+    race.boosting=false
+    for(const car of race.vehicles)car.d+=Math.min(car.speed,race.v*.9)*dt
+    world.render(race,dt,{victory:honour})
+    if(state==='finish' && honour>2.6)showResult()
+    scheduleFrame()
+  }
+  if(state!=='race')return
+  const passed=dt
   world.adapt(dt)
   if(countdown>0){
     const prev=Math.ceil(countdown)
     countdown-=dt
     if(countdown<=0){
       $('#touchHint').hidden=true
+      $('#toast').classList.remove('count')
       notify('Go!',.7,'good')
     }
     else if(prev!==Math.ceil(countdown)){
@@ -306,11 +327,17 @@ function frame(now){
     synth()
   }
   updateHUD()
-  world.render(race)
-  if(race.over)showResult()
-  else scheduleFrame()
+  world.render(race,passed)
+  if(race.over && race.finished && !calm){
+    honour=0
+    mode('finish')
+    $('#toast').textContent=['Victory!','2nd place','3rd place'][race.place-1]
+    world.event('Finish','good',race)
+    beep(880,.7)
+  }else if(race.over)showResult()
+  if(state==='race' || state==='finish')scheduleFrame()
 }
-let starting=false
+let starting=false,honour=0
 async function start(){
   if(!world || starting)return
   starting=true
@@ -344,6 +371,7 @@ async function start(){
   countdown=3
   mode('race')
   $('#toast').textContent='3'
+  $('#toast').classList.add('count')
   $('#driver b').textContent=race.driver.name
   face($('#driver .face'),selected,'focus')
   world.select(selected,false,level.selectedIndex)
@@ -379,7 +407,10 @@ window.addEventListener('keydown',e=>{
 })
 window.addEventListener('keyup',e=>keys.delete(e.code))
 window.addEventListener('blur',pause)
-document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()})
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden)pause()
+  else if(state==='menu' && world && !calm)scheduleFrame()
+})
 function showGesture(){
   const {turn,brake,boost,gas}=readControls()
   const stick=$('#stick')
@@ -417,7 +448,7 @@ async function load(){
   const data=await fetch('../../data/site.json').then(r=>r.json())
   characterBase=new URL('../../'+data.paths.assetBase+'characters/',location.href).href
   await Promise.all([document.fonts.load('30px Race'),document.fonts.load('20px Bar')])
-  world=await createWorld(characterBase)
+  world=await createWorld($('#game'),characterBase,{touch:touch.matches})
   drivers.forEach((driver,i)=>{
     const button=document.createElement('button')
     button.style.setProperty('--color',driver.color)

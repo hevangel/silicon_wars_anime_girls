@@ -10,20 +10,17 @@ export const courses=[
   {
     name:'Sunset Coast',sectors:['Palm Bay','Neon Heights','Sunset Bridge'],
     x:d=>47*Math.sin(d/135)+24*Math.sin(d/86)+12*Math.cos(d/59),
-    y:d=>6*Math.sin(d/156)+2.8*Math.sin(d/87),
-    fog:0xfa928e, rim:0xff5691
+    y:d=>6*Math.sin(d/156)+2.8*Math.sin(d/87)
   },
   {
     name:'Redrock Canyon',sectors:['Cactus Flats','The Narrows','Windmill Ridge'],
     x:d=>63*Math.cos(d/147)-31*Math.sin(d/93)+9*Math.sin(d/51),
-    y:d=>12*Math.cos(d/150)-3*Math.sin(d/75),
-    fog:0xffc390, rim:0xff993f
+    y:d=>12*Math.cos(d/150)-3*Math.sin(d/75)
   },
   {
     name:'Aurora Pass',sectors:['Pine Valley','Ice Gallery','Glacier Lake'],
     x:d=>31*Math.sin(d/84)+41*Math.cos(d/185)-13*Math.sin(d/63),
-    y:d=>10*Math.sin(d/124)+5*Math.cos(d/92),
-    fog:0x719fc5, rim:0x46ccff
+    y:d=>10*Math.sin(d/124)+5*Math.cos(d/92)
   }
 ]
 export const pads=Array.from({length:17},(_,i)=>({d:260+i*305,x:[0,-4,4,0,4,-4][i%6]}))

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How Silicon Wars Aerial Combat was made: the mechanics of its five stages, and how to build up the visuals one layer at a time, with live demos.">
+<title>How it's made · Aerial Combat</title>
+<link rel="icon" href="../../../silicon_wars_logo.svg">
+<link rel="stylesheet" href="tutorial.css">
+</head>
+<body>
+<header><a href="../">← Play</a><strong><i></i> How it's made</strong><a href="../hangar/">3D Hangar →</a></header>
+<main>
+
+<section class="intro">
+  <h1>Make a game like this</h1>
+  <p>Aerial Combat looks like five different games. It is one small 3D world with a camera that moves. First see how each stage works, then watch the picture go from plain boxes to the finished game.</p>
+  <nav aria-label="On this page"><a href="#stages">1. Five stages, one world</a><a href="#layers">2. Build the picture in layers</a><a href="#try">3. Change something yourself</a></nav>
+</section>
+
+<section id="stages">
+  <h2>1. Five stages, one world</h2>
+  <p class="lead">Both drawings show the same moment. On the left is what the player sees. On the right you are standing outside, looking at the camera itself. Pick a stage, or press an arrow to watch the camera travel to the next one.</p>
+  <div class="route" id="route"></div>
+  <div class="lab">
+    <figure><canvas id="seen" aria-label="Line drawing of the stage through the game's camera"></canvas><figcaption>What the player sees</figcaption></figure>
+    <figure><canvas id="outside" aria-label="Line drawing of the same moment from outside, showing the camera and the space the plane can move in"></canvas><figcaption>From outside. Drag to look around</figcaption></figure>
+  </div>
+  <div class="bar" id="labBar">
+    <button id="fly" aria-pressed="false">Fly it yourself</button>
+    <button id="labPause" aria-pressed="false">Pause</button>
+    <label id="lensRow"><span>Camera lens</span><input type="range" id="lens" min="18" max="95" step="1"><output id="lensOut"></output></label>
+    <label id="scrubRow" hidden><span>Change of view</span><input type="range" id="scrub" min="0" max="1000"><output id="scrubOut"></output></label>
+  </div>
+  <p class="note" id="labNote" aria-live="polite"></p>
+  <article id="lesson"></article>
+</section>
+
+<section id="layers">
+  <h2>2. Build the picture in layers</h2>
+  <p class="lead">This is the real game, running with only some of its layers switched on. Start at the bottom and add one at a time. The order matters: do whatever covers the most screen first, and leave the sparkle for last.</p>
+  <div class="studio">
+    <div class="screen">
+      <canvas id="world" aria-label="The game running with the chosen layers"></canvas><canvas id="worldHud" aria-hidden="true"></canvas>
+      <p id="loading" role="status">Loading the game…</p>
+    </div>
+    <ol id="steps"></ol>
+  </div>
+  <div class="bar">
+    <button id="less">← Remove</button>
+    <button id="more" class="go">Add the next layer →</button>
+    <button id="peek">Hold to hide this layer</button>
+    <button id="worldPause" aria-pressed="false">Pause</button>
+    <div class="shots" id="shots" role="group" aria-label="Stage to look at"></div>
+  </div>
+  <article id="layer" aria-live="polite"></article>
+</section>
+
+<section id="try">
+  <h2>3. Change something yourself</h2>
+  <p class="lead">Small changes teach the most. Start a web server in the main project folder with <code>python -m http.server</code>, open <code>localhost:8000/website/games/aerial-combat/</code>, edit a file, then reload the page.</p>
+  <ol class="tasks">
+    <li><b>Turn sunset into night</b><p>In <code>config.js</code>, find <code>air</code> for stage 4. Make <code>light</code> pale blue, lower <code>power</code>, and darken <code>fog</code> and <code>haze</code>.</p></li>
+    <li><b>Break the flat look of stage 1</b><p>In <code>sim.js</code>, <code>computeStageCamera</code> gives stage 1 a lens of <code>25.5</code>. Try <code>60</code> and see why the narrow lens matters.</p></li>
+    <li><b>Design your own wave</b><p>In <code>sim.js</code>, copy one <code>add('interceptor', …)</code> line in <code>_spawnWave</code>. Change its position and <code>pattern</code>.</p></li>
+    <li><b>Add a harder level</b><p>In <code>config.js</code>, copy the <code>hard</code> entry in <code>DIFFICULTIES</code>, rename it and raise its numbers. The menu shows it by itself.</p></li>
+    <li><b>Bigger bangs</b><p>In <code>fx.js</code>, <code>explode</code> builds every blast from <code>size</code>. Multiply it by two at the top of the function.</p></li>
+  </ol>
+  <p class="end"><a class="go" href="../">Play Aerial Combat</a></p>
+</section>
+</main>
+<script type="module" src="tutorial.js"></script>
+</body>
+</html>

@@ -14,33 +14,40 @@
       description:
         "Choose AMD, Intel, NVIDIA or TSMC in a 1990s CPS-2 style 2D fighting game with 116 pixel-art sprite sheets across four stages. Fight the Arcade Ladder, challenge the CPU, train with hitbox overlays, or play 2P local.",
       playUrl: "turbo-edition/",
-      secondaryActions: [],
-      mediaHeading: "Fighter Sprite Sheets",
+      secondaryActions: [
+        { label: "How it's made", href: "turbo-edition/tutorial/" }
+      ],
+      mediaHeading: "Screenshots",
       screenshots: [
         {
-          src: "turbo-edition/assets/cover.jpg",
-          label: "Foundry Clash Key Art",
-          alt: "AMD and NVIDIA clash in a semiconductor foundry arena while Intel channels crystalline blue energy and TSMC launches a glowing silicon wafer disc."
+          src: "turbo-edition/assets/screenshots/title-screen.jpg",
+          label: "Arcade Title Screen",
+          alt: "Silicon Wars: Turbo Edition CPS-2 arcade title screen with 1P Arcade, VS CPU, 2P Versus, and Training modes."
         },
         {
-          src: "turbo-edition/contact_sheets/amd_arcade_attacks_contact_sheet.png",
-          label: "AMD · Attack Moveset",
-          alt: "Pixel-art arcade attack sprite contact sheet for AMD showing punches, kicks, chiplet toss, and Threadripper Flurry."
+          src: "turbo-edition/assets/screenshots/character-select.jpg",
+          label: "SF2 Character Select",
+          alt: "Street Fighter II style character selection screen with Pacific foundry map, 2x2 portrait grid, and live 1P/2P color previews."
         },
         {
-          src: "turbo-edition/contact_sheets/intel_arcade_attacks_contact_sheet.png",
-          label: "Intel · Attack Moveset",
-          alt: "Pixel-art arcade attack sprite contact sheet for Intel showing crystalline strikes and special moves."
+          src: "turbo-edition/assets/screenshots/foundry-clash.jpg",
+          label: "Austin Lone Star Clash",
+          alt: "AMD lands a 4-hit Ryzen Cross counter-hit against NVIDIA inside the Austin Lone Star arena while Arm and Qualcomm cheer."
         },
         {
-          src: "turbo-edition/contact_sheets/nvidia_arcade_attacks_contact_sheet.png",
-          label: "NVIDIA · Attack Moveset",
-          alt: "Pixel-art arcade attack sprite contact sheet for NVIDIA showing emerald lightning kicks and specials."
+          src: "turbo-edition/assets/screenshots/mirror-2p-colors.jpg",
+          label: "2P Palette Swap Mirror",
+          alt: "1P Crimson AMD versus code-recolored 2P Green AMD trading red and green chiplet projectiles in Emerald Core."
         },
         {
-          src: "turbo-edition/contact_sheets/tsmc_arcade_attacks_contact_sheet.png",
-          label: "TSMC · Attack Moveset",
-          alt: "Pixel-art arcade attack sprite contact sheet for TSMC showing glowing silicon wafer disc attacks."
+          src: "turbo-edition/assets/screenshots/hsinchu-2p-duel.jpg",
+          label: "Hsinchu Fab · 2P Colors",
+          alt: "2P Solar Yellow Intel clashes with 2P Obsidian Black TSMC firing projectiles across the Hsinchu Cleanroom Fab."
+        },
+        {
+          src: "turbo-edition/assets/screenshots/training-hitboxes.jpg",
+          label: "Training & Hitbox Overlay",
+          alt: "2P Crimson NVIDIA testing a heavy kick against Intel in Blue Citadel with live red hitbox and green hurtbox overlays."
         }
       ]
     },
@@ -107,6 +114,7 @@
       playUrl: "cyber-circuit/",
       secondaryActions: [
         { label: "3D Garage", href: "cyber-circuit/garage/" },
+        { label: "How it's made", href: "cyber-circuit/tutorial/" },
         { label: "Key Art", href: "../artwork/key-art/#cyber-circuit-gp" }
       ],
       mediaHeading: "Screenshots",
@@ -130,6 +138,63 @@
           src: "cyber-circuit/drivers.jpg",
           label: "Driver Selection",
           alt: "Cyber Circuit driver selection with AMD and the red AX-02 Redstone."
+        }
+      ]
+    },
+    {
+      id: "overclock-versus",
+      titleLine1: "Overclock",
+      titleLine2: "Versus",
+      shortTitle: "Overclock Versus",
+      genre: "2 on 2 Mecha Arena",
+      accent: "#ff8a3d",
+      accentGlow: "rgba(255, 138, 61, 0.42)",
+      cover: "overclock-versus/assets/cover.webp",
+      coverAlt: "The four mechs face the viewer in a green city at night: AMD leaps with two glowing katanas, Intel aims a rifle, NVIDIA and TSMC stand behind them.",
+      specs: ["4 Mechs", "4 Arenas + Boss", "WebGL 2", "Keyboard, Gamepad & Touch"],
+      description:
+        "Pilot the giant robot of AMD, Intel, NVIDIA or TSMC in two-on-two arena battles. Boost, step out of homing shots, chain melee hits and overclock for the finisher before your team's 6000 cost runs out.",
+      playUrl: "overclock-versus/",
+      secondaryActions: [
+        { label: "Hangar", href: "overclock-versus/hangar/" },
+        { label: "How it's built", href: "overclock-versus/hangar/?view=build" }
+      ],
+      mediaHeading: "Screenshots",
+      screenshots: [
+        {
+          src: "overclock-versus/assets/shots/citadel.webp",
+          label: "Sapphire Citadel",
+          alt: "Intel's Blue Empress hits AMD's Crimson Challenger in front of blue castle towers."
+        },
+        {
+          src: "overclock-versus/assets/shots/foundry.webp",
+          label: "Redstone Foundry",
+          alt: "AMD's Crimson Challenger overclocks while chasing TSMC's Quiet Queenmaker through a red canyon foundry."
+        },
+        {
+          src: "overclock-versus/assets/shots/datacenter.webp",
+          label: "Emerald Core",
+          alt: "NVIDIA's Emerald Queen swings its green blade in a night city of server blocks."
+        },
+        {
+          src: "overclock-versus/assets/shots/colossus.webp",
+          label: "Final Round · Colossus",
+          alt: "TSMC and AMD fight a giant green NVIDIA mech in the last arcade round."
+        },
+        {
+          src: "overclock-versus/assets/shots/select.webp",
+          label: "Frame selection",
+          alt: "Frame selection with AMD's Crimson Challenger, its stats and its weapons."
+        },
+        {
+          src: "overclock-versus/assets/shots/hangar.webp",
+          label: "Hangar",
+          alt: "Intel's Blue Empress in the hangar with its armour pulled apart so the inner frame shows."
+        },
+        {
+          src: "overclock-versus/assets/shots/build.webp",
+          label: "Hangar · How it is built",
+          alt: "The texture step of the build: paint climbs up Intel's grey mech beside its unfolded paint sheet."
         }
       ]
     }

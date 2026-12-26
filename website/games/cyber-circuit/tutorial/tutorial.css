@@ -1,0 +1,30 @@
+/* The page is laid out by the Aerial Combat tutorial's stylesheet. This one adds the racing colours. */
+:root{--line:#3d3266;--soft:#c5bce0;--ink:#120c2b}
+body{background:#150f33}
+header{background:#0f0a26}
+code{background:#2a2152}
+pre{background:#0f0a26;color:#e9e2ff}
+pre i{color:#a598cf}
+figcaption{background:#0f0a26d8}
+.bar>button{background:#271d50;border-color:#8d7dc0}
+.screen{background:#1d1542}
+#steps button{background:#211946;color:#a99fce;border-left-color:#3d3266}
+#steps .on{background:#35286a}
+.facts p,.note,.intro p{color:#e6dffa}
+
+.topics{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:12px}
+.topics button{display:flex;align-items:center;gap:12px;min-height:72px;padding:8px 14px;text-align:left;font-weight:650;line-height:1.2;border:2px solid #ffffff2b;border-radius:8px;background:#211946}
+.topics svg{flex:none;width:46px;height:46px}
+.topics button:hover{border-color:#fff}
+.topics button[aria-pressed=true]{border-color:var(--yellow);background:#35286a}
+#dialName{white-space:nowrap}
+.bar output{min-width:5.4em}
+.shots button{width:92px;font-size:0}
+
+@media(max-width:900px){
+  .topics{gap:5px}
+  .topics button{flex-direction:column;justify-content:center;text-align:center;gap:4px;padding:6px 2px;font-size:13px}
+  .topics svg{width:36px;height:36px}
+  #steps button{border-bottom-color:#3d3266}
+}
+@media(max-width:480px){.bar label{flex-wrap:wrap;gap:2px 12px}.bar label output{margin-left:auto;text-align:right}.bar label input{order:3;flex:1 0 100%}}

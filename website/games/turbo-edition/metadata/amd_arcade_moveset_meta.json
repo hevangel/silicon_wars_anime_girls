@@ -1,0 +1,457 @@
+{
+  "character": "amd",
+  "title": "The Crimson Challenger",
+  "style": "pixel_arcade_sf2",
+  "total_sheets": 29,
+  "total_frames": 116,
+  "frame_width": 128,
+  "frame_height": 160,
+  "baseline_y": 152,
+  "alpha_values": [
+    0,
+    255
+  ],
+  "color_count": 24,
+  "palette": [
+    "#494042",
+    "#43393C",
+    "#6E181F",
+    "#1B1516",
+    "#281E24",
+    "#2C2429",
+    "#431517",
+    "#11090A",
+    "#FBD0AE",
+    "#363030",
+    "#851B24",
+    "#BF3136",
+    "#D03337",
+    "#E3886E",
+    "#282326",
+    "#1F1E1C",
+    "#A32129",
+    "#6B4E44",
+    "#48393C",
+    "#C84945",
+    "#843230",
+    "#A27A5E",
+    "#F0BE99",
+    "#372627"
+  ],
+  "animations": {
+    "amd_arcade_walk_back_sheet": {
+      "filename": "amd_arcade_walk_back_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "BACK 1 (Step Back)",
+        "BACK 2 (Shuffle)",
+        "BACK 3 (Step Back)",
+        "BACK 4 (Shuffle)"
+      ]
+    },
+    "amd_arcade_backdash_sheet": {
+      "filename": "amd_arcade_backdash_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "BDASH 1 (Push)",
+        "BDASH 2 (Air Hop)",
+        "BDASH 3 (Slide)",
+        "BDASH 4 (Brake)"
+      ]
+    },
+    "amd_arcade_fwd_dash_sheet": {
+      "filename": "amd_arcade_fwd_dash_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "FDASH 1 (Coil)",
+        "FDASH 2 (Burst)",
+        "FDASH 3 (Skid)",
+        "FDASH 4 (Guard)"
+      ]
+    },
+    "amd_arcade_diag_jump_sheet": {
+      "filename": "amd_arcade_diag_jump_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "DJUMP 1 (Launch)",
+        "DJUMP 2 (Tuck)",
+        "DJUMP 3 (Flip)",
+        "DJUMP 4 (Land Prep)"
+      ]
+    },
+    "amd_arcade_land_turn_sheet": {
+      "filename": "amd_arcade_land_turn_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "LAND 1 (Squash)",
+        "LAND 2 (Rebound)",
+        "TURN 1 (Stand)",
+        "TURN 2 (Crouch)"
+      ]
+    },
+    "amd_arcade_block_sheet": {
+      "filename": "amd_arcade_block_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "SBLOCK 1 (Guard)",
+        "SBLOCK 2 (Recoil)",
+        "CBLOCK 1 (Guard)",
+        "CBLOCK 2 (Recoil)"
+      ]
+    },
+    "amd_arcade_hitstun_sheet": {
+      "filename": "amd_arcade_hitstun_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "SHIT 1 (Light)",
+        "SHIT 2 (Heavy)",
+        "CHIT 1 (Light)",
+        "CHIT 2 (Heavy)"
+      ]
+    },
+    "amd_arcade_knockdown_sheet": {
+      "filename": "amd_arcade_knockdown_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "KD 1 (Launch)",
+        "KD 2 (Fall)",
+        "KD 3 (Bounce)",
+        "KD 4 (Down)"
+      ]
+    },
+    "amd_arcade_getup_sheet": {
+      "filename": "amd_arcade_getup_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "GETUP 1 (Elbow)",
+        "GETUP 2 (Knee)",
+        "GETUP 3 (Rise)",
+        "GETUP 4 (Guard)"
+      ]
+    },
+    "amd_arcade_intro_sheet": {
+      "filename": "amd_arcade_intro_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "INTRO 1 (Phones)",
+        "INTRO 2 (Hair)",
+        "INTRO 3 (Gloves)",
+        "INTRO 4 (Stance)"
+      ]
+    },
+    "amd_arcade_victory_sheet": {
+      "filename": "amd_arcade_victory_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "WIN 1 (Fist Pump)",
+        "WIN 2 (Chiplet)",
+        "WIN 3 (Hair)",
+        "WIN 4 (Point)"
+      ]
+    },
+    "amd_arcade_taunt_sheet": {
+      "filename": "amd_arcade_taunt_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "TAUNT 1 (Cocky)",
+        "TAUNT 2 (Beckon)",
+        "TAUNT 3 (Shrug)",
+        "TAUNT 4 (Guard)"
+      ]
+    },
+    "amd_arcade_ko_sheet": {
+      "filename": "amd_arcade_ko_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "frame_names": [
+        "KO 1 (Stagger)",
+        "KO 2 (Knees)",
+        "KO 3 (Fall)",
+        "KO 4 (Down)"
+      ]
+    },
+    "amd_arcade_idle_sheet": {
+      "filename": "amd_arcade_idle_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152
+    },
+    "amd_arcade_walk_sheet": {
+      "filename": "amd_arcade_walk_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152
+    },
+    "amd_arcade_run_sheet": {
+      "filename": "amd_arcade_run_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152
+    },
+    "amd_arcade_crouch_sheet": {
+      "filename": "amd_arcade_crouch_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152
+    },
+    "amd_arcade_jump_sheet": {
+      "filename": "amd_arcade_jump_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152
+    },
+    "amd_arcade_light_punch_sheet": {
+      "filename": "amd_arcade_light_punch_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "category": "attack",
+      "frame_names": [
+        "LP 1 (Guard)",
+        "LP 2 (Snap)",
+        "LP 3 (Extend)",
+        "LP 4 (Retract)"
+      ]
+    },
+    "amd_arcade_heavy_punch_sheet": {
+      "filename": "amd_arcade_heavy_punch_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "category": "attack",
+      "frame_names": [
+        "HP 1 (Coil)",
+        "HP 2 (Lunge)",
+        "HP 3 (Cross)",
+        "HP 4 (Recover)"
+      ]
+    },
+    "amd_arcade_light_kick_sheet": {
+      "filename": "amd_arcade_light_kick_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "category": "attack",
+      "frame_names": [
+        "LK 1 (Raise)",
+        "LK 2 (Snap)",
+        "LK 3 (Extend)",
+        "LK 4 (Retract)"
+      ]
+    },
+    "amd_arcade_heavy_kick_sheet": {
+      "filename": "amd_arcade_heavy_kick_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "category": "attack",
+      "frame_names": [
+        "HK 1 (Pivot)",
+        "HK 2 (Chamber)",
+        "HK 3 (Roundhouse)",
+        "HK 4 (Plant)"
+      ]
+    },
+    "amd_arcade_low_sweep_sheet": {
+      "filename": "amd_arcade_low_sweep_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "category": "attack",
+      "frame_names": [
+        "SWEEP 1 (Coil)",
+        "SWEEP 2 (Slide)",
+        "SWEEP 3 (Extend)",
+        "SWEEP 4 (Tuck)"
+      ]
+    },
+    "amd_arcade_jump_attack_sheet": {
+      "filename": "amd_arcade_jump_attack_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "category": "attack",
+      "frame_names": [
+        "JATK 1 (Tuck)",
+        "JATK 2 (Aim)",
+        "JATK 3 (Dive Kick)",
+        "JATK 4 (Land Prep)"
+      ]
+    },
+    "amd_arcade_chiplet_toss_sheet": {
+      "filename": "amd_arcade_chiplet_toss_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "category": "attack",
+      "frame_names": [
+        "TOSS 1 (Draw Chip)",
+        "TOSS 2 (Whip)",
+        "TOSS 3 (Release)",
+        "TOSS 4 (Guard)"
+      ]
+    },
+    "amd_arcade_clock_boost_upper_sheet": {
+      "filename": "amd_arcade_clock_boost_upper_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "category": "attack",
+      "frame_names": [
+        "UPPER 1 (Coil)",
+        "UPPER 2 (Launch)",
+        "UPPER 3 (Peak)",
+        "UPPER 4 (Fall)"
+      ]
+    },
+    "amd_arcade_overdrive_rush_kick_sheet": {
+      "filename": "amd_arcade_overdrive_rush_kick_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "category": "attack",
+      "frame_names": [
+        "RUSH 1 (Sprint)",
+        "RUSH 2 (Launch)",
+        "RUSH 3 (Slide)",
+        "RUSH 4 (Brake)"
+      ]
+    },
+    "amd_arcade_threadripper_flurry_sheet": {
+      "filename": "amd_arcade_threadripper_flurry_sheet.png",
+      "frame_size": [
+        128,
+        160
+      ],
+      "frames": 4,
+      "baseline_y": 152,
+      "category": "attack",
+      "frame_names": [
+        "SUPER 1 (Charge)",
+        "SUPER 2 (Barrage)",
+        "SUPER 3 (Hook)",
+        "SUPER 4 (Haymaker)"
+      ]
+    }
+  },
+  "projectile": {
+    "filename": "amd_arcade_chiplet_projectile_sheet.png",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frames": 4,
+    "frame_names": [
+      "CHIP 0\u00b0",
+      "CHIP 45\u00b0",
+      "CHIP 90\u00b0",
+      "CHIP 135\u00b0"
+    ]
+  }
+}

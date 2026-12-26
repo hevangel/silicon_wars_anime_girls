@@ -1,0 +1,285 @@
+{
+  "character": "nvidia",
+  "title": "The Emerald Queen",
+  "style": "pixel_arcade_sf2",
+  "cell_size": [
+    128,
+    160
+  ],
+  "sheet_size": [
+    512,
+    160
+  ],
+  "baseline_y": 152,
+  "palette_count": 24,
+  "palette": [
+    "#F9DDC4",
+    "#B5FF7A",
+    "#F7CAAA",
+    "#BEDA8A",
+    "#F0BB9D",
+    "#76FF33",
+    "#8EC75F",
+    "#C8A048",
+    "#D38D75",
+    "#A0A26D",
+    "#A08875",
+    "#8C6C60",
+    "#4E7B3E",
+    "#4B5947",
+    "#554A45",
+    "#454646",
+    "#3D413E",
+    "#3A3636",
+    "#243623",
+    "#352A28",
+    "#27282A",
+    "#242426",
+    "#1D1D1D",
+    "#0F0D0D"
+  ],
+  "total_sheets": 29,
+  "total_frames": 116,
+  "animations": {
+    "idle": {
+      "label": "Idle",
+      "filename": "nvidia_arcade_idle_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "category": "core"
+    },
+    "walk": {
+      "label": "Walk",
+      "filename": "nvidia_arcade_walk_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "category": "core"
+    },
+    "run": {
+      "label": "Run",
+      "filename": "nvidia_arcade_run_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": true,
+      "category": "core"
+    },
+    "crouch": {
+      "label": "Crouch",
+      "filename": "nvidia_arcade_crouch_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "core"
+    },
+    "jump": {
+      "label": "Jump",
+      "filename": "nvidia_arcade_jump_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "category": "core"
+    },
+    "walk_back": {
+      "label": "Walk Back",
+      "filename": "nvidia_arcade_walk_back_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "category": "movement"
+    },
+    "backdash": {
+      "label": "Backdash",
+      "filename": "nvidia_arcade_backdash_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "movement"
+    },
+    "fwd_dash": {
+      "label": "Fwd Dash",
+      "filename": "nvidia_arcade_fwd_dash_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "movement"
+    },
+    "diag_jump": {
+      "label": "Diag Jump",
+      "filename": "nvidia_arcade_diag_jump_sheet.png",
+      "frames": 4,
+      "fps": 9,
+      "loop": false,
+      "category": "movement"
+    },
+    "land_turn": {
+      "label": "Land & Turn",
+      "filename": "nvidia_arcade_land_turn_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "category": "movement"
+    },
+    "block": {
+      "label": "Block",
+      "filename": "nvidia_arcade_block_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "defensive"
+    },
+    "hitstun": {
+      "label": "Hitstun",
+      "filename": "nvidia_arcade_hitstun_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "category": "defensive"
+    },
+    "knockdown": {
+      "label": "Knockdown",
+      "filename": "nvidia_arcade_knockdown_sheet.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "category": "defensive"
+    },
+    "getup": {
+      "label": "Get-Up",
+      "filename": "nvidia_arcade_getup_sheet.png",
+      "frames": 4,
+      "fps": 7,
+      "loop": false,
+      "category": "defensive"
+    },
+    "intro": {
+      "label": "Intro",
+      "filename": "nvidia_arcade_intro_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "polish"
+    },
+    "victory": {
+      "label": "Victory",
+      "filename": "nvidia_arcade_victory_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "polish"
+    },
+    "taunt": {
+      "label": "Taunt",
+      "filename": "nvidia_arcade_taunt_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "polish"
+    },
+    "ko": {
+      "label": "KO / Defeat",
+      "filename": "nvidia_arcade_ko_sheet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "category": "polish"
+    },
+    "light_punch": {
+      "label": "CUDA Jab (LP)",
+      "filename": "nvidia_arcade_light_punch_sheet.png",
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "category": "normal"
+    },
+    "heavy_punch": {
+      "label": "Tensor Haymaker (HP)",
+      "filename": "nvidia_arcade_heavy_punch_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "normal"
+    },
+    "light_kick": {
+      "label": "Ray-Step Kick (LK)",
+      "filename": "nvidia_arcade_light_kick_sheet.png",
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "category": "normal"
+    },
+    "heavy_kick": {
+      "label": "RTX Roundhouse (HK)",
+      "filename": "nvidia_arcade_heavy_kick_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "normal"
+    },
+    "low_sweep": {
+      "label": "Shader Sweep (Low)",
+      "filename": "nvidia_arcade_low_sweep_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "normal"
+    },
+    "jump_attack": {
+      "label": "Diving Boot (Air)",
+      "filename": "nvidia_arcade_jump_attack_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "normal"
+    },
+    "ray_trace_shot": {
+      "label": "Ray-Trace Shot (Spec)",
+      "filename": "nvidia_arcade_ray_trace_shot_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "special"
+    },
+    "dlss_upper": {
+      "label": "DLSS Upper (Anti-Air)",
+      "filename": "nvidia_arcade_dlss_upper_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "special"
+    },
+    "tensor_lariat": {
+      "label": "Tensor Rush (Blitz)",
+      "filename": "nvidia_arcade_tensor_lariat_sheet.png",
+      "frames": 4,
+      "fps": 11,
+      "loop": false,
+      "category": "special"
+    },
+    "blackwell_overdrive": {
+      "label": "Blackwell Overdrive",
+      "filename": "nvidia_arcade_blackwell_overdrive_sheet.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "category": "super"
+    },
+    "ray_projectile": {
+      "label": "Ray-Trace Core",
+      "filename": "nvidia_arcade_ray_projectile_sheet.png",
+      "frames": 4,
+      "fps": 14,
+      "loop": true,
+      "category": "projectile",
+      "cell_size": [
+        32,
+        32
+      ],
+      "sheet_size": [
+        128,
+        32
+      ]
+    }
+  }
+}

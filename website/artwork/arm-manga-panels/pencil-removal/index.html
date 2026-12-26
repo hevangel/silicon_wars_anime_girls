@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ARM manga panels: pencil removal, before and after</title>
+<style>
+  body { font: 15px system-ui, sans-serif; margin: 1.5rem; background: #f4f5f8; color: #111; }
+  section { margin-bottom: 2rem; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+  figure { margin: 0; }
+  img { width: 100%; height: auto; display: block; border: 1px solid #ccc; }
+  @media (max-width: 700px) { .pair { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<h1>Pencil removal: before (left) and after (right)</h1>
+<p><a href="../">Back to the gallery</a>. "After" is what the gallery shows. Each full Gemini redraw is linked for comparison.</p>
+<div id="list"></div>
+<script>
+  const rows = [
+    ["Reference sheet (colour original, manga before pencil removal)", "../../../../characters/arm/character_sheet.png", "before/reference-sheet-manga.webp"],
+    ["Reference sheet (manga, pencil removed)", "before/reference-sheet-manga.webp", "../images/reference-sheet-manga.webp", "gemini/reference-sheet-manga.webp"],
+  ];
+  for (let i = 1; i <= 36; i++) {
+    const f = `panel-${String(i).padStart(2, "0")}.webp`;
+    const edited = i !== 19 && i !== 28;
+    rows.push([`Panel ${i}${edited ? "" : " (no pencil visible, unchanged)"}`, `before/${f}`, `../images/${f}`, edited ? `gemini/${f}` : null]);
+  }
+  document.getElementById("list").innerHTML = rows.map(([t, a, b, g]) => `
+    <section><h2>${t}</h2>${g ? `<p><a href="${g}">Full Gemini redraw</a></p>` : ""}
+      <div class="pair">
+        <figure><a href="${a}"><img loading="lazy" src="${a}" alt="${t}, before"></a></figure>
+        <figure><a href="${b}"><img loading="lazy" src="${b}" alt="${t}, after"></a></figure>
+      </div></section>`).join("");
+</script>
+</body>
+</html>
