@@ -6,4 +6,5 @@ tmp/
 /scratchpad/
 __pycache__/
 *.py[cod]
+/videos/
 
