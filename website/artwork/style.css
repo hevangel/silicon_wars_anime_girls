@@ -22,17 +22,27 @@ p { max-width: 40rem; }
 .kicker { margin: 0 0 1.5rem; }
 .introduction { display: flex; align-items: end; justify-content: space-between; gap: 2rem; padding-bottom: 3rem; border-bottom: 1px solid #c9c9bf; }
 .introduction > p { max-width: 21rem; color: #62645d; margin-bottom: 0; }
-.works { display: grid; gap: 4rem; margin-top: 3rem; }
-.work--key-art { width: 100%; max-width: 48rem; }
+.works {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: 2.25rem 1.75rem;
+  margin-top: 2.5rem;
+  align-items: start;
+}
+.works > article { min-width: 0; max-width: none; width: 100%; }
+.works > article:first-child { grid-column: 1 / -1; }
 .work-link { display: block; text-decoration: none; }
-.work-image { overflow: hidden; background: #fff; }
-.work-image img { display: block; width: 100%; height: auto; transition: transform .4s; }
-.work-image--walk { height: clamp(13rem, 30vw, 28rem); display: flex; align-items: center; justify-content: center; }
+.work-image { overflow: hidden; background: #fff; border: 1px solid #deded7; }
+.works > article:not(:first-child) .work-image { aspect-ratio: 4 / 3; }
+.work-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 15%; transition: transform .4s; }
+.work-image--walk { height: clamp(8rem, 15vw, 13rem); display: flex; align-items: center; justify-content: center; }
 .work-image--walk img { width: 100%; max-width: none; height: 100%; object-fit: cover; object-position: center; }
-.work-link:hover .work-image img { transform: scale(1.015); }
-.work-caption { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1.2rem; }
-.work-type { color: #62645d; margin: 0 0 .5rem; }
-.work-arrow { font-size: 2rem; }
+.work-link:hover .work-image img { transform: scale(1.02); }
+.work-caption { display: flex; align-items: start; justify-content: space-between; gap: .75rem; padding-top: .75rem; }
+.works .work-caption h2 { font-size: clamp(1.1rem, 1.45vw, 1.35rem); line-height: 1.2; letter-spacing: -.02em; }
+.works > article:first-child .work-caption h2 { font-size: clamp(1.4rem, 2.2vw, 2rem); }
+.work-type { color: #62645d; margin: 0 0 .3rem; }
+.work-arrow { font-size: 1.25rem; line-height: 1.1; flex-shrink: 0; }
 .back-link { display: inline-block; margin-bottom: 2.5rem; font-size: .8rem; }
 .piece-header { margin-bottom: 3rem; }
 .piece-header h1 { font-size: clamp(3rem, 7vw, 6rem); }
@@ -60,25 +70,9 @@ button:hover { background: #f4f2ec; }
 .stage-page .piece-header p:last-child, .stage-page figcaption, .stage-page footer { color: #b8adc8; }
 .stage-page .piece-footer, .stage-page footer { border-color: #3c314e; }
 .stage-page .piece-image { box-shadow: 0 1rem 6rem #a63cff15; }
-.work--painting-styles { max-width: 38rem; }
-.work--tsmc-styles { max-width: 38rem; }
-.work--tsmc-motion, .work--tsmc-storytelling, .work--tsmc-seeing { max-width: 48rem; }
-.work--tsmc-seeing .work-image { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.work--arm-styles { max-width: 38rem; }
-.work-image--painting-styles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.work--broadcom-styles { max-width: 38rem; }
-.work--grok-qc,
-.work--apple-poses,
-.work--mistral-poses,
-.work--google-poses,
-.work--huggingface-64-poses,
-.work--marvell-108-angles,
-.work--oracle-hair-styles,
-.work--amd-body-focus,
-.work--arm-manga-panels,
-.work--intel-sitting-poses,
-.work--nvidia-amd-compositions,
-.work--samsung-compositions { max-width: 38rem; }
+.work-image--painting-styles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: 100%; }
+.work-image--painting-styles img { width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: center 15%; }
+.work--tsmc-seeing .work-image { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: 100%; }
 .painting-styles-page { --style-column-gap: clamp(.75rem, 3vw, 1.5rem); }
 .painting-styles-page .piece-header { max-width: 65rem; }
 .painting-styles-page .style-jump { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; font-size: .9rem; }

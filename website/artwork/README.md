@@ -67,4 +67,12 @@ video-game eras from NES to PS5 ray tracing.
 
 `nvidia-amd-compositions/` is a 27-panel framing and staging study across three 9-panel sheets (Standing Dialogue, Dialogue Experimental, and Walking), adapted from [@G8k9jrh5T580304](https://x.com/G8k9jrh5T580304/status/2135310626843144330) (`library/g8k9jrh5t580304-composition-grids/`). Every panel was generated via Gemini Web (`aao web image gemini`) in short chat batches with logo-free working copies of [`characters/nvidia/character_sheet.png`](../../characters/nvidia/character_sheet.png) and [`characters/amd/character_sheet.png`](../../characters/amd/character_sheet.png) plus the cropped mannequin composition guide attached on every turn.
 
+## Huawei 20 subtle allures
+
+`huawei-subtle-allures/` is a 20-page vertical 4-panel off-duty anthology adapted from [@comback_nao6](https://x.com/comback_nao6/status/2135300561235050717) (`library/comback-nao6-20-subtle-allures/`). Before generating the 20 themes, an off-duty ivory-cream, scarlet, black, and gold wardrobe reference (`images/ref-huawei-offduty.webp`) was pre-generated from a logo-free crop of [`characters/huawei/expressions.png`](../../characters/huawei/expressions.png) and attached on every turn across 4-image Gemini Web chats.
+
+## Microsoft 120 design verbalization terms
+
+`microsoft-design-120/` demonstrates all 120 AI graphic-design verbalization terms across 12 categories from [@kawai_design](https://x.com/kawai_design/status/2135352156127707452) (`library/kawai-design-120-terms/glossary.en.md`). Each category contrasts one **Vague** baseline poster against two non-contradictory **Concrete A** and **Concrete B** examples (36 plates total, covering terms `001`–`120`) alongside a full 10-term lookup table tagging which concrete image demonstrates each term. Generated via Gemini Web (`aao web image gemini`) in 3-plate per-category chats with a logo-free working copy of [`characters/microsoft/character_sheet.png`](../../characters/microsoft/character_sheet.png) attached on every turn.
+
 To add work, create a directory with an `index.html`, add an index entry with descriptive alt text, and record its source here. Keep page-specific styles scoped to a body class in `style.css` (or a separate stylesheet).

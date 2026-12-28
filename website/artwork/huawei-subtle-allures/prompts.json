@@ -1,0 +1,166 @@
+{
+  "character": "huawei",
+  "offduty_ref_prompt": "Generate an image. One reference headshot is attached showing the exact face, amber-gold eyes, smiling expression, near-black hair with scarlet streaks, ornate high bun, phoenix-feather hair pin, small pink flower, red tassels, and gold earrings of a woman in her late twenties. Keep her face, hair color, scarlet streaks, eyes, earrings, and hair ornament 100% faithful to the attached image. Design a refined, elegant off-duty modern casual outfit matching her scarlet, black, and gold palette in a soft sunlit Japanese slice-of-life anime illustration style: an ivory-cream ribbed knit turtleneck sweater tucked into a tailored high-waisted black midi skirt with a slim gold-buckled belt, sheer black tights, and chic black ankle boots; a scarlet cashmere cardigan draped casually over her shoulders. Full-body standing character reference sheet pose on a clean warm-cream studio background with gentle natural daylight and soft shadows, plus a close-up smiling bust portrait inset on the right. Clean delicate anime linework, warm pastel cel shading. No text, labels, watermarks, logos, or brand emblems.",
+  "themes": [
+    {
+      "id": 1,
+      "slug": "theme-01-feet",
+      "title": "Bare Feet",
+      "label_ja": "足フェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels in soft sunlit white bedroom linen near a green potted plant, featuring the woman in her off-duty ivory-cream and scarlet-black loungewear: (1) close-up of poised bare toes with one amber-gold eye peeking playfully behind; (2) sunlit close-up of her heel and arch resting on rumpled white sheets; (3) close-up of slightly curled soles and toes; (4) wider shot of her smiling warmly behind both raised bare feet."
+    },
+    {
+      "id": 2,
+      "slug": "theme-02-legs",
+      "title": "Leg Lines",
+      "label_ja": "脚フェチ",
+      "layout": "4 side-by-side vertical column panels, 9:16 vertical portrait",
+      "scene": "Four side-by-side vertical column panels against a warm cream sparkle backdrop, featuring the woman in her off-duty ivory blouse, tailored black mini/knee skirt, and classic nude heels (cardigan draped neatly): (1) front leg contour crop below the skirt hem; (2) slight three-quarter bend showing the knee line; (3) side profile of one leg extending smoothly into the beige heel; (4) full-body front view of her smiling warmly and poised."
+    },
+    {
+      "id": 3,
+      "slug": "theme-03-tights",
+      "title": "Black Tights",
+      "label_ja": "パンストフェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels in warm cozy indoor light, featuring the woman in her off-duty black ribbed knit sweater, tailored dark skirt, and sheer black tights: (1) close-up of legs crossed in sheer black tights with soft sheen; (2) her slender finger playfully pointing at a tiny snag on the thigh fabric; (3) side close-up of her sheer-clad foot stretched gracefully; (4) her smiling cheerfully hugging her knees."
+    },
+    {
+      "id": 4,
+      "slug": "theme-04-overknee",
+      "title": "Over-Knee Socks",
+      "label_ja": "ニーソフェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels with soft pastel sparkles, featuring the woman in her off-duty cream knit sweater, pleated charcoal skirt, and crisp white over-the-knee socks: (1) both hands pulling the white over-knee socks smoothly upward; (2) close-up of the skirt hem framing the clean band above the knees; (3) fingers adjusting the ribbed sock cuff neatly; (4) smiling warmly hugging her knees."
+    },
+    {
+      "id": 5,
+      "slug": "theme-05-hands",
+      "title": "Hands & Nails",
+      "label_ja": "手フェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels with warm golden bokeh, featuring the woman in her off-duty ivory-cream knit sweater: (1) manicured fingers with delicate scarlet-and-gold plum blossom nail art held gently near one amber-gold eye; (2) dappled sunlight falling across the back of her slender hand near her smiling cheek; (3) macro close-up of the delicate floral nail art and gold flecks; (4) radiant smile framing her face with both palms resting lightly on her cheeks."
+    },
+    {
+      "id": 6,
+      "slug": "theme-06-back",
+      "title": "Back & Waist Line",
+      "label_ja": "後ろ姿フェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels in soft warm light, featuring the woman in her fitted cream-ivory ribbed knit turtleneck and black skirt: (1) upper back view with her long scarlet-streaked dark hair drifting across her shoulders; (2) closer view of her neat waist silhouette in warm sunlight; (3) glancing back over her shoulder with a poised, knowing smile; (4) cheerful bright laugh looking back over her shoulder."
+    },
+    {
+      "id": 7,
+      "slug": "theme-07-hair",
+      "title": "Swaying Hair",
+      "label_ja": "髪フェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels with soft warm-scarlet and gold sparkles, featuring the woman in her off-duty outfit: (1) smiling close-up with her long scarlet-streaked dark hair swaying outward; (2) dramatic sunlit close-up of glossy dark and crimson hair strands flowing mid-motion; (3) hands gently adjusting her red tassel hair pin and high bun with a focused side glance; (4) joyful bright smile looking forward."
+    },
+    {
+      "id": 8,
+      "slug": "theme-08-glasses",
+      "title": "Glasses",
+      "label_ja": "メガネフェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels on a soft blush-cream sparkle backdrop, featuring the woman in her off-duty ivory knit sweater wearing sleek thin dark-rimmed glasses: (1) warm smiling close-up wearing the glasses; (2) fingers lightly pushing the corner of the frames upward with a clever poised glance; (3) slightly tilted thoughtful close-up catching soft reflections on the lenses; (4) bright radiant smile showing off her glasses."
+    },
+    {
+      "id": 9,
+      "slug": "theme-09-updo",
+      "title": "Tying Hair Up",
+      "label_ja": "腋フェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels in a bright sunlit room, featuring the woman wearing a modest cream ribbed sleeveless off-duty knit top: (1) cheerful smile with both arms lifted tying her long scarlet-streaked dark hair back into a neat high ponytail; (2) sunlit candid mid-gesture side framing of her raised arm and shoulder line; (3) shy blushing close-up tucking a loose strand behind her ear; (4) bright energetic smile with hair freshly gathered."
+    },
+    {
+      "id": 10,
+      "slug": "theme-10-scent",
+      "title": "Scent of Hair",
+      "label_ja": "匂いフェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels bathed in airy sunlight and floating pale cherry blossom petals, featuring the woman in her off-duty cream blouse: (1) dreamy gentle glance over her shoulder as her long scarlet-streaked dark hair sweeps across the frame; (2) profile close-up of glossy hair strands woven with drifting petals; (3) slender fingers brushing hair behind one ear with a serene half-smile; (4) bright wind-swept eyes-closed laugh."
+    },
+    {
+      "id": 11,
+      "slug": "theme-11-voice",
+      "title": "Whispering Voice",
+      "label_ja": "音声フェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels in soft warm-violet indoor studio lighting, featuring the woman in her off-duty cream ribbed turtleneck sweater: (1) close-up leaning toward a studio condenser microphone with parted lips; (2) serene eyes-closed side close-up wearing sleek black studio headphones; (3) hushed profile whispering gently beside the microphone with one hand near her cheek; (4) bright smile holding the microphone with headphones around her neck."
+    },
+    {
+      "id": 12,
+      "slug": "theme-12-nurse",
+      "title": "Nurse Uniform",
+      "label_ja": "ナースフェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels in soft airy clinic light, keeping her exact face, amber-gold eyes, scarlet-streaked dark hair, high bun, and phoenix pin while wearing a crisp white classic nurse dress with subtle scarlet trim and a silver stethoscope: (1) reassuring warm smile with stethoscope earpieces on; (2) close-up holding the polished steel stethoscope diaphragm toward the viewer; (3) attentive gentle smile adjusting an earpiece; (4) bright cheerful grin holding the stethoscope up."
+    },
+    {
+      "id": 13,
+      "slug": "theme-13-yukata",
+      "title": "Yukata",
+      "label_ja": "浴衣フェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels in warm late-afternoon golden light, keeping her exact face, amber-gold eyes, scarlet-streaked dark hair, high bun, and phoenix-feather pin while wearing an elegant cream-and-scarlet floral summer yukata with a gold-trimmed obi: (1) soft warm smile touching her cheek; (2) close-up of the neatly tied scarlet-and-cream decorative obi bow; (3) playful over-the-shoulder wink showing her nape and ornate bun; (4) lively happy wink ready for a summer festival."
+    },
+    {
+      "id": 14,
+      "slug": "theme-14-tickle",
+      "title": "Ticklish Reaction",
+      "label_ja": "くすぐりフェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels on a cozy sunlit bed in modest striped ivory-and-crimson cotton loungewear pajamas: (1) close-up of relaxed bare feet resting side-by-side; (2) a soft white feather gently brushing the arch of one foot with playful comic motion lines; (3) laughing heartily with eyes squeezed shut kicking lightly on the bed; (4) cheerful winking grin playfully pulling her ankles up."
+    },
+    {
+      "id": 15,
+      "slug": "theme-15-crossedlegs",
+      "title": "Crossing Legs",
+      "label_ja": "脚組みフェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels seated in a plush cream armchair, featuring the woman in her off-duty cream knit sweater, tailored black skirt, sheer black tights, and sleek black pumps: (1) calm confident smile starting to cross one leg over the other; (2) closer low-angle view of the crossed-leg line and poised knowing gaze; (3) mid-switch gracefully lifting a heeled shoe while crossing the opposite leg; (4) cheerful bright smile relaxing in the chair."
+    },
+    {
+      "id": 16,
+      "slug": "theme-16-collarbone",
+      "title": "Collarbone",
+      "label_ja": "鎖骨フェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels in soft morning sunlight wearing a modest open-collar ivory silk blouse: (1) delicate sunlit close-up of her collarbone and shoulder line; (2) close-up of a dainty gold plum-blossom pendant necklace resting along her collarbone; (3) blushing gentle smile pointing lightly toward her pendant; (4) bright joyful upward close-up smiling radiantly."
+    },
+    {
+      "id": 17,
+      "slug": "theme-17-ears",
+      "title": "Ears & Ear Pick",
+      "label_ja": "耳フェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels in serene warm pastel light, featuring the woman in her off-duty outfit: (1) playful winking close-up brushing her scarlet-streaked hair back to show one ear and gold earring; (2) gentle close-up holding a slender bamboo/gold ear pick carefully near her ear; (3) shy blushing profile glancing slightly aside; (4) bright cheerful smile holding the ear pick beside her cheek."
+    },
+    {
+      "id": 18,
+      "slug": "theme-18-skirt",
+      "title": "Above-the-Knee Skirt",
+      "label_ja": "膝上フェチ",
+      "layout": "2x2 four-panel grid, 9:16 vertical portrait",
+      "scene": "A 2x2 four-panel grid in dappled outdoor sunlight, featuring the woman in her off-duty white lace-trim blouse and a graceful crimson-rose flared skirt: (1) gently smoothing the swaying skirt hem with downcast eyes; (2) catching a soft breeze swirling the skirt lightly; (3) standing poised with a warm beaming smile; (4) cheerful closed-eyes laugh holding out the skirt edges lightly."
+    },
+    {
+      "id": 19,
+      "slug": "theme-19-gloves",
+      "title": "Black Leather Gloves",
+      "label_ja": "レザーフェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels in sleek warm monochrome lighting, featuring the woman wearing a fitted black turtleneck top and glossy fitted black leather gloves: (1) pulling on the sleek black leather gloves carefully; (2) close-up admiring the crisp specular sheen across her gloved fingers; (3) gentle blushing smile lightly pressing a gloved palm against her cheek; (4) bright energetic grin raising both gloved hands playfully."
+    },
+    {
+      "id": 20,
+      "slug": "theme-20-shoulders",
+      "title": "Shoulders & Stretching",
+      "label_ja": "肩フェチ",
+      "layout": "4 stacked horizontal panels, 9:16 vertical portrait",
+      "scene": "Four stacked horizontal comic panels on a warm sunlit sparkle backdrop, featuring the woman in her off-duty cream ribbed knit sweater: (1) peaceful eyes-closed side glance rolling a relaxed shoulder; (2) joyful smile pulling one arm gently across her chest in a light stretch; (3) serene peeking glance behind a raised arm stretching overhead; (4) bright refreshed grin stretching both arms happily toward the sky."
+    }
+  ]
+}
