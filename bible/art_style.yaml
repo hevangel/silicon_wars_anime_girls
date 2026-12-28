@@ -99,3 +99,27 @@ style_system:
         - use saturated character-specific accents and fully filled color regions
         - use coherent directional lighting and a designed environment
         - avoid broken sketch contours, unpainted gaps, accidental color bleed and loose watercolor washes
+
+    ms_girl:
+      description: "Classic MS Girl (Mecha Musume / Mika Akitaka & Armor Girls Project) style pairing each character's canonical likeness with strapped-on mecha armor adapted from her Silicon Wars unit sheet."
+      proportions:
+        head_to_body_ratio: "1:6.5 to 1:7.5; preserve canonical age and build"
+        limbs: "natural slim human upper arms, elbows, waist, and thighs wearing strapped-on forearm gauntlets and knee-down thruster greaves (no robotic upper arms or mechanical elbow joints)"
+        hands_feet: "armored gauntlets with articulated hands and heavy mechanical thruster boots"
+      rendering:
+        line_style: "crisp Japanese mecha anime line art (Katoki / Mika Akitaka style)"
+        shading: "clean cel shading with subtle metallic highlights and glowing visor/beam accents"
+        detail_level: "high; crisp panel lines, markings, decals, and color swatches on a clean white technical grid"
+      expression_rules:
+        exaggeration: "low to moderate; poised, confident, battle-ready anime faces"
+      pose_rules:
+        style: "confident standing combat poses clearly displaying headgear, shoulder armor, dual weapons, skirt armor, and thruster greaves"
+      tone: "stylish, heroic, real-robot mecha-musume model sheet"
+      rules:
+        - preserve canonical face, hairstyle, eye color, glasses, earrings, and signature accessories from each character's character_sheet.png
+        - clearly show natural human upper arms, human elbow joints, slender waist, and thighs over a fitted pilot bodysuit and thigh-high stockings (not a human head mounted on a full robot body)
+        - cover hips and pelvis with segmented waist/front skirt armor plates echoing the unit's mecha sheet (no exposed high-cut swimsuit)
+        - use a Patlabor-style single continuous optical visor for headgear (no Gundam twin eyes, yellow V-fin, mouth vents, or Zaku snout)
+        - equip both a ranged weapon and a melee weapon derived from the character's finalized mecha reference sheet
+        - follow the character's canonical Silicon Wars palette and signature motifs (using mechanical interpretations of headgear/hair decorations rather than organic attachments)
+        - avoid replacing canonical default_manga designs or omitting signature armor silhouettes

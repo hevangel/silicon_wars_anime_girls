@@ -37,3 +37,13 @@ style_usage_policy:
     avoid_in:
       - replacing canonical default manga or model sheets
       - sequential panels without explicit art-direction approval
+
+  ms_girl:
+    allowed_in:
+      - mecha musume model sheets and unit cross-over reference art
+      - alternate-style combat portraits and battle illustrations
+      - game character art and key visuals (e.g., Silicon Wars EX-VS)
+      - bonus pages, posters, and promotional art
+    avoid_in:
+      - replacing canonical default_manga character sheets
+      - non-combat or grounded slice-of-life main story panels without explicit art-direction approval
