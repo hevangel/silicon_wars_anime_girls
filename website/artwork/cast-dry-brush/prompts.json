@@ -1,0 +1,199 @@
+{
+  "title": "Silicon Wars Cast: Ligne Claire & Dry Brush",
+  "source_url": "https://x.com/VoxcatAI/status/2135503343015629214",
+  "style_baseline": "Post-Superflat Art × European Ligne Claire × Conformal Color Fields × Expressionist Dry Brush × Contemporary Avant-Garde Fashion Illustration",
+  "characters": [
+    {
+      "id": 1, "slug": "intel", "name": "Intel", "tier": "Tier 1 · Main characters", "role": "The Blue Empress",
+      "palette": ["#1E40AF", "#93C5FD", "#F5EFE6", "#D4AF37", "#0F172A"],
+      "subject": "Composed adult woman with long flowing light-blue hair, sapphire blue eyes, abstract painted gold-and-sapphire crown (painted purely in unoutlined gouache dry-brush with no black ink outlines), simplified royal-blue imperial coat with broad painted gold shoulder accents and cream lining",
+      "pose": "Regal low-angle three-quarter fashion pose looking slightly down with aristocratic composure; her unoutlined painted crown, pale-blue hair, and royal-blue coat sweep outward into broad dry-brush gouache strokes across flat royal-blue and warm-cream color fields."
+    },
+    {
+      "id": 2, "slug": "amd", "name": "AMD", "tier": "Tier 1 · Main characters", "role": "The Crimson Challenger",
+      "palette": ["#C81E1E", "#18181B", "#F4EFEA", "#F59E0B", "#7F1D1D"],
+      "subject": "Athletic adult woman with fiery red hair swept up in a high ponytail with a simplified painted hair tie and braid (all painted in unoutlined dry-brush), amber eyes, confident grin, simplified matte black-and-red neck headphones, radically simplified off-shoulder crimson-and-black cropped jacket over a flat black top and dark trousers (omit all small buckles, pouches, belts, and pockets)",
+      "pose": "Dynamic tilted three-quarter fashion stance with one hand on her hip; her fiery ponytail, unoutlined hair tie, and simplified crimson-and-black jacket dissolve completely into bold sweeping crimson, charcoal, and gold dry-brush paint strokes against stark off-white and deep red color blocks."
+    },
+    {
+      "id": 3, "slug": "nvidia", "name": "Nvidia", "tier": "Tier 1 · Main characters", "role": "The Emerald Queen",
+      "palette": ["#22C55E", "#111827", "#ECFDF5", "#065F46", "#D1FAE5"],
+      "subject": "Tall, broad-shouldered athletic adult woman with a long emerald-green braid, piercing emerald eyes, black goggles pushed up in her hair, green gem earrings, black leather motorcycle jacket-dress with glowing green circuit seams and wide belt",
+      "pose": "Commanding low-angle over-the-shoulder fashion pose with a charismatic teasing smirk, her leather coat hem and emerald braid dissolving into slashing matte-black and vivid neon-emerald dry-brush strokes shared with the geometric backdrop."
+    },
+    {
+      "id": 4, "slug": "google", "name": "Google", "tier": "Tier 2A · Platforms", "role": "The Rainbow Polymath",
+      "palette": ["#2563EB", "#EF4444", "#FACC15", "#22C55E", "#F8FAFC"],
+      "subject": "Curious adult woman with dark hair streaked with red, blue, green, and yellow, sparkling eyes, white oversized sweatshirt with a multicolor emblem, rainbow crossbody satchel strap, dark indigo cropped pants, and a tiny green robot plush charm on her belt",
+      "pose": "Playful asymmetrical editorial pose looking curiously over one shoulder, her oversized white sweatshirt folds and multicolor hair streaks exploding into joyful primary-color dry-brush gouache ribbons across crisp off-white negative space."
+    },
+    {
+      "id": 5, "slug": "microsoft", "name": "Microsoft", "tier": "Tier 2A · Platforms", "role": "The Matriarch of Office",
+      "palette": ["#0284C7", "#1F2937", "#F3F4F6", "#F97316", "#22C55E"],
+      "subject": "Composed 30-year-old executive woman with ash-blonde hair in a neat low bun with a four-color square hair clip, black-rimmed glasses, blue eyes, tailored charcoal blazer and business dress with an azure pocket square, blue lanyard ID badge, and a white coffee mug with a four-color square motif",
+      "pose": "Poised editorial three-quarter fashion pose calmly holding her mug at chest height, the tailored charcoal blazer lapels and azure highlights dissolving at the lower hem into crisp slate-charcoal and azure dry-brush color planes."
+    },
+    {
+      "id": 6, "slug": "apple", "name": "Apple", "tier": "Tier 2A · Platforms", "role": "The Silver Perfectionist",
+      "palette": ["#E5E7EB", "#111827", "#94A3B8", "#F9FAFB", "#475569"],
+      "subject": "Exactingly poised woman around 30 with a pale silver-gray layered bob and side-swept fringe, cool slate blue-gray eyes, tailored minimalist white lab coat over a black turtleneck, straight-leg white trousers, and a small silver fruit pendant",
+      "pose": "Ultra-refined minimalist runway profile glance with cool understated elegance, her crisp white coat trailing into stark architectural silver-gray, bone-white, and ink-black dry-brush strokes with abundant sculptural negative space."
+    },
+    {
+      "id": 7, "slug": "meta", "name": "Meta", "tier": "Tier 2A · Platforms", "role": "The Social Worldbuilder",
+      "palette": ["#7C3AED", "#06B6D4", "#1E1B4B", "#DDD6FE", "#F5F3FF"],
+      "subject": "Energetic 20-year-old adult woman with violet eyes, blue-violet wavy side bun with electric-blue face-framing strands, white VR goggles pushed up on her head, black cyberpunk hoodie, flowing violet holographic wireframe cape, utility belt, and striped stockings",
+      "pose": "Expressive asymmetrical fashion pose turning dynamically toward camera with a bright inviting smile, her flowing violet holographic cape sweeping dramatically into jagged violet and electric-cyan dry-brush gouache strokes."
+    },
+    {
+      "id": 8, "slug": "amazon", "name": "Amazon", "tier": "Tier 2A · Platforms", "role": "The Logistics Overlord",
+      "palette": ["#F97316", "#18181B", "#FEF3C7", "#78350F", "#F8FAFC"],
+      "subject": "Confident adult woman with dark brown ponytail under a black baseball cap with a small curved orange arrow accent, amber-orange eyes, dangling earrings, black-and-orange hooded work jacket with chest straps, utility belt, fingerless gloves, and cargo trousers",
+      "pose": "Bold forward-leaning editorial pose adjusting her cap brim with a sharp confident grin, her jacket folds and orange accent bands breaking into energetic matte-black and vivid amber-orange dry-brush strokes across a pale cream field."
+    },
+    {
+      "id": 9, "slug": "anthropic", "name": "Anthropic", "tier": "Tier 2B · AI labs", "role": "The Precautionary Prodigy",
+      "palette": ["#C26D4A", "#27272A", "#FDF8F3", "#F59E0B", "#78350F"],
+      "subject": "Wholesome 9-to-10-year-old elementary-school girl with warm brown eyes, unruly dark-brown ringlets, slightly crooked terracotta safety hard hat with a small starburst badge, cream blouse, charcoal pinafore, reflective orange sash, armband, and clipboard",
+      "pose": "Lively youthful editorial portrait keeping authentic child proportions, hugging her clipboard thoughtfully with a careful determined gaze, her terracotta sash and pinafore skirt dissolving into warm terracotta, cream, and charcoal dry-brush strokes."
+    },
+    {
+      "id": 10, "slug": "openai", "name": "OpenAI", "tier": "Tier 2B · AI labs", "role": "The Reckless Prodigy",
+      "palette": ["#0D9488", "#0F172A", "#F0FDFA", "#38BDF8", "#CBD5E1"],
+      "subject": "Enthusiastic 9-to-10-year-old elementary-school girl with a fluffy silver-white side ponytail, bright blue-teal eyes, navy knot ribbon with cyan edges, modest white-and-navy sailor school uniform with a teal tie, and an experiment backpack",
+      "pose": "Bright energetic youthful portrait keeping authentic child proportions, gesturing eagerly upward with an excited smile, her silver-white ponytail and navy sailor collar sweeping into crisp teal, cyan, and deep navy dry-brush strokes."
+    },
+    {
+      "id": 11, "slug": "xai", "name": "xAI", "tier": "Tier 2B · AI labs", "role": "The Moneybags Moonshot",
+      "palette": ["#111827", "#E5E7EB", "#D97706", "#374151", "#FAFAFA"],
+      "subject": "Bold 9-to-10-year-old elementary-school girl with a messy chin-length black bob with white-silver under-streaks, amber eyes, star hair clips, sidelong smirk, oversized black hoodie with white sleeve stripes, loose silver tie, charcoal skirt, and opaque tights",
+      "pose": "Cheeky sidelong portrait keeping authentic child proportions with hands tucked casually in her oversized hoodie pockets, her black-and-white hoodie sleeves exploding into slashing jet-black, silver-white, and metallic-gold dry-brush strokes."
+    },
+    {
+      "id": 12, "slug": "huggingface", "name": "Hugging Face", "tier": "Tier 2B · AI labs", "role": "The Open-Source Sunshine Girl",
+      "palette": ["#FACC15", "#1E3A8A", "#FEFCE8", "#F97316", "#78350F"],
+      "subject": "Cheerful middle-school girl with chestnut-brown curls in high twin ponytails with sunny yellow bows, warm amber-brown eyes, white sailor blouse with navy collar and yellow piping, navy pleated skirt, and a smiling yellow mascot charm",
+      "pose": "Radiant upbeat youthful portrait keeping authentic middle-school proportions, spinning slightly with a welcoming beam as her twin curls and yellow ribbons trail into sunny-yellow and deep-navy gouache dry-brush waves."
+    },
+    {
+      "id": 13, "slug": "mistral-ai", "name": "Mistral AI", "tier": "Tier 2B · AI labs", "role": "The Tiny Titan of Europe",
+      "palette": ["#2563EB", "#F97316", "#FACC15", "#EF4444", "#F8FAFC"],
+      "subject": "Bright elementary-school girl with light chestnut-brown wavy low twin pigtails with blue-white-red ribbons, tilted navy beret with a small pixel-M pin, warm amber eyes, freckles, periwinkle French-blue smock blouse with white collar over Breton stripes, and tan satchel",
+      "pose": "Sprightly editorial portrait keeping authentic elementary-school proportions, tipping her navy beret playfully, her French-blue smock and tricolor ribbons dissolving into vibrant cobalt, warm orange, and golden-yellow dry-brush strokes."
+    },
+    {
+      "id": 14, "slug": "deepseek", "name": "DeepSeek", "tier": "Tier 2B · AI labs", "role": "The Budget Brainiac",
+      "palette": ["#1D4ED8", "#38BDF8", "#F8FAFC", "#0F172A", "#BAE6FD"],
+      "subject": "Focused 9-to-10-year-old elementary-school girl with ocean-blue hair in two neat round buns pinned with tiny white whale-tail clips, sea-blue eyes, a pencil tucked behind her ear, a modest royal-blue qipao dress with white piping and whale-wave hem, and a worn navy backpack",
+      "pose": "Clever calm portrait keeping authentic child proportions, glancing sideways with a small knowing smile, her royal-blue qipao hem dissolving into sweeping ocean-blue, sea-foam white, and deep indigo dry-brush strokes."
+    },
+    {
+      "id": 15, "slug": "tsmc", "name": "TSMC", "tier": "Tier 3A · Memory, foundry, and equipment", "role": "The Quiet Queenmaker",
+      "palette": ["#9F1239", "#F8FAFC", "#CBD5E1", "#1E293B", "#F59E0B"],
+      "subject": "Poised woman in her late twenties with an ash-silver bob, calm amber eyes, thin round silver glasses, a wafer-die hairpin with a wine-red tassel, pearl-white cleanroom tunic and skirt with narrow wine-red trim and sash, silver belt, and white gloves",
+      "pose": "Serene sculptural three-quarter fashion pose glancing quietly over her round spectacles, her pearl-white tunic and wine-red sash dissolving into razor-clean pearl, slate-silver, and deep wine-crimson dry-brush planes."
+    },
+    {
+      "id": 16, "slug": "asml", "name": "ASML", "tier": "Tier 3A · Memory, foundry, and equipment", "role": "The Miller of Impossible Light",
+      "palette": ["#1D4ED8", "#FACC15", "#F8FAFC", "#1E3A8A", "#93C5FD"],
+      "subject": "Confident adult woman with long golden-blonde waves pinned under a delicate white lace cap and cobalt ribbon, icy-blue eyes, blue drop earrings, white gathered-sleeve blouse, silver-clasped cobalt bodice, full navy skirt, ivory apron with blue tulips, and white gloves",
+      "pose": "Luminous avant-garde fashion pose tilting her head gracefully in radiant light, her cobalt bodice, navy skirt, and golden waves bursting into vivid cobalt-blue, pure-white, and luminous gold dry-brush strokes."
+    },
+    {
+      "id": 17, "slug": "samsung", "name": "Samsung", "tier": "Tier 3A · Memory, foundry, and equipment", "role": "The Everything Empress",
+      "palette": ["#1E40AF", "#E2E8F0", "#0F172A", "#60A5FA", "#F8FAFC"],
+      "subject": "Proud adult woman with long sleek near-black indigo-sheen hair tied with sapphire ribbons, sparkling sapphire eyes, modern luminous white-and-ice-silver hanbok jeogori jacket with wide sleeves, ice-blue ribbon, full flared chima skirt with glowing circuit hems, and silver belt",
+      "pose": "Grand imperial fashion editorial pose with a confident half-smile, her sweeping white-and-silver hanbok sleeves and full skirt trailing into majestic ice-silver, pure white, and deep sapphire-blue dry-brush sweeps."
+    },
+    {
+      "id": 18, "slug": "micron", "name": "Micron", "tier": "Tier 3A · Memory, foundry, and equipment", "role": "The Stack-'Em-High Wrangler",
+      "palette": ["#7C3AED", "#E2E8F0", "#F59E0B", "#1E293B", "#F8FAFC"],
+      "subject": "Steady young adult woman with honey-blonde hair in a thick side braid with a silver ribbon, bright blue eyes, cream cowboy hat with silver iridescent band, cream western shirt, fringed cream leather vest with chip star badge, iridescent violet neckerchief, and denim jeans",
+      "pose": "Breezy sunlit frontier-fashion pose resting one hand on her hat brim with a warm steady smile, her fringed vest and violet neckerchief sweeping into iridescent violet, warm cream, and brushed-silver dry-brush strokes."
+    },
+    {
+      "id": 19, "slug": "sk-hynix", "name": "SK hynix", "tier": "Tier 3A · Memory, foundry, and equipment", "role": "The Stack Savant",
+      "palette": ["#EA580C", "#DC2626", "#27272A", "#FDE68A", "#FAF7F2"],
+      "subject": "Fierce meticulous adult woman with violet-black hair in a tall updo with a diagonal gold hairpin holding three tiny crystal cubes, big sparkling violet eyes, fitted red-orange gradient modern hanbok jeogori with cream collar, slim red-orange-to-charcoal column chima skirt, and translucent trailing wing ribbons",
+      "pose": "Sharp poised side-glance editorial pose with cool intensity, her translucent ribbons and red-orange-to-charcoal hanbok skirt dissolving into fiery vermilion, sunset-orange, and matte charcoal dry-brush color fields."
+    },
+    {
+      "id": 20, "slug": "arm", "name": "Arm", "tier": "Tier 3B · Other chip companies", "role": "The Pocket Architect",
+      "palette": ["#0E7490", "#F5F0E6", "#334155", "#38BDF8", "#D97706"],
+      "subject": "Petite 19-year-old young adult woman with cool blue eyes, silver ash-blonde side ponytail tied with a blue-teal ribbon, brass pencil behind her ear, cropped blue-teal workshop jacket over a cream collared shirt, and charcoal pleated skirt",
+      "pose": "Crisp observant three-quarter fashion pose with dry composed poise, her cropped blue-teal workshop jacket and silver ponytail dissolving cleanly into retro blue-teal, warm cream, and slate-charcoal dry-brush planes."
+    },
+    {
+      "id": 21, "slug": "qualcomm", "name": "Qualcomm", "tier": "Tier 3B · Other chip companies", "role": "The Last-Mile Ace",
+      "palette": ["#2563EB", "#1E293B", "#F8FAFC", "#F59E0B", "#38BDF8"],
+      "subject": "Lean 20-year-old dispatch rider woman with bright blue eyes, high electric-blue ponytail tied with a gold band, one cobalt earbud, asymmetric cobalt rain jacket with white shoulder panel and crimson clasp, graphite utility trousers, and hip relay kit",
+      "pose": "Kinetic wind-swept editorial pose glancing sharply over her shoulder mid-stride, her asymmetric cobalt jacket and electric-blue ponytail streaking into high-velocity cobalt, pure white, and gold dry-brush strokes."
+    },
+    {
+      "id": 22, "slug": "broadcom", "name": "Broadcom", "tier": "Tier 3B · Other chip companies", "role": "The Network Spider Queen",
+      "palette": ["#991B1B", "#1F1624", "#D4AF37", "#F8FAFC", "#4C1D95"],
+      "subject": "Composed formidable adult woman with burgundy eyes, narrow rectangular glasses, sculpted black-cherry updo pinned with two gold fiber-connector hairpins, sharp-shouldered black-plum brocade jacket with gold piping, wine-red pleated skirt, and gold drop earrings",
+      "pose": "Imperious haute-couture low-angle portrait gazing down coolly over her narrow glasses, her black-plum shoulders and wine-red pleated skirt fracturing into lush burgundy, obsidian-plum, and sharp gold dry-brush strokes."
+    },
+    {
+      "id": 23, "slug": "marvell", "name": "Marvell", "tier": "Tier 3B · Other chip companies", "role": "The Deep-Sea Navigator",
+      "palette": ["#0F766E", "#0F172A", "#F8FAFC", "#D97706", "#2DD4BF"],
+      "subject": "Thoughtful 20-year-old adult woman with amber eyes, fine wire-frame glasses, jaw-length asymmetrical navy-black bob with a deep-teal streak, knee-length white engineering coatdress with storm collar, navy side panels, copper piping, and teal harness",
+      "pose": "Calm architectural three-quarter fashion pose with subtle quiet ambition, her white storm-collar coatdress and teal streak dissolving into deep ocean-teal, crisp white, navy, and metallic copper dry-brush waves."
+    },
+    {
+      "id": 24, "slug": "huawei", "name": "Huawei", "tier": "Tier 3B · Other chip companies", "role": "The Full-Stack Phoenix",
+      "palette": ["#DC2626", "#18181B", "#D97706", "#FAF5EE", "#991B1B"],
+      "subject": "Determined woman in her late twenties with long near-black hair streaked scarlet, ornate high bun with red tassels, pink blossom, and phoenix-feather pin, black high-collar bodice with gold dragon embroidery, wide scarlet sleeves, white shoulder guards, and layered crimson-black skirt plates",
+      "pose": "Majestic sweeping editorial pose looking calmly over her shoulder with resilient pride, her wide scarlet sleeves and layered flame-hem skirt surging into bold crimson, obsidian, and molten-gold dry-brush strokes."
+    },
+    {
+      "id": 25, "slug": "cerebras", "name": "Cerebras", "tier": "Tier 3B · Other chip companies", "role": "The Go-Big-or-Go-Home Girl",
+      "palette": ["#EA580C", "#FAF5EE", "#64748B", "#DC2626", "#1E293B"],
+      "subject": "Boisterous 12-to-13-year-old middle-school girl with warm amber eyes, round chin-length copper-orange bob, tilted white chef's toque, vermilion-trimmed chef's whites, bright orange neckerchief, flour-dusted cream apron, and oversized quilted oven mitts",
+      "pose": "Feisty proud portrait keeping authentic middle-school proportions, holding up one oversized mitt enthusiastically with a huge grin, her chef's whites and orange neckerchief bursting into bold vermilion, warm cream, and slate-silver dry-brush strokes."
+    },
+    {
+      "id": 26, "slug": "ibm", "name": "IBM", "tier": "Tier 4 · Cameos", "role": "The Iron Lady of Computing",
+      "palette": ["#1E3A8A", "#64748B", "#F8FAFC", "#D4AF37", "#0F172A"],
+      "subject": "Distinguished mature executive woman around sixty with a swept silver-charcoal wavy bob, steel-blue eyes, fine mature features, thin gold-rimmed glasses, tailored navy pinstripe double-breasted suit, ivory blouse, cobalt-and-white silk scarf, and gold drop earrings",
+      "pose": "Stately Vogue-editorial three-quarter portrait with dignified sixty-year-old elegance and a dry confident smile, her tailored navy pinstripe lapels and cobalt scarf dissolving into crisp navy, silver-charcoal, and ivory dry-brush planes."
+    },
+    {
+      "id": 27, "slug": "oracle", "name": "Oracle", "tier": "Tier 4 · Cameos", "role": "The Database Duchess",
+      "palette": ["#DC2626", "#18181B", "#D4AF37", "#FAF5F0", "#7F1D1D"],
+      "subject": "Sophisticated mature executive woman in her late 50s with sculpted dark-auburn waves, amber-brown eyes, red rectangular glasses, confident sharp smile, structured scarlet 1990s power blazer over a black sheath dress, and gold hoop earrings",
+      "pose": "Commanding high-fashion executive pose gazing over her red frames with formidable charm, her structured scarlet power blazer breaking into dramatic vermilion-scarlet, jet-black, and antique-gold dry-brush strokes."
+    },
+    {
+      "id": 28, "slug": "sun-microsystems", "name": "Sun Microsystems", "tier": "Tier 4 · Cameos", "role": "The Solar Archon",
+      "palette": ["#581C87", "#D4AF37", "#334155", "#FAF5FF", "#1E1B4B"],
+      "subject": "Poised senior woman in her late sixties with silver-white hair in a loose low bun, warm amber-brown eyes, gentle smile lines, thin gold half-moon reading glasses, floor-length royal-purple gown with gold sunburst embroidery, charcoal wool coat, purple-and-gold pashmina, pearl jewelry, and a gold-pommeled cane",
+      "pose": "Warm formidable senior portrait looking knowingly over her half-moon reading glasses, her purple-and-gold pashmina and charcoal coat sweeping into regal royal-purple, antique-gold, and warm charcoal dry-brush gouache planes."
+    },
+    {
+      "id": 29, "slug": "bell-labs", "name": "Bell Labs", "tier": "Tier 4 · Cameos", "role": "The Grand Dame of Signals",
+      "palette": ["#5C3A21", "#EFE6D8", "#92400E", "#1F2937", "#D6C5B3"],
+      "subject": "Gentle elderly woman in her nineties with silver-white finger waves, deep kind smile lines, round gold wire spectacles on a fine chain, chocolate-brown 1930s belted day dress, ivory silk scarf with dark enamel brooch, seated gracefully in her vintage brown-leather and walnut manual wheelchair holding a small handwritten notebook",
+      "pose": "Luminous dignified elder portrait in timeless vintage fashion-editorial framing, her chocolate-brown dress, ivory scarf, and spoked walnut wheel dissolving softly into warm sepia, espresso-brown, and antique-ivory dry-brush strokes."
+    },
+    {
+      "id": 30, "slug": "fairchild", "name": "Fairchild Semiconductor", "tier": "Tier 4 · Cameos", "role": "The First Lady of Silicon",
+      "palette": ["#166534", "#4D5D3B", "#F5F0E1", "#B45309", "#1C1917"],
+      "subject": "Wiry elderly grandmother with silver-white hair pinned up with two workshop pencils, round dark wire-rim glasses, proud wry smile, forest-green postwar shirtwaist work dress with rolled cream cuffs and brass buttons, and dark olive polka-dot head and neck scarves",
+      "pose": "Spirited vintage editorial portrait with hands poised knowingly and a wry commanding grin, her forest-green work dress and olive scarves trailing into crisp forest-green, olive, warm cream, and brass-ochre dry-brush strokes."
+    },
+    {
+      "id": 31, "slug": "dec", "name": "DEC", "tier": "Tier 4 · Cameos", "role": "The Digital Valkyrie",
+      "palette": ["#881337", "#334155", "#D6C7B2", "#D97706", "#F8FAFC"],
+      "subject": "Mischievous mature woman around sixty with short tousled silver-gray hair, amber eyes, black rectangular glasses, fine smile lines, crooked grin, burgundy canvas work jacket with rolled cuffs and pocket pencil, charcoal open-collar shirt, khaki trousers, and small gold hoops",
+      "pose": "Independent rebellious sixty-year-old editorial portrait leaning slightly forward with a witty crooked grin, her burgundy canvas jacket sleeves sweeping into rich burgundy, charcoal-slate, and warm khaki dry-brush gouache strokes."
+    },
+    {
+      "id": 32, "slug": "xerox-parc", "name": "Xerox PARC", "tier": "Tier 4 · Cameos", "role": "The Unpaid Inventor",
+      "palette": ["#BE7C82", "#D6CFC2", "#475569", "#F8F4EE", "#7F1D1D"],
+      "subject": "Lean elderly inventor woman in her early seventies with a side-parted white bob, lined wise face, attentive blue-gray eyes, faded dusty-rose collared dress, cozy mended oatmeal cardigan, and a tiny vintage computer-mouse pendant",
+      "pose": "Quietly wry elder portrait holding a tiny prototype sketch with an amused gentle half-smile, her dusty-rose dress and oatmeal cardigan dissolving gracefully into soft dusty-rose, oatmeal-ecru, and cool slate dry-brush color fields."
+    }
+  ]
+}

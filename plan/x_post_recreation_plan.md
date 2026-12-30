@@ -42,7 +42,7 @@ Status key: `[ ] Pending` · `[~] In progress` · `[x] Done`
 | 7 | [~] In progress | https://x.com/Eris_Create_Lab/status/2133034883333439676?a=BzZR8oYEUW2h6r-Oqhg&s=20 | `@Eris_Create_Lab` | [x] | [x] | — | [ ] | [eris-create-lab-street-snap-op](../library/eris-create-lab-street-snap-op/) | 1 video (`01.mp4`, 15s, 1280×704) + thumbnail; 10-cut anime OP |
 | 8 | [x] Done | https://x.com/kawai_design/status/2135352156127707452?a=Vruuou8zQgG3j7M_LUE&s=20 | `@kawai_design` | [x] | [x] | Microsoft | [x] | [kawai-design-120-terms](../library/kawai-design-120-terms/) | 1 infographic (`01.jpg`, 3277×4096); full 120-term English glossary (`glossary.en.md`) + 36-plate Vague vs. Concrete gallery (`website/artwork/microsoft-design-120/`) |
 | 9 | [x] Done | https://x.com/comback_nao6/status/2135300561235050717?a=_6ENYpaNiRO-PxhbLRw&s=20 | `@comback_nao6` | [x] | [x] | Huawei | [x] | [comback-nao6-20-subtle-allures](../library/comback-nao6-20-subtle-allures/) | 20 photos (`01.jpg`–`20.jpg`, 1008×1792); 4-panel off-duty themes (`website/artwork/huawei-subtle-allures/`) |
-| 10 | [~] In progress | https://x.com/VoxcatAI/status/2135503343015629214?a=DJIFlyYF20v7pmCjhS0&s=20 | `@VoxcatAI` | [x] | [x] | — | [ ] | [voxcat-ligne-claire-dry-brush](../library/voxcat-ligne-claire-dry-brush/) | 4 photos (`01.jpg`–`04.jpg`, 941×1672); Post-Superflat × Ligne Claire × Dry Brush |
+| 10 | [x] Done | https://x.com/VoxcatAI/status/2135503343015629214?a=DJIFlyYF20v7pmCjhS0&s=20 | `@VoxcatAI` | [x] | [x] | All 32 cast | [x] | [voxcat-ligne-claire-dry-brush](../library/voxcat-ligne-claire-dry-brush/) | 4 photos (`01.jpg`–`04.jpg`, 941×1672); Post-Superflat × Ligne Claire × Dry Brush full 32-character roster (`website/artwork/cast-dry-brush/`) |
 | 11 | [~] In progress | https://x.com/MM6693656943218/status/2136036046106407253?R5=C1Hac0vakvjOt5nQfTg&s=20 | `@MM6693656943218` | [x] | [x] | — | [ ] | [mm6693656943218-108-lighting-styles](../library/mm6693656943218-108-lighting-styles/) | 9 photos (`01.jpg`–`09.jpg`, 1200×1816); 108 lighting styles (Illustrious version) |
 | 12 | [~] In progress | https://x.com/aiusamam/status/2135980038067720313?LW=o03ZayIoCW27Pg-QA2c&s=20 | `@aiusamam` | [x] | [x] | — | [ ] | [aiusamam-20-back-view-poses](../library/aiusamam-20-back-view-poses/) | 10 photos (`01.jpg`–`10.jpg`, 1254×1254); 20 back-view poses (Saved Ed. #26) |
 
@@ -106,12 +106,12 @@ Status key: `[ ] Pending` · `[~] In progress` · `[x] Done`
   - [x] Distill per-image prompts to English (`prompt.en.md`, 20/20 themes)
   - [x] Assign character (`Huawei`)
   - [x] Regenerate image(s) with character (`website/artwork/huawei-subtle-allures/`, pre-generated off-duty ref + 20/20 verified)
-- [ ] **10. `@VoxcatAI`** — [voxcat-ligne-claire-dry-brush](../library/voxcat-ligne-claire-dry-brush/)
+- [x] **10. `@VoxcatAI`** — [voxcat-ligne-claire-dry-brush](../library/voxcat-ligne-claire-dry-brush/)
   - [x] Read post
   - [x] Download text and images (`reference/01.jpg`–`04.jpg`)
   - [x] Translate prompt to English (`prompt.en.md`)
-  - [ ] Assign character
-  - [ ] Regenerate image(s) with character
+  - [x] Assign character (`All 32 Season 1 characters`)
+  - [x] Regenerate image(s) with character (`website/artwork/cast-dry-brush/`, 32/32 verified)
 - [ ] **11. `@MM6693656943218`** — [mm6693656943218-108-lighting-styles](../library/mm6693656943218-108-lighting-styles/)
   - [x] Read post
   - [x] Download text and images (`reference/01.jpg`–`09.jpg`)

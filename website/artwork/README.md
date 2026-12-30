@@ -75,4 +75,8 @@ video-game eras from NES to PS5 ray tracing.
 
 `microsoft-design-120/` demonstrates all 120 AI graphic-design verbalization terms across 12 categories from [@kawai_design](https://x.com/kawai_design/status/2135352156127707452) (`library/kawai-design-120-terms/glossary.en.md`). Each category contrasts one **Vague** baseline poster against two non-contradictory **Concrete A** and **Concrete B** examples (36 plates total, covering terms `001`–`120`) alongside a full 10-term lookup table tagging which concrete image demonstrates each term. Generated via Gemini Web (`aao web image gemini`) in 3-plate per-category chats with a logo-free working copy of [`characters/microsoft/character_sheet.png`](../../characters/microsoft/character_sheet.png) attached on every turn.
 
+## Full cast: 32 ligne claire & dry brush portraits
+
+`cast-dry-brush/` reimagines all 32 Silicon Wars Season 1 characters (Tiers 1–4) in the Post-Superflat × European Ligne Claire × Expressionist Gouache Dry-Brush fashion illustration style adapted from [@VoxcatAI](https://x.com/VoxcatAI/status/2135503343015629214) (`library/voxcat-ligne-claire-dry-brush/`). Each portrait was generated in its own fresh Gemini Web chat (`aao web image gemini`) attaching a logo-free working copy of the character's sheet plus a signature-cropped style reference so likeness, age proportions, and signature 5-color palettes stay locked while garments dissolve into flat dry-brush color fields.
+
 To add work, create a directory with an `index.html`, add an index entry with descriptive alt text, and record its source here. Keep page-specific styles scoped to a body class in `style.css` (or a separate stylesheet).
