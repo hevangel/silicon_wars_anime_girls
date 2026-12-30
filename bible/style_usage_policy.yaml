@@ -47,3 +47,12 @@ style_usage_policy:
     avoid_in:
       - replacing canonical default_manga character sheets
       - non-combat or grounded slice-of-life main story panels without explicit art-direction approval
+
+  dry_brush:
+    allowed_in:
+      - avant-garde fashion editorials and full-cast character portrait series
+      - chapter covers, title splash pages, and promotional posters
+      - alternate-style portraits and comparative art studies
+    avoid_in:
+      - replacing canonical default_manga character model sheets
+      - sequential narrative panels or dense dialogue pages without explicit art-direction approval

@@ -123,3 +123,26 @@ style_system:
         - equip both a ranged weapon and a melee weapon derived from the character's finalized mecha reference sheet
         - follow the character's canonical Silicon Wars palette and signature motifs (using mechanical interpretations of headgear/hair decorations rather than organic attachments)
         - avoid replacing canonical default_manga designs or omitting signature armor silhouettes
+
+    dry_brush:
+      description: "Post-Superflat × European Ligne Claire × Conformal Color Fields × Expressionist Gouache Dry-Brush avant-garde fashion illustration (reference gallery: website/artwork/cast-dry-brush/)."
+      proportions:
+        head_to_body_ratio: "1:6.5 to 1:7.5 for adults; strictly preserve canonical age, height, and build for child and elder characters"
+        limbs: "natural editorial fashion silhouettes that dissolve into flat color planes below the shoulders"
+        hands_feet: "readable and simplified; omit incidental contour detail"
+      rendering:
+        line_style: "extreme fidelity contrast — ultra-fine, crisp European ligne claire ink linework on the face ONLY (eyes, brows, nose, lips, subtle jawline); ZERO black anime outlines on hair, headwear, ornaments, clothing, props, or background"
+        shading: "matte flat gouache color blocks paired with raw, ragged, bristled expressionist dry-brush strokes; no glossy gradients or crisp cel shading below the neck"
+        detail_level: "high refinement on face and eyes; radically simplified graphic abstraction on hair, crowns, hair ties, accessories, and garments (omit small buckles, zippers, pockets, stitches, and jewel facets)"
+      expression_rules:
+        exaggeration: "low; poised, sharp, expressive editorial faces locked to canonical likeness"
+      pose_rules:
+        style: "asymmetrical 9:16 avant-garde fashion editorial poses (low-angle three-quarter glances, dynamic turns, generous negative space) tailored to each character's personality"
+      tone: "avant-garde, painterly, high-fashion, expressive"
+      rules:
+        - preserve canonical age, facial likeness, eye color, overall hairstyle silhouette, and 3 to 5 core signature colors from each character's character_sheet.png
+        - keep crisp fine ink linework strictly on the face (eyes, brows, nose, lips, delicate jawline) with clean smooth matte skin
+        - render all hair masses, crowns, hair ties, ribbons, hats, jewelry, decorations, and clothing without black outlines as simplified matte gouache shapes and sweeping dry-brush strokes
+        - dissolve sleeves, collars, capes, hems, and hair tips directly into flat 3 to 5 color background fields so figure and background share color planes through positive/negative space
+        - omit creator watermarks, hidden corner icons, text, and reference-sheet layouts
+        - avoid tracing crisp anime clothing outlines, buckles, zippers, or cel shadows from turnaround sheets
