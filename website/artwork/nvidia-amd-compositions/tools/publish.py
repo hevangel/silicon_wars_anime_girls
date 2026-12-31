@@ -52,7 +52,11 @@ def write_page(panels: list[dict]) -> None:
             cards.append(
                 f'<figure><a href="images/{p["slug"]}.webp"><img src="images/{p["slug"]}.webp" width="1024" '
                 f'height="1024" loading="lazy" alt="{alt}"></a><figcaption>{p["panel"]:02d} · '
-                f'{html.escape(p["title"])} <span lang="ja">{p["label_ja"]}</span></figcaption></figure>')
+                f'{html.escape(p["title"])} <span lang="ja">{p["label_ja"]}</span></figcaption>'
+                f'<details class="prompt-box"><summary>Prompt used</summary>'
+                f'<p>{html.escape(p["prompt"])}</p>'
+                f'<button type="button" class="copy-btn" data-copy="{html.escape(p["prompt"], quote=True)}">Copy prompt</button>'
+                f'</details></figure>')
         sections.append(f'<section><h2>{name}</h2><div class="grid">{"".join(cards)}</div></section>')
     page = f"""<!doctype html>
 <html lang="en">
@@ -69,6 +73,11 @@ def write_page(panels: list[dict]) -> None:
     figure {{ margin: 0; }}
     img {{ width: 100%; height: auto; display: block; }}
     figcaption {{ font-size: .9rem; padding-top: .35rem; }}
+    .prompt-box {{ margin-top: .3rem; font-size: .78rem; color: #b7c2d4; }}
+    .prompt-box summary {{ cursor: pointer; color: #9fe870; }}
+    .prompt-box p {{ margin: .35rem 0; line-height: 1.45; }}
+    .copy-btn {{ font: 600 .72rem/1 system-ui, sans-serif; padding: .28rem .55rem; color: #eef1f6; background: #141e30; border: 1px solid #2b3c58; border-radius: 4px; cursor: pointer; }}
+    .copy-btn:hover {{ border-color: #9fe870; }}
     @media (max-width: 40rem) {{ .grid {{ grid-template-columns: 1fr; }} }}
   </style>
 </head>
@@ -81,6 +90,13 @@ def write_page(panels: list[dict]) -> None:
       Fictional fan art unaffiliated with the companies depicted.</p>
     {"".join(sections)}
   </main>
+  <script>
+    document.addEventListener("click", async (e) => {{
+      const btn = e.target.closest(".copy-btn");
+      if (!btn) return;
+      try {{ await navigator.clipboard.writeText(btn.dataset.copy); btn.textContent = "Copied!"; setTimeout(() => btn.textContent = "Copy prompt", 1500); }} catch {{}}
+    }});
+  </script>
 </body>
 </html>
 """

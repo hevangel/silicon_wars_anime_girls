@@ -6,6 +6,8 @@ import html
 import json
 from pathlib import Path
 
+from generate import STYLE_DIRECTIVE
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -41,6 +43,12 @@ def main() -> None:
                 media = f'<a href="images/{fname}"><img src="images/{fname}" loading="lazy" alt="{alt}"></a>'
             else:
                 media = '<div class="pending">Pending render</div>'
+            full_prompt = (
+                f"Generate an image. {STYLE_DIRECTIVE} "
+                f"Character to depict (from Image 1): {c['subject']}. "
+                f"Core 5-color signature palette: {', '.join(c['palette'])}. "
+                f"Pose & composition: {c['pose']}"
+            )
             cards.append(
                 f'<figure class="card">'
                 f'{media}'
@@ -48,7 +56,11 @@ def main() -> None:
                 f'<div class="meta"><strong>{c["id"]:02d} · {html.escape(c["name"])}</strong>'
                 f'<span>{html.escape(c["role"])}</span></div>'
                 f'<div class="swatches">{swatches}</div>'
-                f'</figcaption></figure>'
+                f'</figcaption>'
+                f'<details class="prompt-box"><summary>Prompt used</summary>'
+                f'<p>{html.escape(full_prompt)}</p>'
+                f'<button type="button" class="copy-btn" data-copy="{html.escape(full_prompt, quote=True)}">Copy prompt</button>'
+                f'</details></figure>'
             )
         sections.append(
             f'<section class="tier"><h2>{html.escape(t)}</h2>'
@@ -82,6 +94,14 @@ def main() -> None:
     .meta span {{ font-size: .78rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
     .swatches {{ display: flex; gap: 3px; flex-shrink: 0; }}
     .swatches i {{ width: 9px; height: 9px; border-radius: 50%; border: 1px solid rgba(255,255,255,.28); display: block; }}
+    .prompt-box {{ padding: 0 .75rem .65rem; font-size: .78rem; color: var(--muted); }}
+    .prompt-box summary {{ cursor: pointer; color: var(--accent); user-select: none; }}
+    .prompt-box p {{ margin: .45rem 0; line-height: 1.45; white-space: pre-wrap; }}
+    .copy-btn {{ font: 600 .72rem/1 system-ui, sans-serif; padding: .3rem .55rem; color: var(--ink); background: #232938; border: 1px solid var(--line); border-radius: 4px; cursor: pointer; }}
+    .copy-btn:hover {{ border-color: var(--accent); }}
+    .master-prompt {{ margin: 1.25rem 0 0; padding: .85rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; font-size: .84rem; color: var(--muted); }}
+    .master-prompt summary {{ cursor: pointer; color: var(--accent); font-weight: 600; }}
+    .master-prompt p {{ margin: .5rem 0 .6rem; line-height: 1.5; }}
     footer {{ margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }}
     @media (max-width: 64rem) {{ .grid {{ grid-template-columns: repeat(3, minmax(0, 1fr)); }} }}
     @media (max-width: 44rem) {{ .grid {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }} }}
@@ -96,9 +116,20 @@ def main() -> None:
       Conformal Color Fields × Expressionist Gouache Dry-Brush fashion illustration — adapted from
       <a href="https://x.com/VoxcatAI/status/2135503343015629214">@VoxcatAI</a> and rendered with Gemini.
       Crisp fine linework locks each character's likeness while hair, hems, and coats dissolve into their signature color fields.</p>
+    <details class="master-prompt"><summary>Shared Ligne Claire &amp; Dry Brush Style Directive (used on all 32 portraits)</summary>
+      <p>{html.escape(STYLE_DIRECTIVE)}</p>
+      <button type="button" class="copy-btn" data-copy="{html.escape(STYLE_DIRECTIVE, quote=True)}">Copy style directive</button>
+    </details>
     {"".join(sections)}
     <footer>Fictional fan art unaffiliated with the companies depicted.</footer>
   </main>
+  <script>
+    document.addEventListener("click", async (e) => {{
+      const btn = e.target.closest(".copy-btn");
+      if (!btn) return;
+      try {{ await navigator.clipboard.writeText(btn.dataset.copy); btn.textContent = "Copied!"; setTimeout(() => btn.textContent = "Copy prompt", 1500); }} catch {{}}
+    }});
+  </script>
 </body>
 </html>
 """

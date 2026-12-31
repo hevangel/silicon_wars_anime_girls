@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060a10">
+  <meta name="description" content="Silicon Wars Mecha & MS Girl Tactical Hangar — Mobile Suit production sheets, MS Girl turnarounds, and hero specification cards for all 32 units (IN-01 to SN-32).">
+  <title>Mecha &amp; MS Girl Hangar (IN-01 – SN-32) — Silicon Wars</title>
+  <link rel="icon" href="../../comics/chip.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hud-grid" aria-hidden="true"></div>
+  <header class="hangar-bar">
+    <div class="bar-inner">
+      <a class="back-link" href="../">← ARTWORK ARCHIVE</a>
+      <span class="sys-id">SILICON WARS // MOBILE SUIT &amp; MS GIRL HANGAR</span>
+      <a class="back-link" href="../../">CHARACTER PROFILES ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-banner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>PRODUCTION DATABASE // EX-VS UNIT REGISTRY</p>
+        <h1>MECHA &amp; MS GIRL HANGAR</h1>
+        <p class="lead">Full mechanical production sheets, MS Girl turnaround blueprints, and hero specification cards for all 32 Silicon Wars units (<code>IN-01</code> through <code>SN-32</code>). Click any plate to inspect full-resolution detail or toggle between a unit's Mobile Suit, MS Girl turnaround, and Hero Card.</p>
+      </div>
+      <dl class="telemetry" aria-label="Hangar inventory">
+        <div><dt>UNITS</dt><dd id="stat-units">32</dd></div>
+        <div><dt>MECHA SHEETS</dt><dd id="stat-mecha">32</dd></div>
+        <div><dt>MS GIRL SHEETS</dt><dd id="stat-msgirl">32</dd></div>
+        <div><dt>HERO CARDS</dt><dd id="stat-hero">32</dd></div>
+      </dl>
+    </section>
+
+    <section class="controls" aria-label="Filter hangar units">
+      <div class="control-row">
+        <div class="tabs" role="tablist" aria-label="Display mode">
+          <button type="button" class="tab is-active" data-mode="dossier" role="tab" aria-selected="true">UNIT DOSSIER (ALL 3)</button>
+          <button type="button" class="tab" data-mode="mecha" role="tab" aria-selected="false">MECHA SHEETS</button>
+          <button type="button" class="tab" data-mode="msgirl" role="tab" aria-selected="false">MS GIRL SHEETS</button>
+          <button type="button" class="tab" data-mode="hero" role="tab" aria-selected="false">HERO CARDS</button>
+        </div>
+        <div class="search-wrap">
+          <label class="sr-only" for="unit-search">Search units</label>
+          <input id="unit-search" type="search" placeholder="SEARCH UNIT / CODE / CLASS (e.g. NV-09, GUNTANK)...">
+        </div>
+      </div>
+      <div class="control-row control-row--filters">
+        <div class="chip-group" id="faction-filters" aria-label="Filter by faction"></div>
+        <div class="chip-group" id="cost-filters" aria-label="Filter by cost">
+          <button type="button" class="chip is-active" data-cost="all">COST: ALL</button>
+          <button type="button" class="chip" data-cost="3000">3000</button>
+          <button type="button" class="chip" data-cost="2500">2500</button>
+          <button type="button" class="chip" data-cost="2000">2000</button>
+        </div>
+        <p class="result-count" id="result-count">32 UNITS ONLINE</p>
+      </div>
+    </section>
+
+    <section id="hangar-grid" class="hangar-grid mode-dossier" aria-live="polite"></section>
+  </main>
+
+  <dialog id="lightbox" class="lightbox" aria-labelledby="lb-title">
+    <div class="lb-shell">
+      <header class="lb-head">
+        <div class="lb-ident">
+          <span class="lb-code" id="lb-code">IN-01</span>
+          <div>
+            <h2 id="lb-title">Intel — The Blue Empress</h2>
+            <p id="lb-sub">Imperial Command MS · COST 2500</p>
+          </div>
+        </div>
+        <div class="lb-switches" id="lb-switches" role="group" aria-label="Switch unit sheet view">
+          <button type="button" data-slot="mecha">MECHA SHEET</button>
+          <button type="button" data-slot="msgirl">MS GIRL SHEET</button>
+          <button type="button" data-slot="hero">HERO CARD</button>
+        </div>
+        <div class="lb-actions">
+          <a id="lb-raw" href="#" target="_blank" rel="noopener">OPEN IMAGE ↗</a>
+          <a id="lb-profile" href="#">PILOT PROFILE ↗</a>
+          <button type="button" id="lb-close" class="lb-close" aria-label="Close viewer">✕ ESC</button>
+        </div>
+      </header>
+      <div class="lb-stage">
+        <button type="button" id="lb-prev" class="lb-nav lb-nav--prev" aria-label="Previous unit">‹</button>
+        <img id="lb-img" alt="">
+        <button type="button" id="lb-next" class="lb-nav lb-nav--next" aria-label="Next unit">›</button>
+      </div>
+      <details class="lb-prompt">
+        <summary>GENERATION PROMPT <button type="button" id="lb-copy" class="copy-chip">COPY PROMPT</button></summary>
+        <p id="lb-prompt-text"></p>
+      </details>
+    </div>
+  </dialog>
+
+  <footer class="hangar-footer">
+    <p>SILICON WARS // PRODUCTION HANGAR ARCHIVE · Fictional fan art unaffiliated with the companies depicted.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

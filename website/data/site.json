@@ -48,6 +48,14 @@
       "optional": true
     },
     {
+      "id": "ms_girl_sheet",
+      "navLabel": "All MS Girl sheets",
+      "archiveTitle": "MS Girl Sheets",
+      "profileHeading": "MS Girl sheet",
+      "altLabel": "MS Girl sheet",
+      "optional": true
+    },
+    {
       "id": "expressions",
       "navLabel": "All expression sheets",
       "archiveTitle": "Expression Sheets",
